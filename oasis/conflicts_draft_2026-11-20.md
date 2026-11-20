@@ -358,7 +358,7 @@
 
 ---
 
-## **Draft 14. Art. 1.7, new point 3, for entry now** *(Draft F, third version, without its last sentence)* — **proposed, awaiting the maintainer**
+## **Draft 14. Art. 1.7, new point 3, for entry now** *(Draft F, third version, without its last sentence)* — **approved by the maintainer 2026-11-20 and entered in the master; the last sentence held back for Art. 1.2.5**
 
 **Why a separate draft.** The approved text of Art. 1.7.3 ends with "Caring for and protecting a child is not holding under Article 1.2.5." Art. 1.2.5 is not in the master (it waits for the reading of the protective hold), and a sentence that refers to an article that does not exist cannot be entered. Art. 1.8, to which the third sentence refers, is in the master since today. The proposal is to enter the article now without the last sentence, and to add that sentence on the day Art. 1.2.5 is entered: until then the canon has no list of holdings for it to qualify.
 

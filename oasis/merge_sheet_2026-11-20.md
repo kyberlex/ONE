@@ -77,3 +77,7 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Also in the master (2026-11-20):** Art. 4.5.1, first threshold (Draft 13: "restorative measures under Article 1.8.6" added to the closed 75% list), entered on the maintainer's approval. Articles ahead of the copies: 1.8 (new), 3.1.6, 4.5.1, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
 
+**Also in the master (2026-11-20):** Art. 1.7, new point 3 (the child; adulthood at eighteen; Draft 14), entered on the maintainer's approval **without its last sentence**. **Held back, to enter with Art. 1.2.5 and not before:** "Caring for and protecting a child is not holding under Article 1.2.5." Art. 1.2.5 must not be entered without it. Still to write: who certifies "medical need" (Organic Law). Articles ahead of the copies: 1.7, 1.8 (new), 3.1.6, 4.5.1, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
+
+**Still approved and not in the master:** Art. 1.2.5 cases (e) and (f) with its added sentence (Draft 4), Art. 8.5.2 (Draft 5), Art. 10.4.3 (Draft 6): all wait for the closed list of SIM-QA-33 and for the rest of Art. 1.2.5 (the protective hold, after the three readers).
+
