@@ -81,3 +81,5 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Still approved and not in the master:** Art. 1.2.5 cases (e) and (f) with its added sentence (Draft 4), Art. 8.5.2 (Draft 5), Art. 10.4.3 (Draft 6): all wait for the closed list of SIM-QA-33 and for the rest of Art. 1.2.5 (the protective hold, after the three readers).
 
+**Also in the master (2026-11-20):** Art. 1.3, new point **4** (Draft E of the Chapter I drafts: access to any treatment never conditioned on status, contribution, or origin; 16 words), entered on the maintainer's approval. **Numbering:** drafted as point 6; entered as point 4 because the two points drafted before it (SIM-QA-22 D-5, and the shortage order) are not in the master. Every docket that cites "Art. 1.3.6" for this sentence means Art. 1.3.4 as it now stands; renumber when the others arrive.
+
