@@ -60,3 +60,9 @@
 5. The board moves the three points to "merged" and records the word counts: Chapter III +42, Chapter VIII +16, Chapter X +7.
 
 **Not in this sheet** (approved, waiting on other text): Arts. 8.4.3, 1.2.5, 8.5.2, 10.4.3, 8.4.4 and 5.4.4.
+
+---
+
+## **Status (2026-11-20, evening)**
+
+The three lines above **are in the master text**, entered by the red team on the maintainer's explicit instruction (the maintainer changed the permission rule to "ask before each edit" and lifted the file's immutable flag for this merge). **The copies are not regenerated:** by maintainer decision, chapter files, web data, translations and ebooks are regenerated once, after all pending changes are in the master. Until then the master is ahead of every copy, and the sync audit will report it.
