@@ -83,3 +83,5 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Also in the master (2026-11-20):** Art. 1.3, new point **4** (Draft E of the Chapter I drafts: access to any treatment never conditioned on status, contribution, or origin; 16 words), entered on the maintainer's approval. **Numbering:** drafted as point 6; entered as point 4 because the two points drafted before it (SIM-QA-22 D-5, and the shortage order) are not in the master. Every docket that cites "Art. 1.3.6" for this sentence means Art. 1.3.4 as it now stands; renumber when the others arrive.
 
+**Also in the master (2026-11-20):** Art. 1.3, new point 5 (Draft D of the Chapter I drafts: the order when a watershed cannot meet the baseline; 75 words), entered on the maintainer's approval. Disclosure accepted with the direction (batch item 6): Art. 1.6.1 is no longer without exception. The bound on the temporary draw is in words; figures to Organic Law.
+
