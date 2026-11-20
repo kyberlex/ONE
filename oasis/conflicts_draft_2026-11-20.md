@@ -286,3 +286,25 @@
 * *Fabricated recordings.* The audit can show that a file was not edited; it cannot always show that the scene was not staged or generated. Corroboration (Draft 2, last sentence) remains the guard.
 
 **Word count:** current 28, draft 30, change +2. Chapter VIII with Drafts 2 (trimmed), 5, 7, 9 and 10: 998 + 2 = **1,000 of 1,000**.
+
+---
+
+## **Draft 11. Art. 1.7.3, first sentence** *(the age of adulthood; a third version of Draft F of [`chapter_i_draft_2026-11-20.md`](chapter_i_draft_2026-11-20.md), which is itself not merged)* — **proposed, awaiting the maintainer**
+
+**Decision of the maintainer, 2026-11-20:** a person is an adult at eighteen, and the number is fixed in the Constitution, not left to Organic Law. Found before the decision: the canon uses "adult" in Arts. 4.2.1, 5.2.3, 5.3 and 5.4.2 and states no age anywhere; no docket states one.
+
+**Current canon:** none. **Draft F, second version:**
+> 3. A child holds every right of this Chapter. Those who care for a child exercise these rights, consent included, for the child's benefit and with the child's voice; the child exercises them increasingly as capacity grows. Their consent never covers an irreversible change to the child's body that no medical need requires: that waits until the person can decide, and Article 1.8 does not alter this. No person and no body owns a child. Caring for and protecting a child is not holding under Article 1.2.5.
+
+**Draft, third version (five words added to the first sentence):**
+> 3. A child, a person under eighteen (18), holds every right of this Chapter. Those who care for a child exercise these rights, consent included, for the child's benefit and with the child's voice; the child exercises them increasingly as capacity grows. Their consent never covers an irreversible change to the child's body that no medical need requires: that waits until the person can decide, and Article 1.8 does not alter this. No person and no body owns a child. Caring for and protecting a child is not holding under Article 1.2.5.
+
+**How the decision is carried:** the age is stated once, where the canon first says what a child is. "Adult" needs no sentence of its own: it is every person who is not a child. Chapter I is closed after the lock (D-35.2), so no majority can move the age; this is what "fixed" asks for.
+
+**Red team of the wording.**
+* *It is permanent.* If eighteen proves wrong it cannot be changed, in either direction. Decided knowingly.
+* *"capacity grows" stays.* A young person of seventeen exercises their own rights according to capacity; what begins at eighteen is deciding alone in everything and being drawn for civic bodies. The civic register (SIM-QA-29) must take the same age for the draw.
+* *Art. 8.4.4 (Draft 7)* says "an adult": the word is defined by this sentence once it is merged. Until then it is as undefined there as in the four articles that already use it.
+* *Cannot be merged alone:* it is part of Draft F, which merges with Art. 1.8 (SIM-QA-23).
+
+**Word count:** +5 on Draft F, second version (87): 92. Chapter I: 1,653 + 5 = **1,658** (ceiling suspended).
