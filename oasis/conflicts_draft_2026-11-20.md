@@ -253,7 +253,7 @@
 | 4 | 1.2.5 (e), (f), one sentence | +29 | the closed list of SIM-QA-33; the rest of Draft C (the protective hold) |
 | 5 | 8.5.2 | 41 to 54 | with Draft 4 |
 | 6 | 10.4.3 | 41 to 54 | with Art. 1.2.5 |
-| 7 | 8.4.4 (second version) | 28 to 72 | an age of adulthood in the canon; the age in Organic Law |
+| 7 | 8.4.4 (second version) | 28 to 72 | **entered in the master 2026-11-20** with OL-24 (age fourteen); adulthood by Draft 11 |
 | 8 | 5.4.4 (new) | 48 | recount of Chapter V; periods in Organic Law |
 | 9 | 8.2.1 | 28 to 44 | the reading on doors recorded |
 

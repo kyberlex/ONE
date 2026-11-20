@@ -2394,6 +2394,8 @@ Point 1 is the one sentence for Chapter I (about forty words as sketched; Chapte
 
 **Maintainer decision 2026-11-20 (the age of adulthood):** a person is an adult at eighteen; the number is fixed in the Constitution and not left to Organic Law. The canon used "adult" in four articles and stated no age. Wording proposed as five words in the first sentence of Art. 1.7.3 (Draft 11 of [`conflicts_draft_2026-11-20.md`](conflicts_draft_2026-11-20.md)). The civic register (SIM-QA-29) takes the same age for the draw.
 
+**Maintainer decision 2026-11-20 (the age in Organic Law):** fourteen, equal to the constitutional floor of Art. 8.4.4; entered in the Annex as OL-24, `PROPOSED (needs 60%)`. The red team had suggested sixteen (Organic Law can be lowered later, never below fourteen); not adopted. Effect: below fourteen a sexual act of an adult is always somatic violation; from fourteen to seventeen it is one where the adult exploits immaturity or dependence, judged case by case. No one who works with children has read this.
+
 **Next action:** held at Stage 1 by maintainer decision. When opened: thermodynamic check of the calorie floor under H1/H2 (SIMONE, synthetic); red team RED-1 to RED-7; compression disclosure against the v1.0 points of XII.3 and XII.4.
 
 ---

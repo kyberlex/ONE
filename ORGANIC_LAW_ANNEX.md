@@ -111,3 +111,10 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 7. **Rival expert panels (Art. 4.4.2):**
    * "complex" status is certified by a 60% vote;
    * the number of proposals per session that may require rival panels is capped.
+
+---
+
+### **OL-24 — Age of Consent** *(implements Art. 8.4.4; `PROPOSED (needs 60%)`; maintainer decision 2026-11-20; no specialist review)*
+1. The age named in Art. 8.4.4 is fourteen (14).
+2. It may be raised by amendment of this Annex. Art. 8.4.4 bars setting it lower than fourteen.
+3. Above that age, Art. 8.4.4 still treats as somatic violation a sexual act of an adult that exploits the immaturity or dependence of a young person. An adult is a person of eighteen or more.
