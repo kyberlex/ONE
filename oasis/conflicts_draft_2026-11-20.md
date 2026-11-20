@@ -308,3 +308,15 @@
 * *Cannot be merged alone:* it is part of Draft F, which merges with Art. 1.8 (SIM-QA-23).
 
 **Word count:** +5 on Draft F, second version (87): 92. Chapter I: 1,653 + 5 = **1,658** (ceiling suspended).
+
+---
+
+## **Recount of Chapter V for Draft 8** *(2026-11-20; tokens containing a letter or a digit, headings included; counted on `bible/chapters/chapter_05.md`, which matches the master for this chapter)*
+
+| Text | Words | Running total | Ceiling 1,000 |
+| :--- | ---: | ---: | :--- |
+| Chapter V in the canon | 855 | 855 | 145 left |
+| Draft 8, Art. 5.4.4 (approved) | +48 | 903 | 97 left |
+| SIM-QA-22, Art. 5.3.3, Languages (accepted in principle, not merged) | +131 | 1,034 | **34 over** |
+
+**Finding.** Draft 8 fits today. The chapter passes its ceiling only when the Languages paragraph is merged, and it would then be over by 34. Trimming Draft 8 could save about ten words and does not close the gap. SIM-QA-36 and SIM-QA-39 have also asked for room in Chapter V and are not drafted. No point is cut to meet a ceiling (instruction 8); a ceiling changes only by a separate maintainer decision (instruction 10a, point 4). The conflict is reported here and belongs to the general decision on ceilings, already open for Chapter I and for the whole.
