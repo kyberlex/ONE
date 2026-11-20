@@ -344,7 +344,7 @@
 
 ---
 
-## **Draft 13. Art. 4.5.1, first threshold** *(consequential on Art. 1.8.6; SIM-QA-23 section 8.2)* — **proposed, awaiting the maintainer**
+## **Draft 13. Art. 4.5.1, first threshold** *(consequential on Art. 1.8.6; SIM-QA-23 section 8.2)* — **approved by the maintainer 2026-11-20 and entered in the master**
 
 **Current:**
 > 1. **75% Constitutional Supermajority:** Required exclusively for structural amendments to this Constitution, expansions (never diminutions, Article 1.7) of Invariant Rights, declarations of de-commodification, or modifications to the biological survival baseline.
@@ -355,3 +355,20 @@
 **Why.** The list is closed by the word "exclusively". Art. 1.8.6, now in the master, requires 75% for a restorative measure; without these words the two articles contradict each other.
 
 **Word count:** +5. Chapter IV: canon 926; already over its ceiling with the accepted dockets (recount of 2026-11-20).
+
+---
+
+## **Draft 14. Art. 1.7, new point 3, for entry now** *(Draft F, third version, without its last sentence)* — **proposed, awaiting the maintainer**
+
+**Why a separate draft.** The approved text of Art. 1.7.3 ends with "Caring for and protecting a child is not holding under Article 1.2.5." Art. 1.2.5 is not in the master (it waits for the reading of the protective hold), and a sentence that refers to an article that does not exist cannot be entered. Art. 1.8, to which the third sentence refers, is in the master since today. The proposal is to enter the article now without the last sentence, and to add that sentence on the day Art. 1.2.5 is entered: until then the canon has no list of holdings for it to qualify.
+
+**Current, Art. 1.7 (two points):**
+> 1. The rights, liberties, and baselines defined in this Chapter are structural constitutional invariants.
+> 2. No assembly, referendum, state of exception, or qualified supermajority may suspend, diminish, or alienate the provisions of this Bill of Rights. Any decree, enactment, or agreement contrary to this Chapter is void *ab initio*.
+
+**Draft, new point 3:**
+> 3. A child, a person under eighteen (18), holds every right of this Chapter. Those who care for a child exercise these rights, consent included, for the child's benefit and with the child's voice; the child exercises them increasingly as capacity grows. Their consent never covers an irreversible change to the child's body that no medical need requires: that waits until the person can decide, and Article 1.8 does not alter this. No person and no body owns a child.
+
+**Disclosure.** One sentence of the approved text is held back, not dropped: "Caring for and protecting a child is not holding under Article 1.2.5." It must be entered with Art. 1.2.5, and Art. 1.2.5 must not be entered without it.
+
+**Still to write, not blocking entry:** who certifies "medical need", and that appearance is not need (Organic Law; without it the third sentence protects least where it was most meant to, as recorded in the red team of Draft F). No one who works with children has read this text. SIM-QA-24 (religion), which the third sentence touches, has not been red-teamed.

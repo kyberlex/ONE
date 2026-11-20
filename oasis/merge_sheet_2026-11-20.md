@@ -75,3 +75,5 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Also in the master (2026-11-20):** **Art. 1.8, Equal Protection** (new article, six paragraphs; paragraphs 1 to 5 as drafted in SIM-QA-23 section 5, paragraph 6 as Draft 12), entered on the maintainer's approval of the full text. The canon now has **68 articles** (was 67): every count of articles in the web portal, the reader data and the audits must follow at regeneration. No equality-law reader has read it. *Consequential, not yet entered:* Art. 4.5.1 lists what requires 75% "exclusively" and does not name restorative measures (SIM-QA-23, section 8.2). Articles ahead of the copies: 1.8 (new), 3.1.6, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
 
+**Also in the master (2026-11-20):** Art. 4.5.1, first threshold (Draft 13: "restorative measures under Article 1.8.6" added to the closed 75% list), entered on the maintainer's approval. Articles ahead of the copies: 1.8 (new), 3.1.6, 4.5.1, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
+
