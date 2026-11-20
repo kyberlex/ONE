@@ -118,3 +118,10 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 1. The age named in Art. 8.4.4 is fourteen (14).
 2. It may be raised by amendment of this Annex. Art. 8.4.4 bars setting it lower than fourteen.
 3. Above that age, Art. 8.4.4 still treats as somatic violation a sexual act of an adult that exploits the immaturity or dependence of a young person. An adult is a person of eighteen or more.
+
+---
+
+### **OL-25 — Longest Duration of a Restorative Measure** *(implements Art. 1.8.6, not yet merged; `PROPOSED (needs 60%)`; maintainer decision 2026-11-20; no specialist review)*
+1. A restorative measure under Art. 1.8.6 ends no later than five (5) years after its adoption.
+2. This limit may be changed by amendment of this Annex. Art. 1.8.6 bars any limit above ten (10) years.
+3. A renewal is a new measure for this purpose and starts a new period.

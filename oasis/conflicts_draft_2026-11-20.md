@@ -320,3 +320,24 @@
 | SIM-QA-22, Art. 5.3.3, Languages (accepted in principle, not merged) | +131 | 1,034 | **34 over** |
 
 **Finding.** Draft 8 fits today. The chapter passes its ceiling only when the Languages paragraph is merged, and it would then be over by 34. Trimming Draft 8 could save about ten words and does not close the gap. SIM-QA-36 and SIM-QA-39 have also asked for room in Chapter V and are not drafted. No point is cut to meet a ceiling (instruction 8); a ceiling changes only by a separate maintainer decision (instruction 10a, point 4). The conflict is reported here and belongs to the general decision on ceilings, already open for Chapter I and for the whole.
+
+---
+
+## **Draft 12. Art. 1.8.6** *(SIM-QA-23, open points R-3 and R-4; a second version of the draft in SIM-QA-23 section 8.2, which is not merged)* — **proposed, awaiting the maintainer**
+
+**Decisions of the maintainer, 2026-11-20:** *R-3:* only a Bioregional Assembly or a higher body adopts a restorative measure. *R-4:* the Constitution states a ceiling of ten years; Organic Law sets the working maximum at five years and may change it, never above ten.
+
+**Current canon:** none. **Draft of SIM-QA-23, section 8.2:**
+> 6. A measure that restores the participation of persons excluded on a ground of this Article is lawful only if it is adopted by seventy-five percent (75%), ends on a date it states, and rests on published aggregate evidence of that exclusion that identifies no one. It never reduces any person's Tier 1 Vital Biological Baseline or political rights. It is renewed only by a new vote at seventy-five percent (75%) on renewed evidence, and is open to review under Article 4.6. Organic Law fixes only the longest permitted duration and the form of the evidence.
+
+**Draft, second version:**
+> 6. A measure that restores the participation of persons excluded on a ground of this Article is lawful only if a Bioregional Assembly or a higher body adopts it by seventy-five percent (75%), it ends on a date it states, within ten (10) years, and it rests on published aggregate evidence of that exclusion that identifies no one. It never reduces any person's Tier 1 Vital Biological Baseline or political rights. It is renewed only by a new vote at seventy-five percent (75%) on renewed evidence, and is open to review under Article 4.6. Organic Law may shorten that limit and fixes the form of the evidence.
+
+**How the decisions are carried:** "a Bioregional Assembly or a higher body adopts it" (R-3); "within ten (10) years" (R-4, the ceiling in the Constitution); the last sentence now lets Organic Law shorten the limit and no longer lets it fix the longest duration freely.
+
+**Red team of the wording.**
+* *"within ten (10) years".* Counted from adoption; a renewal starts a new period, by a new vote on renewed evidence. A measure can therefore last as long as the exclusion is shown to last, which is the intent.
+* *"a higher body".* The Continental Chamber and the Global Commons Assembly. A measure adopted by a higher body binds bioregions that did not ask for it; Art. 10.1.4 ("defend invariant rights") is the ground.
+* *The numbers are judgments.* Nothing was measured; an equality-law reader is still asked for by this docket.
+
+**Word count:** draft of section 8.2: 96; second version: 107; change +11. Chapter I: 1,658 + 11 = **1669** (ceiling suspended).

@@ -2186,6 +2186,10 @@ Chapter I today: 808. Art. 1.8 as drafted in section 5 with its heading: 220. Pa
 * The swapped-ground audit has no consequence except publication.
 * The residuals of section 7 stand; the ceiling conflict is closed for Art. 1.8 by waiver.
 
+**Maintainer decision 2026-11-20 (R-3, which body):** a restorative measure under Art. 1.8.6 is adopted only by a Bioregional Assembly or a higher body. A Neighbourhood Council cannot adopt one; a node asks the bioregion. The red team's proposal, adopted. *Cost accepted:* a small node cannot correct a local exclusion alone. Wording to follow in Art. 1.8.6.
+
+**Maintainer decision 2026-11-20 (R-4, the duration bound):** the Constitution states a ceiling of ten years for a restorative measure; Organic Law sets the working maximum at five years (OL-25, proposed) and may change it, never above ten. Reason given with the proposal: Chapter I cannot be changed after the lock, so its number leaves room; five forces an early check on fresh evidence and can be raised if it proves short. Both numbers are judgments, nothing measured. **R-3 and R-4 are decided;** wording as Draft 12 of [`conflicts_draft_2026-11-20.md`](conflicts_draft_2026-11-20.md).
+
 **Next action (revision):** maintainer decisions on R-3, R-4 and the Art. 1.4.1 phrase under the Chapter I ceiling; review-load estimate with the SIM-QA-11 model; external equality-law reader; alignment with SIM-QA-24.
 
 ---

@@ -91,7 +91,7 @@ This pipeline tracks the lifecycle of every empirical friction and systemic prop
 - [ ] **Chapter IV ceiling (Z-3, K-7):** postponed until Y-3 and Y-12 are decided. *(recount 2026-11-20: already 33 over with SIM-QA-22 D-1 counted on the latest SIM-QA-20 revision)*
 - [ ] **Open bounds of the Y-13 split:** P-3 (ceiling on the service share), P-4 (maximum drawn mandate), P-10 (ceiling on the co-endorsement share), P-7 (twelve-month delay for criteria changes; no removal of admitted entries).
 - [ ] **Plain-language pass:** review of Chapter I; open terms T-4 ("juror" in Art. 4.4), T-11 (watershed or bioregion), T-12 (one register or two), T-13 (request or petition), T-14 (withheld or suspended).
-- [ ] **SIM-QA-23, R-3 and R-4, before the lock:** Art. 1.8.6 names no adopting body and states no constitutional ceiling for the duration it leaves to Organic Law; after the lock neither can be added (found in the Chapter I batch, item 12, 2026-11-20).
+- [x] **SIM-QA-23, R-3 and R-4, before the lock:** Art. 1.8.6 names no adopting body and states no constitutional ceiling for the duration it leaves to Organic Law; after the lock neither can be added (found in the Chapter I batch, item 12, 2026-11-20). *(decided 2026-11-20: a Bioregional Assembly or higher adopts; ceiling of ten years in the Constitution, five in Organic Law as OL-25; wording proposed as Draft 12)*
 - [ ] **SIM-QA-24 to 28:** when to open each (held at Stage 1). *(2026-11-20, batch item 13: SIM-QA-25 opened now for the red team; SIM-QA-24, 26, 27, 28 stay held; one short sentence of right per docket in Chapter I at most)*
 
 ### **D. Opened 2026-11-20 with a working direction** *(SIM-QA-37 to 42; each direction is recorded in its docket, section 4, and is not red-teamed)*
