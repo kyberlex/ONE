@@ -323,7 +323,7 @@
 
 ---
 
-## **Draft 12. Art. 1.8.6** *(SIM-QA-23, open points R-3 and R-4; a second version of the draft in SIM-QA-23 section 8.2, which is not merged)* — **proposed, awaiting the maintainer**
+## **Draft 12. Art. 1.8.6** *(SIM-QA-23, open points R-3 and R-4; a second version of the draft in SIM-QA-23 section 8.2, which is not merged)* — **approved by the maintainer 2026-11-20** *(wording approved; not merged)*
 
 **Decisions of the maintainer, 2026-11-20:** *R-3:* only a Bioregional Assembly or a higher body adopts a restorative measure. *R-4:* the Constitution states a ceiling of ten years; Organic Law sets the working maximum at five years and may change it, never above ten.
 
@@ -341,3 +341,17 @@
 * *The numbers are judgments.* Nothing was measured; an equality-law reader is still asked for by this docket.
 
 **Word count:** draft of section 8.2: 96; second version: 107; change +11. Chapter I: 1,658 + 11 = **1669** (ceiling suspended).
+
+---
+
+## **Draft 13. Art. 4.5.1, first threshold** *(consequential on Art. 1.8.6; SIM-QA-23 section 8.2)* — **proposed, awaiting the maintainer**
+
+**Current:**
+> 1. **75% Constitutional Supermajority:** Required exclusively for structural amendments to this Constitution, expansions (never diminutions, Article 1.7) of Invariant Rights, declarations of de-commodification, or modifications to the biological survival baseline.
+
+**Draft:**
+> 1. **75% Constitutional Supermajority:** Required exclusively for structural amendments to this Constitution, expansions (never diminutions, Article 1.7) of Invariant Rights, declarations of de-commodification, restorative measures under Article 1.8.6, or modifications to the biological survival baseline.
+
+**Why.** The list is closed by the word "exclusively". Art. 1.8.6, now in the master, requires 75% for a restorative measure; without these words the two articles contradict each other.
+
+**Word count:** +5. Chapter IV: canon 926; already over its ceiling with the accepted dockets (recount of 2026-11-20).

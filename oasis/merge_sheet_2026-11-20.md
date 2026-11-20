@@ -73,3 +73,5 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Also in the master (2026-11-20):** Art. 5.4, new point 4 (Draft 8, a child in danger, 48 words), entered on the maintainer's approval after the recount of Chapter V (903 of 1,000 today; 1,034 once the Languages paragraph of SIM-QA-22 is merged: the ceiling of Chapter V joins the open decision on ceilings). Seven articles are now ahead of the copies: 3.1.6, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
 
+**Also in the master (2026-11-20):** **Art. 1.8, Equal Protection** (new article, six paragraphs; paragraphs 1 to 5 as drafted in SIM-QA-23 section 5, paragraph 6 as Draft 12), entered on the maintainer's approval of the full text. The canon now has **68 articles** (was 67): every count of articles in the web portal, the reader data and the audits must follow at regeneration. No equality-law reader has read it. *Consequential, not yet entered:* Art. 4.5.1 lists what requires 75% "exclusively" and does not name restorative measures (SIM-QA-23, section 8.2). Articles ahead of the copies: 1.8 (new), 3.1.6, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
+
