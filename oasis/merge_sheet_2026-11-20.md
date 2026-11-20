@@ -71,3 +71,5 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Also in the master (2026-11-20):** Art. 8.4.4 (Draft 7, second version: a floor of fourteen and, above it, exploitation of immaturity or dependence), entered on the maintainer's approval with OL-24 in the Annex (the age set at fourteen, `PROPOSED (needs 60%)`). "Adult" is defined by Draft 11 (Art. 1.7.3, eighteen, approved, not merged). Six articles are now ahead of the copies: 3.1.6, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3. Chapter VIII word change so far: +16, +23, +44, +2 = +85.
 
+**Also in the master (2026-11-20):** Art. 5.4, new point 4 (Draft 8, a child in danger, 48 words), entered on the maintainer's approval after the recount of Chapter V (903 of 1,000 today; 1,034 once the Languages paragraph of SIM-QA-22 is merged: the ceiling of Chapter V joins the open decision on ceilings). Seven articles are now ahead of the copies: 3.1.6, 5.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
+
