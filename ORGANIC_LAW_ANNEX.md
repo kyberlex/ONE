@@ -22,6 +22,8 @@ The Living Constitution states *what* must be guaranteed (functional requirement
 2. Firmware is open-source and bit-for-bit reproducible (Art. 7.3). Its signing keys are dispersed by threshold multi-party computation (Art. 7.4).
 3. Devices are tamper-evident: any opening or bypass of the screening path leaves physical evidence and permanently disables synthesis until the device is re-certified.
 4. The registry is public, versioned, and limited to sequences of verified mass-casualty potential. It is curated by a rotating sortition panel with rival expert testimony (Art. 4.4), never by a standing agency.
+5. **Barred classes of research** *(moved from Art. 1.4.3 on 2026-11-20; `PROPOSED (needs 60%)` as to form, the content is the former constitutional text)*: synthetic self-replicating lethal pathogens; mass neurological agents; radiological weapons. A class is added only on certification by rival expert panels (Art. 4.4). No amendment of this Annex lifts the bar of Art. 1.4.3 on research that produces agents or devices able to cause mass death or irreversible harm to the biosphere.
+6. **Access to the Heretic's Commons** *(moved from Art. 1.4.3 on 2026-11-20)*: where requests exceed capacity, time is allocated by transparent rotation among applicants, drawn by lot, without ideological screening.
 
 ### **OL-2 — Fabrication Slot Anti-Brokerage Parameters** *(implements Art. 3.3.3)*
 1. Grace period before an unused high-demand slot is forfeited: **15 minutes** (`PROVISIONAL`, inherited from the SIM-QA-04 game simulation).

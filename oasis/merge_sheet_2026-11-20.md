@@ -85,3 +85,5 @@ The three lines above **are in the master text**, entered by the red team on the
 
 **Also in the master (2026-11-20):** Art. 1.3, new point 5 (Draft D of the Chapter I drafts: the order when a watershed cannot meet the baseline; 75 words), entered on the maintainer's approval. Disclosure accepted with the direction (batch item 6): Art. 1.6.1 is no longer without exception. The bound on the temporary draw is in words; figures to Organic Law.
 
+**Also in the master (2026-11-20):** Art. 1.4.3 rewritten (Draft A of the Chapter I drafts, 141 to 132 words), entered on the maintainer's approval, with OL-1 points 5 and 6 added to the Annex the same day (the three barred classes; the rotation by lot), as the merge condition required. Disclosure accepted with the direction (batch item 1): the three classes are no longer named in the Constitution; the bar is stated by function. Articles ahead of the copies: 1.3 (points 4 and 5), 1.4.3, 1.7.3, 1.8 (new), 3.1.6, 4.5.1, 5.4.4, 8.2.1, 8.4.3, 8.4.4, 8.4.5, 10.3.3.
+
