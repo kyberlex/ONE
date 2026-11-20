@@ -289,7 +289,7 @@
 
 ---
 
-## **Draft 11. Art. 1.7.3, first sentence** *(the age of adulthood; a third version of Draft F of [`chapter_i_draft_2026-11-20.md`](chapter_i_draft_2026-11-20.md), which is itself not merged)* — **proposed, awaiting the maintainer**
+## **Draft 11. Art. 1.7.3, first sentence** *(the age of adulthood; a third version of Draft F of [`chapter_i_draft_2026-11-20.md`](chapter_i_draft_2026-11-20.md), which is itself not merged)* — **approved by the maintainer 2026-11-20** *(wording approved; not merged; merges with Draft F and Art. 1.8)*
 
 **Decision of the maintainer, 2026-11-20:** a person is an adult at eighteen, and the number is fixed in the Constitution, not left to Organic Law. Found before the decision: the canon uses "adult" in Arts. 4.2.1, 5.2.3, 5.3 and 5.4.2 and states no age anywhere; no docket states one.
 
