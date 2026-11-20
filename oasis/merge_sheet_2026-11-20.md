@@ -66,3 +66,5 @@
 ## **Status (2026-11-20, evening)**
 
 The three lines above **are in the master text**, entered by the red team on the maintainer's explicit instruction (the maintainer changed the permission rule to "ask before each edit" and lifted the file's immutable flag for this merge). **The copies are not regenerated:** by maintainer decision, chapter files, web data, translations and ebooks are regenerated once, after all pending changes are in the master. Until then the master is ahead of every copy, and the sync audit will report it.
+
+**Also in the master (2026-11-20):** Art. 8.4.3 (Draft 2, trimmed, 58 words) and Art. 8.4.5 (Draft 10, "and recordings"), entered together on the maintainer's approval. *Reading recorded:* in Art. 8.4.5, "reproducible under open review" means for a recording that the finding that it was not altered can be repeated by another facility; "recordings" includes messages. Five articles are now ahead of the copies: 3.1.6, 8.2.1, 8.4.3, 8.4.5, 10.3.3. Chapter VIII word change so far: +16 (8.2.1), +23 (8.4.3), +2 (8.4.5).

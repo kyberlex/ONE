@@ -266,3 +266,23 @@
 * *Conflict 12 (the steward):* belongs to the articles of SIM-QA-31, 32 and 33, which wait for D-31.1, D-32.1 and D-33.1.
 
 **Chapter VIII** with Drafts 2 (trimmed), 5, 7 and 9: 902 + 23 + 13 + 44 + 16 = **998 of 1,000** (1,003 before the trim of Draft 2). SIM-QA-33 and 37 have still to add their text, and trimming will not make room for it (D-37.9 asks for an own ceiling). **Chapter I:** 1,653, ceiling suspended. **Chapter V:** to be recounted with Draft 8.
+
+---
+
+## **Draft 10. Art. 8.4.5** *(follows Draft 2; the word Draft 2 needs before it can be merged)* — **approved by the maintainer 2026-11-20 and entered in the master with Draft 2 (trimmed)**
+
+**Current:**
+> 5. **Double-Blind Forensic Audit:** Forensic telemetry in Stage 3 is independently audited by a facility drawn by lot from a non-contiguous watershed, admissible solely if reproducible under open review.
+
+**Draft:**
+> 5. **Double-Blind Forensic Audit:** Forensic telemetry and recordings in Stage 3 are independently audited by a facility drawn by lot from a non-contiguous watershed, admissible solely if reproducible under open review.
+
+**How it carries Draft 2:** Draft 2 sends "messages or recordings a person gives freely" to be "audited under point 5"; point 5 spoke of telemetry only. "Recordings" is read to include messages (a stored message is a record).
+
+**Reading to record at merge.** "Reproducible under open review" is kept unchanged. For telemetry it means that the analysis can be repeated. For a recording it means that the finding that it was not altered can be repeated by another facility. A recording of an event cannot itself be made again, and the words are not read to require that.
+
+**Red team of the wording.**
+* *The reading carries the weight.* A tribunal could read "reproducible" strictly and refuse every personal recording. Saying it in the text costs words Chapter VIII does not have (ceiling 1,000); the reading is recorded here instead. For the maintainer whether that is enough.
+* *Fabricated recordings.* The audit can show that a file was not edited; it cannot always show that the scene was not staged or generated. Corroboration (Draft 2, last sentence) remains the guard.
+
+**Word count:** current 28, draft 30, change +2. Chapter VIII with Drafts 2 (trimmed), 5, 7, 9 and 10: 998 + 2 = **1,000 of 1,000**.
