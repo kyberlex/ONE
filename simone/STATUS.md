@@ -1,0 +1,63 @@
+# SIMONE status inventory
+
+**Date:** 2026-12-10. **Scope:** what exists in `simone/` against `simone-specs.md`. No code was changed for this inventory.
+**Legend:** DONE = implemented and exercised by a test or a working script; PARTIAL = some functions exist but are not coupled, or are simpler than the spec; MISSING = nothing in the tree.
+
+## 1. Summary
+
+The package has a working core: an aggregate ODE village (Model A), an Agents.jl village of 300 identical agents (Model B), and a docking test showing they agree (0.3% max relative error over 30 days). Around it sit standalone functions for each of the four layers. The layers are **not coupled**: no run feeds Layer 0 into Layer 1, Layer 1 into the agents, or agent behaviour into Layer 3. The agents in Model B have no behaviour (compliance is fixed at 1.0, no psychometrics, no labour, no sanctions). None of the three falsification challenges has been run in the sense of the spec.
+
+## 2. Layers
+
+| Layer | Status | What exists | What is missing |
+|---|---|---|---|
+| 0 Biophysical | PARTIAL | `src/layer0_abiotic.jl`: one-box aquifer step (recharge, baseflow, extraction), soil nitrogen step, box-shaped drought multiplier. Tested in `test/test_layers.jl`. | Darcy flow between layers, Penman-Monteith, river flow, P and K, SOM, hourly solar/wind, exergy (`ΔH − T₀ΔS`), ECC vector, any ingestion of ERA5 / HydroSHEDS / SoilGrids. Archetype JSONs in `data/archetypes/` are illustrative. |
+| 1 Technosphere | PARTIAL | `src/layer1_leontief.jl`: Hawkins-Simon check, Leontief inverse, gross output, Art. 3.1.6 autarkic closure audit, Weibull hazard and survival functions. Data: 4-, 12- and 14-sector matrices (all illustrative). `src/aggregate_ode.jl`: bounded stock-flow ODE. Tested in `test_conservation.jl`, `test_autarkic_closure.jl`, `test_bounds.jl`, `test_kink_step.jl`. | Flow graphs (hydro, grid, transit), BOM and spare-parts inventories, Weibull wear applied to any asset over time (the functions are never called by a run), analog interlocks, the quadratic convex allocator of Art. 3.1.5. |
+| 2 Agents | PARTIAL (thin) | `src/agent_abm.jl`: `Villager` agent with needs and a fixed `compliance_rate`; 300 identical agents. `src/layer2_psychometrics.jl`: `PsychometricProfile` (HEXACO-H, Camerer k, fatigue), a contribution propensity formula and a fatigue update. `src/docking.jl`: ODE vs ABM docking. | The psychometric profile is **not attached to the agents** and never drives a decision. No labour, shifts or skills; no work/shirk choice (the spec's utility function); no Fehr-Gächter typology; no social graph, kinship bias, shadow barter or assembly capture. |
+| 3 Institutions | PARTIAL | `src/layer3_sortition.jl`: odd-parity check, 75% vote evaluation, jury draw, Art. 5.2.3 eligible pool (cooldown only), Art. 4.3.5 petition intake with a public-seed RNG. Tested in `test_layers.jl`, `test_petition_intake.jl`. | 91-day staggered rotation, mentorship, hiatus over time, the Art. 5.2.2 sanction ladder (no code at all), restorative justice / Custodia Civilis, deliberation. |
+
+## 3. L_min allocation engine
+
+**PARTIAL, the most complete part.** `lexicographic_allocate` exists in two forms in `src/layer1_leontief.jl`: a scalar version (one stock, three tiers) and a matrix version that charges each tier its gross requirement `(I − A)⁻¹ d` and serves tiers in strict order, scaling a tier uniformly when it cannot be met in full (this is the Art. 3.6.2 pro-rata `α`). Both are tested. Missing: the quadratic objective with the weight matrix `W` of Art. 3.1.5, the labour term `L_labor` in the constraint, multi-vector deficits beyond the Leontief capacities, and any daily loop that calls it inside a running simulation.
+
+## 4. Falsification challenges
+
+| Challenge | Status | Evidence in the tree |
+|---|---|---|
+| 1 Free-rider threshold `C_crit` | **MISSING** | Nothing measures it. `examples/run_hexaco_tipping_point.jl` (named as the base in `TODO.md` Task 8.0) does not use the package's ABM: it adds Gaussian noise to energy demand in a plain loop and measures distance from the ODE, not Tier 1 failure; it also crashes (see 5.2). `benchmarks/sim_qa_30_seed_node_capacity.py` is a related synthetic stdlib model (labour vs installed capacity, admission rules) and states that challenge 1 is NOT_RUN. |
+| 2 Demarchic capture | PARTIAL (static only) | `examples/run_sybil_sortition_attack.jl` computes the binomial chance that a faction holds 75% of one random draw (crashes, see 5.2). `benchmarks/sim_qa_18_summons_refusal.py` has a synthetic faction-capture section. Not modelled: k ≥ 3 strategic agents, the 60% threshold over three consecutive 91-day tranches, information asymmetry. `oasis/sim_resolutions_qa.md` lists SIM-QA-19 RED-2 as NOT_RUN for this reason. |
+| 3 Inter-basin reciprocity | **MISSING** | No multi-node model, no trade, no terms-of-trade dynamics. `benchmarks/sim_qa_10_embargo.jl` is a single-economy embargo test, not challenge 3. |
+
+## 5. What runs (2026-12-10, macOS, Julia 1.13.2, Python 3)
+
+### 5.1 Test suite
+`julia --project=simone -e 'using Pkg; Pkg.test()'`: **178 of 178 pass** (5.5 s). CI (`.github/workflows/simone_ci.yml`) runs the same suite on Julia 1.10 plus one example.
+
+### 5.2 Julia examples and benchmarks
+
+| Script | Result |
+|---|---|
+| `examples/run_single_village_docking.jl` | runs; max relative error 0.003, PASS |
+| `examples/run_autarkic_closure_audit.jl` | runs |
+| `examples/run_orthogonal_seed_nodes_audit.jl` | runs (also in CI) |
+| `examples/run_variable_solar_ensemble.jl` | runs |
+| `benchmarks/sim_qa_10_embargo.jl` | runs |
+| `examples/run_full_4layer_year.jl` | **fails**: reads field `percentage` from `evaluate_supermajority_vote`, which returns `approval_share`. Also the "4-layer" coupling is nominal: the council vote is hard-coded at 12 of 15 and the L_min result is not used. |
+| `examples/run_hexaco_tipping_point.jl` | **fails**: `"-" * 72` (needs `^`). |
+| `examples/run_sybil_sortition_attack.jl` | **fails**: same `"-" * 72` bug. |
+| `examples/run_lmin_drought_stress_test.jl` | **fails**: `KeyError :node_name` when reading the archetype JSONs. |
+
+`benchmarks/benchmark_solvers.jl` was not run (timing only).
+
+### 5.3 Python benchmarks
+All 12 scripts exit 0: `sim_qa_11`, `12`, `13`, `14`, `18_h7_part_time`, `18_summons_refusal` (slow, several minutes), `19_h5_h6_second_reading`, `19_tier_representativeness`, `21_small_node`, `21_x8_set_b_fill`, `29_reidentification`, `30_seed_node_capacity`. `data/validate_datasets.py` exits 0. Outputs were not compared line by line with the stored files in `benchmarks/results/`.
+
+## 6. Mismatch between the spec and the master text
+
+`simone-specs.md` describes a 4-stage sanction ladder whose stage 3 revokes the franchise and stage 4 clamps the dwelling to Tier 1. The master text (Art. 5.2.2 and 5.2.3) has three measures (mediation panel of 3, exclusion from Tier 3 and inter-basin transit, reassignment of floor area above the Tier 1 shelter baseline), states that political rights and sortition eligibility are never conditioned on labour, and that Tier 1 is never touched. `src/layer3_sortition.jl` already follows the master on eligibility. Any challenge 1 model must follow the master, not the spec. The spec itself is not changed here.
+
+## 7. Other notes
+
+- `Manifest.toml` is git-ignored; `Manifest-v1.10.toml` is the pinned file for CI. Local runs on newer Julia resolve their own versions, so local and CI results can differ in the last digits.
+- All matrices and archetypes are marked illustrative; no SIMONE number is calibrated yet (`data/calibration_sources.md`).
+- `README.md` and `TODO.md` mark Phase 7 (four layers) as done; by the definitions above those items are baselines, not integrated layers.
