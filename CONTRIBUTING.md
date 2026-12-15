@@ -11,7 +11,7 @@ O.N.E. is an open civilizational operating system. It is governed not by corpora
 Before contributing or opening proposals, ensure your contribution strictly complies with the **Class-0 Hard Invariants**:
 
 1. **The Non-Commercial Purity Invariant:**  
-   O.N.E. will never issue a token, sell a subscription, accept fiat donations, or gate knowledge behind paywalls. All contributions are gifted unconditionally to the planetary commons under open-source and Creative Commons licenses.
+   O.N.E. never issues a token, sells a subscription, runs ads or tracking, or gates knowledge behind paywalls, and this project asks for and accepts no money. Inside the commons nothing is sold to members and no access is paid. Toward the outside world, the future Foundation and nodes may trade through the External Trade Interface (Art. 9.3) and receive grants, gifts and licence fees only if each is published with its source, carries no condition on governance or content, and stays under a capped share per source. All contributions are gifted unconditionally to the planetary commons under open-source and Creative Commons licenses.
 2. **The Zero-Monopolization Invariant:**  
    Basic survival needs (clean water, nutrient-dense food, ecological housing, healthcare, electrical power) are birthrights inalienable from any human being, governed by thermodynamic usufruct.
 3. **The Anti-Oligarchic Sortition Invariant:**  
@@ -24,13 +24,13 @@ Before contributing or opening proposals, ensure your contribution strictly comp
 ### A. The Dialectic Forum & Open Frontiers (GitHub Discussions)
 For philosophical debates, speculative ideas, local chapter organizing, and general feedback on the novels, use [**GitHub Discussions**](https://github.com/kyberlex/one/discussions):
 - 💡 **OIP & RFCs:** Deep constitutional or algorithmic refinement proposals.
-- 🔬 **Constitutional Debates:** Stress-testing the 46 Canonical Articles.
+- 🔬 **Constitutional Debates:** Stress-testing the articles of the Constitution.
 - 🌱 **Seed-Nodes & Physical Pilots:** Blueprints for solar microgrids, hydroponics, and mesh networks.
 - 💬 **General & Fiction Readers:** Discussions on the 6-volume thriller series.
 
 ### B. O.N.E. Improvement Proposals (OIP / RFCs)
 If you identify a genuine systemic gap (an unresolved Class-1 operational protocol, an unmodeled friction in input-output matrices, or an ambiguity in article implementation):
-1. Review the existing 46 Articles in [`bible/ONE NETWORKED EARTH (O.N.E.).md`](bible/ONE%20NETWORKED%20EARTH%20(O.N.E.).md) and the simulation logs in [`oasis/oasis.md`](oasis/oasis.md).
+1. Review the existing articles in [`bible/ONE NETWORKED EARTH (O.N.E.).md`](bible/ONE%20NETWORKED%20EARTH%20(O.N.E.).md) and the simulation logs in [`oasis/oasis.md`](oasis/oasis.md).
 2. Open an **OIP Issue** using our structured proposal template.
 3. Submit formal simulation runs or plain-language specifications.
 

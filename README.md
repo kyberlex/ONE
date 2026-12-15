@@ -64,7 +64,7 @@ This public repository contains the complete canonical constitutional charter, c
 
 ```
 .
-├── ONE NETWORKED EARTH (O.N.E.).md   # Canonical Master Constitution (46 Statutory Articles)
+├── ONE NETWORKED EARTH (O.N.E.).md   # Canonical Master Constitution
 ├── AI_BENCHMARK_POST_WORK.md        # 4-Lab Frontier AI Benchmark (Gemini, ChatGPT, Claude, Grok)
 ├── COMPARATIVE_ANALYSIS.md           # Comparative Benchmark: O.N.E. vs. 9 Alternative Models
 ├── books/                            # THE 6-VOLUME MASTER NOVEL SERIES & EPUB CANON
@@ -141,7 +141,7 @@ A fundamental operational distinction in Open Networked Earth is between **trans
 
 ## **I. The Canonical Text**
 
-The complete statutory charter, comprising 10 statutory chapters and 46 Articles, is maintained directly in this repository:
+The complete statutory charter, in chapters and articles, is maintained directly in this repository:
 
 👉 **[Read the Living Constitution: `ONE NETWORKED EARTH (O.N.E.).md`](ONE%20NETWORKED%20EARTH%20%28O.N.E.%29.md)**
 
@@ -216,7 +216,7 @@ We do not ask for blind belief. O.N.E. has been subjected to rigorous multi-agen
 
 ## **VI. Verification & Dialectic Tools**
 
-* **Live AI Challenge Arena:** Test your hardest objections against the 46 Canonical Articles in real-time at [one-commons.github.io/#challenge](https://one-commons.github.io/#challenge) *(Mirror: [open-networked-earth.surge.sh/#challenge](https://open-networked-earth.surge.sh/#challenge))*.
+* **Live AI Challenge Arena:** Test your hardest objections against the articles of the Constitution in real-time at [one-commons.github.io/#challenge](https://one-commons.github.io/#challenge) *(Mirror: [open-networked-earth.surge.sh/#challenge](https://open-networked-earth.surge.sh/#challenge))*.
 * **Google NotebookLM Deep-Dive:** Query the multimodal knowledge base and listen to the conversational audio podcast at [NotebookLM O.N.E. Suite](https://notebooklm.google.com/notebook/8a979273-c4b6-4288-b55b-4cb75fad95a0).
 * **The Thriller Series:** Read the 15-language literary saga dramatizing the real-world friction of the transition at [one-commons.github.io/#books](https://one-commons.github.io/#books) *(Mirror: [open-networked-earth.surge.sh/#books](https://open-networked-earth.surge.sh/#books))*.
 

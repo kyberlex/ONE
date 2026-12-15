@@ -89,7 +89,7 @@ To avoid legacy simulator UX friction, every system in `game/` is strictly gover
 ### **4.1. The Four Conserved Physical Balances**
 1. **⚡ Energy (kWh):** Generated via bifacial solar arrays (sun-tracking) and wind turbines (Betz limit). Stored in van AGM batteries and stationary LFP banks. Consumed by water pumps, FabLab tooling, heating, and vehicle recharging.
 2. **💧 Water (Liters):** Harvested via rainwater swales, cisterns, and morning dew catchers. Consumed for pioneer hydration (3 L/person/day) and greenhouse irrigation. Greywater reed-beds biologically recycle 65% of outflow.
-3. **🥗 Food (Kilocalories):** 2,200 kcal/day nutritional baseline per pioneer. Provided initially by van dry storage rations, transitioning to bio-intensive greenhouses, aquaponic flumes, and agroforestry food forests.
+3. **🥗 Food (Kilocalories):** 2,200 kcal/day nutritional baseline per pioneer, except in a certified shortage shared by all. Provided initially by van dry storage rations, transitioning to bio-intensive greenhouses, aquaponic flumes, and agroforestry food forests.
 4. **👥 Labor & The 6-Hour Chore Pool:** 3 pioneers provide 6 hours of daily collective labor (2 hours/day per adult). Unautomated tasks (water hauling, weeding, panel dusting) drain this pool. Building open-hardware automation permanently extinguishes manual chores, unlocking free creative time.
 
 ### **4.2. Spatial Master Grid & District Zoning**

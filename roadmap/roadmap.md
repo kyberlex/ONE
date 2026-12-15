@@ -214,14 +214,14 @@ To acquire the physical anchor (2–5 hectares with unencumbered water rights) w
 * **Civil Law:** Fee title acquisition is capitalized 100% via non-refundable philanthropic gifts (*Zuschüsse / Schenkungen*) or internal member contributions (*Genossenschaftsanteile* / *Vereinsbeiträge*). External equipment capital relies exclusively on pre-paid service vouchers (*Gutscheine*) for vocational courses and bio-products, strictly exempt from BaFin banking licenses (*Kreditwesengesetz* § 1 Abs. 1) and EU Prospectus Regulation (EU) 2017/1129. Subordinated loans (*Nachrangdarlehen*) are restricted to existing members with qualified statutory subordination clauses (*qualifizierte Nachrangabrede*) under VermAnlG § 2a.
 * **Customary Commons:** Fee/communal capital formation is restricted to the internal **Communal Revolving Mutual-Aid Fund (*Fondo Rotatorio de Ayuda Mutua*)** restricted to recognized *ejidatarios* and *comuneros* under traditional assembly oversight. Third-party operational equipment is financed exclusively through pre-sold agricultural forward contracts (*Contratos de Compraventa de Cosecha en Esperanza* per *Código Civil Federal* Art. 2792), completely outside securities regulations (*Ley del Mercado de Valores* Art. 2).
 
-#### 3. Code-Enforcement Stealth & Zoning Shielding
-To prevent building inspectors and municipal health officers from condemning the embryonic node:
+#### 3. Building-Code and Zoning Compliance
+To keep the embryonic node within building, zoning and health rules from the first day:
 * **Common Law:** Prioritize parcels zoned **Rural Unrestricted** or **General Agricultural**. Siting of living quarters deploys road-legal, DOT-certified **demountable mobile chassis** (ANSI A119.5 Park Model RVs / tiny homes on wheels with valid tags, functioning axles, tow hitches, and quick-disconnect utility couplings) legally classified as personal property (*personalty*), not fixtures, exempt from permanent residential building codes (IRC Appendix Q). Workshop, water, and power enclosures are certified under **Agricultural Utility Exemptions** (e.g. IBC § 105.2) as non-residential farm utility buildings. Entity A/B maintains a **Pre-Capitalized 10-Year Municipal Tax Escrow & Code Defense Reserve** preventing municipal fines or property taxes from converting into senior tax liens against the freehold.
 * **Civil Law:** Unpermitted mobile residential dwellings in non-building outer zones (*Außenbereich*, § 35 BauGB) are strictly barred. Phase 0 acquisition must select parcels with grandfathered residential structures (**Bestandsschutz** / *Wohnteil eines Aussiedlerhofs*), or custodians reside in permitted residential zones (*Innenbereich*) while operating the land under agricultural usufruct. New structures are built exclusively as permitted agricultural storage (*landwirtschaftliche Nebengebäude* under § 35 Abs. 1 Nr. 1 BauGB). Off-grid sanitation deploys DIBt-certified closed holding cisterns (*abflusslose Sammelgrube* per DIN 1986-100) with municipal waste disposal manifests, eliminating unpermitted discharge claims by local water authorities (*Wasserbehörde*).
 * **Customary Commons (Bifurcated Siting Protocol):** To comply with *Ley Agraria* Arts. 73–75 (which strictly bar permanent private residential construction on *Tierras de Uso Común*):
   * *Residential Enclave:* All living quarters, domestic kitchens, and family dwellings must be sited within the formal *Zona de Urbanización Ejidal* (registered *solares urbanos* with individual RAN usufruct titles).
   * *Productive Commons:* Facilities on *Tierras de Uso Común* are strictly and legally restricted to non-residential agricultural tool sheds (*casetas de aperos*), nursery shade houses, and regenerative agroforestry plots.
-  * *Water & Electrical Title Defense:* Title collective water concessions with federal water authorities (CONAGUA) and maintain unbroken, meter-verified beneficial use logs (*comprobación de uso efectivo*). BESS electrical installations maintain UVIE certification under NOM-001-SEDE-2012 to defeat non-stayable civil protection emergency evacuation orders under *Ley de Amparo* Art. 129.
+  * *Water & Electrical Title Defense:* Title collective water concessions with federal water authorities (CONAGUA) and maintain unbroken, meter-verified beneficial use logs (*comprobación de uso efectivo*). BESS electrical installations maintain UVIE certification under NOM-001-SEDE-2012 so that no civil protection order rests on an uncertified installation.
 
 ---
 
@@ -240,7 +240,7 @@ Before multi-axis open-source machining and automated harvesters are deployed, m
   * *Domains:* Ditch digging, composting, latrine maintenance, greywater monitoring, firewood processing, kitchen sanitation.
   * *The Non-Waivable Daily Metabolic Labor Floor:* Every able-bodied resident adult must contribute **5 to 7 hours per week** of core metabolic biological maintenance. This baseline floor **CANNOT** be bought out with cash, external contractor hire, or offset by cognitive ETI consulting hours or strain multipliers, permanently preventing chore vacuums and founder burnout.
   * *Ergonomic Strain Multipliers:* Hours logged above the baseline metabolic floor in high-strain physical maintenance credit the individual with **3x to 5x hours** against discretionary communal obligations (Art. 5.1).
-  * *Labor Law & FLSA / MiLoG Mutual-Aid Safe Harbor:* Internal Track B labor is organized under the Uniform Limited Cooperative Association Act (ULCAA) and IRS Subchapter T (or European *Verein* / *Genossenschaft* statutes) as non-employee member-owner mutual aid (*nachbarschaftliche Hilfe*). Zero internal wage claims, zero exergy-to-fiat cash conversions, and zero commercial enterprise status for internal domestic chores, defeating *Tony and Susan Alamo Foundation* FLSA wage-and-hour attacks and German MiLoG / § 266a StGB social security claims.
+  * *Labour Law:* Internal Track B work is organised under cooperative or association law (ULCAA and IRS Subchapter T, or a European *Verein* / *Genossenschaft*) as member mutual aid (*nachbarschaftliche Hilfe*), with no internal wages and no conversion of work into money. The structure does not settle whether an authority treats this work as employment: counsel in each country reviews it before Phase 0 (cases such as *Tony and Susan Alamo Foundation* under the FLSA, and the German MiLoG and social-security rules, show the risk), and where wages, contributions or insurance are owed, the node pays them (Organic Law, the Law of the Place).
 
 #### 2. The 5-Lever Stage 1 Chore Immunization Architecture
 To prevent the pre-robotics chore gap from sparking interpersonal resentment, burnout, or free-rider cascades during Years 1–3:
@@ -277,7 +277,7 @@ To eliminate this vulnerability, O.N.E. strictly decouples seed nodes from local
 
 1. **All Financing Originates from Foundation ONE:**
    * Seed nodes do not burden individual pioneer members with complex micro-financing, debt, or personal capital liabilities.
-   * **Foundation ONE** (governed under Swiss Civil Law, ZGB Art. 80 ff., and Statutory Articles 2 & 3) acts as the sovereign financial clearinghouse. The Foundation centrally provides the non-debt capital required for:
+   * **Foundation ONE** (governed under Swiss Civil Law, ZGB Art. 80 ff., and Statutory Articles 2 & 3) acts as the central financial clearinghouse. The Foundation centrally provides the non-debt capital required for:
      * Stage 0 Rural Land Acquisition (held permanently under inalienable Foundation / CLT asset-lock custody).
      * The Pre-Capitalized **10-Year Municipal Tax Escrow (The Sinking Fund)**, permanently extinguishing property tax foreclosure risk on Day 1.
      * Tier-0 Essential Life-Support Infrastructure (deep-well borehole pump, 40,000L gravity cistern, 48V LFP off-grid power core).
@@ -338,7 +338,51 @@ Dual-Tier Shield     30-Day Autonomy         Metabolic Closure         Direct Ex
 * **Positional Sabbatical Commons:** High-amenity geographic sites (oceanfront cabins, mountain chalets) pooled as non-monetary Civic Retreats, scheduled via soulbound sabbatical time tokens without secondary markets.
 * **Federated Frontier Science & Peak Compute:** Watershed research hubs (GPU clusters, materials testing) governed by Demarchic Science Juries (domain sortition); commercialization of breakthroughs by Foundation ONE injects fiat capital for continuous compute scaling.
 * **Legacy Decoupling:** External utility lines severed or maintained purely as tertiary contingency feeds.
-* **Autonomy Level:** ~90%. Autonomous sovereign bioregional commons within planetary O.N.E. network.
+* **Autonomy Level:** ~90% physical self-supply within the planetary O.N.E. network. Phase 3 measures physical autonomy only: it opens no gate under Art. 9.1.5 and changes nothing in the law that applies.
+
+### Accession of States and Regions (outlook, not a plan)
+**Legacy arsenals at accession.** A state or region that accedes hands its nuclear, chemical and biological arsenals to joint custody teams of its own former technical staff and members drawn by lot from other regions; no single person or authority keeps launch capability. Warheads are separated from delivery systems first, under open monitoring. Fissile material is diluted into civil fuel or immobilised; chemical and biological agents are destroyed under verification. Infrastructure is delivered in step with verified transfers. Arts. 8.1.3 and 8.1.4 bound every step.
+
+### Status of Each Article During the Transition
+A template, not the annex of any node. Each node adopts a legal annex from it, reviewed by counsel in its country; every L and every S needs that review. An article leaves S only through the gate of Art. 9.1.5. The table is not Organic Law.
+
+* **N:** binds the node's own bodies now.
+* **M:** applies among members by agreement, where the law allows.
+* **L:** may be limited or barred by state law even among members who agree.
+* **S:** suspended until a gate.
+* **E:** describes the end state and has no present effect.
+
+| Articles | Status | Note |
+| :--- | :--- | :--- |
+| 1.1, 1.5, 1.6 | N; 1.6.3 E | the node never encloses or poisons; legal standing of biomes is end state |
+| 1.2 | N; assisted exit L | the node's bodies never touch body or mind; assisted dying depends on criminal law |
+| 1.3, 1.7 | N | the node never conditions Tier 1 |
+| 1.4 | N; 1.4.3 L | biological synthesis is regulated |
+| 2.1 | M inside the trust's land; E toward everyone else | absentee title exists in state law |
+| 2.2, 2.4 to 2.6 | M | usufruct takes the form of a lease or licence; tenancy law may add protections (L) |
+| 2.3 | N | the node never evicts; a state order is a derogation recorded in public |
+| 3.1, 3.3, 3.5, 3.6 | M | internal accounts in physical units; taxes are assessed in money (L) |
+| 3.2 | N for the node's own dealings; E for debts owed to outsiders | outside debts are not void |
+| 3.4 | M; 3.4.4 N | |
+| 4.1 to 4.6 | M, through the legal organs | review under Art. 4.6 reaches the node's own acts only |
+| 5.1, 5.2, 5.6 | M; labour law L | reassignment of floor area (Art. 5.2.2) only by agreement |
+| 5.3, 5.4 | L | school law; work of minors |
+| 5.5 | L | medical and pharmacy law |
+| 6.1 to 6.6 | N for the node's own infrastructure; building and utility codes L | |
+| 7.1 to 7.6 | N | |
+| 8.1.1 to 8.1.3, 8.2 | N | stricter than state law |
+| 8.1.4 | S | |
+| 8.3 | M for support to the harmed person; 8.3.2 by agreement only | relocation by force S |
+| 8.4.1, 8.4.2 | M, voluntary | never in place of the state's courts for an offence |
+| 8.4.3 to 8.4.5, 8.5 | S | |
+| 8.6.3 | N | |
+| 9.1, 9.2.1, 9.3, 9.5.3, 9.6 | N | |
+| 9.2.2, 9.2.3, 9.5.1, 9.5.2 | S | |
+| 9.4.2 | N | lawful storage |
+| 9.4.1, 9.4.3, 9.4.5 | S | |
+| 9.4.4 | L | arms are handed to the authorities |
+| 10.4 | hospitality N; no borders E; persons without status L | |
+| 10.1 to 10.3, 10.5, 10.6, Chapter XI | E | |
 
 ---
 
@@ -349,10 +393,10 @@ Dual-Tier Shield     30-Day Autonomy         Metabolic Closure         Direct Ex
 | **Generational Drift & Re-Privatization** | Heirs of original founders demand cash buyouts or attempt to subdivide and sell the land. | **Perpetual Asset Lock (Art. 2.2):** Title remains in Passive Land Trust/Stiftung/Communal Title. Successors inherit possessory usufruct, not title. Zero liquidation equity upon departure. |
 | **Securities Enforcement & Capital Freeze** | Regulators (SEC, BaFin, CNBV) allege unregistered security issuance or illegal collective investment scheme. | **Non-Debt Gifts & Commercial Patronage Vouchers (*Reves* / *Forman*):** Land Trust capitalized 100% via non-debt charitable gifts/endowments. Operating Cooperative issues pre-paid, non-transferable consumer Patronage Vouchers ($500–$2,500) strictly for workshops/produce, disclaiming all equity, dividends, interest, land liens, and sanctuary claims. |
 | **Founder Burnout & Martyr Syndrome** | Early technical leaders take on all physical and financial stress, leading to health collapse or authoritarian capture. | **Apprenticeship Pairs, Mandatory Rest & Metabolic Floor (Art. 4.2, 5.1):** High-skill tasks shadowed by sortition apprentices. Non-waivable 5–7 hr/wk biological chore floor prevents chore vacuums. If a founder cannot take 14 consecutive rest days without failure, the node halts to simplify that system. |
-| **The "Golden Cage" & Predatory Escrow Runs** | Departing members drain liquid reserves; bankruptcy trustees attempt fraudulent transfer clawbacks. | **Transitional Resettlement Escrow Priority Waterfall (Art. 9.7):** Funded from net margin after a 90-day trade payable reserve is met, held in a segregated third-party mutual-aid trust (defeats 11 U.S.C. § 547 / SchKG Art. 285 clawbacks). Regulated by a proportional monthly liquidity gate during active litigation to prevent collective insolvency. |
+| **The "Golden Cage" & Predatory Escrow Runs** | Departing members drain liquid reserves; bankruptcy trustees attempt fraudulent transfer clawbacks. | **Transitional Resettlement Reserve (Art. 8.6.3; Organic Law, Leaving During the Transition):** Funded from net margin after a 90-day trade payable reserve is met, held in a segregated third-party mutual-aid trust (designed against clawback under 11 U.S.C. § 547 / SchKG Art. 285; counsel to confirm). Regulated by a proportional monthly liquidity gate during active litigation to prevent collective insolvency. |
 | **Municipal Lawfare & Senior Liens** | Building inspectors, health officials, or zoning boards issue red-tags and liens (*Sicherungshypothek* / in rem liens). | **Two-Tier Shield & Archetype Compliance:** Demountable trade fixtures (UCC § 9-604 / ZGB Art. 677), grandfathered residential structures under civil law (*Bestandsschutz* / *Aussiedlerhöfe*), and federal agrarian registration under customary commons (RAN). Land Trust conducts zero business and is shielded by municipal indemnity escrows. |
 | **Technical Catastrophe via Pure Sortition** | An untrained member miswires a 400V busbar or burns out a borehole pump. | **Trapped-Key Interlocks, Low-Voltage Bypass & Tele-Signoff:** Critical electrical and hydrological tasks require sequential Castell trapped keys and pair certified leads with apprentices. Dual-custody LOTO safe + remote certified tele-signoff protocol prevents incapacitation deadlocks. Parallel 48V DC pump bypass on MTS ensures water flow during inverter failure. |
-| **ETI Class Warfare & FLSA Wage Litigation** | High-earning software/CAD contributors resent manual chores; client crunches halt fiat cash flow; FLSA wage claims. | **Metabolic Labor Floor (5–7 hrs) + 50% Retainers + ULCAA Safe Harbor:** Non-waivable chore floor prevents leisure runs. Consulting requires 50% upfront retainers. Internal labor structured under ULCAA/Subchapter T as demonetized member-owner mutual aid (*nachbarschaftliche Hilfe*), defeating FLSA and MiLoG claims. Dedicated solar compute loop preserves fiat billing. |
+| **ETI Class Warfare & FLSA Wage Litigation** | High-earning software/CAD contributors resent manual chores; client crunches halt fiat cash flow; FLSA wage claims. | **Metabolic Labor Floor (5–7 hrs) + 50% Retainers + ULCAA Safe Harbor:** Non-waivable chore floor prevents leisure runs. Consulting requires 50% upfront retainers. Internal labour structured under ULCAA/Subchapter T as member mutual aid (*nachbarschaftliche Hilfe*), reviewed by counsel against FLSA and MiLoG rules; any wages or contributions found owed are paid by the node. Dedicated solar compute loop preserves fiat billing. |
 | **Compound Deep-Freeze & Tooling DRM** | Prolonged polar freeze causes battery lithium plating; space heating collapses microgrid; tool DRM lockouts. | **BMS Throttling (<=0.15C) + 50 m² Thermal Core + Offline Open Tooling:** BMS throttles charge below 15°C and cuts charge below 0°C. Generator waste heat direct-ducted to battery vault. High-draw workshop loads automatically shed below 80% SOC. 100% air-gapped open-source toolchains (LinuxCNC, FreeCAD). |
 | **Ideological Enclosure & Sectarian Dogma** | Charismatic guru capture, sortition mediation packing (N < 50), or insular authoritarian drift. | **External Regional Sortition Juries & Written Guest Agreements:** Disciplinary sortition panels drawn randomly from external regional sister nodes. Written guest agreements waive statutory residential tenancy. Permanent public telemetry and Heretic's Commons (Art. 1.4, 4.4). |
 | **The Spontaneous Collapse Trap (The 2/10 Feasibility Gap)** | Assuming automation-driven macroeconomic collapse or mass unemployment will spontaneously default to an O.N.E. commons without prior setup. | **Pre-Positioned Seed Node Lifeboats (Art. 9.1):** Unprepared systemic breakdown defaults to corporate Techno-Feudalism or localized warlordism. Stages 0–3 must be physically operational with food buffers, off-grid power, fab-labs, and sortition demarchy *before* host-state debt-deflation shocks strike. |

@@ -153,7 +153,7 @@ export class PanelCitizenController {
             </div>
             <div class="stat-line">
               <span class="stat-label">${t('citizenBiometricFloorLabel', 'Biometric Floor:')}</span>
-              <span class="stat-value">${t('citizenBiometricFloorDesc', '🥗 2,200 kcal/die • 💧 50 L/die Guaranteed')}</span>
+              <span class="stat-value">${t('citizenBiometricFloorDesc', '🥗 2,200 kcal/day • 💧 50 L/day minimum')}</span>
             </div>
           </div>
 

@@ -22,7 +22,7 @@
 Traditional city-builders and economic simulations (SimCity, Factorio, Anno) train players to accumulate infinite fiat money and treat the natural biosphere as an infinite extraction dump.
 
 **O-ASIS inverts this paradigm:**
-1. **No Money, Pure Thermodynamics:** All activity is governed by strict physical conservation laws: **⚡ Solar kWh**, **💧 Filtered Water Liters**, **🥗 Food Calories** (2,200 kcal/die biometric floor), and **💻 Mesh Compute MFLOPs**. Matter and energy cannot appear from nothing.
+1. **No Money, Pure Thermodynamics:** All activity is governed by strict physical conservation laws: **⚡ Solar kWh**, **💧 Filtered Water Liters**, **🥗 Food Calories** (2,200 kcal/day floor, except in a certified shortage shared by all), and **💻 Mesh Compute MFLOPs**. Matter and energy cannot appear from nothing.
 2. **Second-Law Entropy:** Machines wear down. Solar inverters degrade and pumps require maintenance. Materials must be recycled through the circular FabLab shredder.
 3. **The Legacy Adversary AI:** An algorithmic opponent that simulates modern financial extraction—executing debt strikes, shutting down utility grids, imposing audits, and offering predatory bailouts.
 4. **Athenian Demarchy (Sortition Councils):** Community dilemmas are not resolved by autocratic dictators or career politicians, but by randomly selected citizen juries (strict odd parity: 3 or 15 citizens) with rotating mandates.

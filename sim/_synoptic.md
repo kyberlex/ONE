@@ -79,7 +79,7 @@ graph TD
 O-ASIS strictly models four physical conserved balances:
 * **⚡ Energy (kWh):** Solar generation calculated with atmospheric attenuation and astronomical solar zenith angles. Wind generation modeled using the Betz limit coefficient ($C_p \le 0.593$). Battery degradation modeled with depth-of-discharge (DoD) cycle wear.
 * **💧 Water (Liters):** Rain catchment calculated from roof catchment area, precipitation intensity, and first-flush runoff efficiency. Evapotranspiration computed dynamically from temperature and relative humidity. Greywater reed-bed bio-filtration recycles 65% of domestic greywater.
-* **🥗 Food (Kilocalories):** Invariant 2,200 kcal/person/day metabolic floor. Food production modeled through bio-intensive permaculture yields and greenhouse photosynthesis curves.
+* **🥗 Food (Kilocalories):** 2,200 kcal/person/day metabolic floor, except in a certified shortage shared by all. Food production modeled through bio-intensive permaculture yields and greenhouse photosynthesis curves.
 * **💻 Compute (FLOPs / CPU Hours):** Microgrid SCADA automation, ESP32 telemetry, and drone pathfinding draw computational and electrical power.
 
 ### **3.2. Nomothetic Demarchy & Dynamic Usufruct (`sortition.js`, `node.js`)**

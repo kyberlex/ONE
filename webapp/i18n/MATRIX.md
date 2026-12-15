@@ -1,6 +1,6 @@
 # 🌐 O.N.E. Master Internationalization (i18n) & Translation Matrix
 
-> **Last Audit Generated:** `2026-11-04 20:31:32`  
+> **Last Audit Generated:** `2026-12-15 20:24:51`  
 > **Canon:** English (`en`) is the immutable master source of truth.  
 > **Coverage Model:** Reflects the **100% REAL current state** across UI Shell, Content Datasets, E-Books, and Novel Chapters.
 
@@ -8,20 +8,20 @@
 
 | Flag | Code | Language | Overall Readiness | UI Shell (440 keys) | Constitution (60 arts) | Challenge QA (315) | E-Books (7 ePubs) | Status |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---|
-| 🇬🇧 | `en` | **English** | **100.0%** | 100.0% (440/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇮🇹 | `it` | **Italiano** | **98.9%** | 97.3% (428/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇫🇷 | `fr` | **Français** | **98.8%** | 97.0% (427/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇩🇪 | `de` | **Deutsch** | **98.7%** | 96.8% (426/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇪🇸 | `es` | **Español** | **99.2%** | 98.0% (431/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇵🇹 | `pt` | **Português** | **99.0%** | 97.5% (429/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇨🇳 | `zh` | **中文** | **99.4%** | 98.6% (434/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇯🇵 | `ja` | **日本語** | **99.4%** | 98.4% (433/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇰🇷 | `ko` | **한국어** | **99.4%** | 98.4% (433/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇮🇳 | `hi` | **हिन्दी** | **99.4%** | 98.4% (433/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇸🇦 | `ar` | **العربية** | **99.4%** | 98.4% (433/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇷🇺 | `ru` | **Русский** | **99.4%** | 98.4% (433/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇮🇩 | `id` | **Bahasa Indonesia** | **99.1%** | 97.7% (430/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
-| 🇹🇷 | `tr` | **Türkçe** | **99.2%** | 98.0% (431/440) | 67/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇬🇧 | `en` | **English** | **100.0%** | 100.0% (440/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇮🇹 | `it` | **Italiano** | **98.9%** | 97.3% (428/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇫🇷 | `fr` | **Français** | **98.8%** | 97.0% (427/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇩🇪 | `de` | **Deutsch** | **98.7%** | 96.8% (426/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇪🇸 | `es` | **Español** | **99.0%** | 97.5% (429/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇵🇹 | `pt` | **Português** | **98.8%** | 97.0% (427/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇨🇳 | `zh` | **中文** | **99.3%** | 98.2% (432/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇯🇵 | `ja` | **日本語** | **99.4%** | 98.4% (433/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇰🇷 | `ko` | **한국어** | **99.2%** | 98.0% (431/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇮🇳 | `hi` | **हिन्दी** | **99.2%** | 98.0% (431/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇸🇦 | `ar` | **العربية** | **99.2%** | 98.0% (431/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇷🇺 | `ru` | **Русский** | **99.2%** | 98.0% (431/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇮🇩 | `id` | **Bahasa Indonesia** | **98.9%** | 97.3% (428/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
+| 🇹🇷 | `tr` | **Türkçe** | **99.0%** | 97.5% (429/440) | 70/60 | 319/315 | 7/7 | 🟢 Fully Supported |
 
 ---
 

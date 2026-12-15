@@ -53,7 +53,7 @@ export class GuideTourController {
               <span>${t('guideStep1FlowWater', '💧 Water (Liters): Rain catchment cisterns & greywater recycling for drinking and crops.')}</span>
             </div>
             <div class="guide-bullet-item">
-              <span>${t('guideStep1FlowFood', '🥗 Calories (Food): Greenhouse farming guarantees an unconditional 2,200 kcal/day biometric floor.')}</span>
+              <span>${t('guideStep1FlowFood', '🥗 Calories (Food): Greenhouse farming provides a 2,200 kcal/day floor for everyone, except in a certified shortage shared by all.')}</span>
             </div>
             <div class="guide-bullet-item">
               <span>${t('guideStep1FlowMorale', '⏳ Free Time & Morale: Build robots in the FabLab to cancel chore shifts and maximize community morale.')}</span>

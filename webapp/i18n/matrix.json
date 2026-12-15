@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T20:31:32.189394",
+  "generated_at": "2026-12-15T20:24:51.719535",
   "total_ui_keys": 440,
   "languages": [
     {
@@ -104,24 +104,24 @@
     },
     "es": {
       "total": 440,
-      "translated": 431,
-      "identical_to_en": 9,
-      "missing": 0,
-      "pct": 98.0
-    },
-    "pt": {
-      "total": 440,
       "translated": 429,
       "identical_to_en": 11,
       "missing": 0,
       "pct": 97.5
     },
+    "pt": {
+      "total": 440,
+      "translated": 427,
+      "identical_to_en": 13,
+      "missing": 0,
+      "pct": 97.0
+    },
     "zh": {
       "total": 440,
-      "translated": 434,
-      "identical_to_en": 6,
+      "translated": 432,
+      "identical_to_en": 8,
       "missing": 0,
-      "pct": 98.6
+      "pct": 98.2
     },
     "ja": {
       "total": 440,
@@ -132,52 +132,52 @@
     },
     "ko": {
       "total": 440,
-      "translated": 433,
-      "identical_to_en": 7,
+      "translated": 431,
+      "identical_to_en": 9,
       "missing": 0,
-      "pct": 98.4
+      "pct": 98.0
     },
     "hi": {
-      "total": 440,
-      "translated": 433,
-      "identical_to_en": 7,
-      "missing": 0,
-      "pct": 98.4
-    },
-    "ar": {
-      "total": 440,
-      "translated": 433,
-      "identical_to_en": 7,
-      "missing": 0,
-      "pct": 98.4
-    },
-    "ru": {
-      "total": 440,
-      "translated": 433,
-      "identical_to_en": 7,
-      "missing": 0,
-      "pct": 98.4
-    },
-    "id": {
-      "total": 440,
-      "translated": 430,
-      "identical_to_en": 10,
-      "missing": 0,
-      "pct": 97.7
-    },
-    "tr": {
       "total": 440,
       "translated": 431,
       "identical_to_en": 9,
       "missing": 0,
       "pct": 98.0
+    },
+    "ar": {
+      "total": 440,
+      "translated": 431,
+      "identical_to_en": 9,
+      "missing": 0,
+      "pct": 98.0
+    },
+    "ru": {
+      "total": 440,
+      "translated": 431,
+      "identical_to_en": 9,
+      "missing": 0,
+      "pct": 98.0
+    },
+    "id": {
+      "total": 440,
+      "translated": 428,
+      "identical_to_en": 12,
+      "missing": 0,
+      "pct": 97.3
+    },
+    "tr": {
+      "total": 440,
+      "translated": 429,
+      "identical_to_en": 11,
+      "missing": 0,
+      "pct": 97.5
     }
   },
   "datasets_stats": {
     "en": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -193,7 +193,7 @@
     "it": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -209,7 +209,7 @@
     "fr": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -225,7 +225,7 @@
     "de": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -241,7 +241,7 @@
     "es": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -257,7 +257,7 @@
     "pt": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -273,7 +273,7 @@
     "zh": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -289,7 +289,7 @@
     "ja": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -305,7 +305,7 @@
     "ko": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -321,7 +321,7 @@
     "hi": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -337,7 +337,7 @@
     "ar": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -353,7 +353,7 @@
     "ru": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -369,7 +369,7 @@
     "id": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -385,7 +385,7 @@
     "tr": {
       "constitution": {
         "exists": true,
-        "articles": 67,
+        "articles": 70,
         "target": 60,
         "pct": 100.0,
         "status": "COMPLETE"
@@ -713,25 +713,25 @@
       "composite_pct": 98.7
     },
     "es": {
-      "ui_pct": 98.0,
-      "const_pct": 100.0,
-      "qa_pct": 100.0,
-      "ebooks_pct": 100.0,
-      "composite_pct": 99.2
-    },
-    "pt": {
       "ui_pct": 97.5,
       "const_pct": 100.0,
       "qa_pct": 100.0,
       "ebooks_pct": 100.0,
       "composite_pct": 99.0
     },
-    "zh": {
-      "ui_pct": 98.6,
+    "pt": {
+      "ui_pct": 97.0,
       "const_pct": 100.0,
       "qa_pct": 100.0,
       "ebooks_pct": 100.0,
-      "composite_pct": 99.4
+      "composite_pct": 98.8
+    },
+    "zh": {
+      "ui_pct": 98.2,
+      "const_pct": 100.0,
+      "qa_pct": 100.0,
+      "ebooks_pct": 100.0,
+      "composite_pct": 99.3
     },
     "ja": {
       "ui_pct": 98.4,
@@ -741,46 +741,46 @@
       "composite_pct": 99.4
     },
     "ko": {
-      "ui_pct": 98.4,
-      "const_pct": 100.0,
-      "qa_pct": 100.0,
-      "ebooks_pct": 100.0,
-      "composite_pct": 99.4
-    },
-    "hi": {
-      "ui_pct": 98.4,
-      "const_pct": 100.0,
-      "qa_pct": 100.0,
-      "ebooks_pct": 100.0,
-      "composite_pct": 99.4
-    },
-    "ar": {
-      "ui_pct": 98.4,
-      "const_pct": 100.0,
-      "qa_pct": 100.0,
-      "ebooks_pct": 100.0,
-      "composite_pct": 99.4
-    },
-    "ru": {
-      "ui_pct": 98.4,
-      "const_pct": 100.0,
-      "qa_pct": 100.0,
-      "ebooks_pct": 100.0,
-      "composite_pct": 99.4
-    },
-    "id": {
-      "ui_pct": 97.7,
-      "const_pct": 100.0,
-      "qa_pct": 100.0,
-      "ebooks_pct": 100.0,
-      "composite_pct": 99.1
-    },
-    "tr": {
       "ui_pct": 98.0,
       "const_pct": 100.0,
       "qa_pct": 100.0,
       "ebooks_pct": 100.0,
       "composite_pct": 99.2
+    },
+    "hi": {
+      "ui_pct": 98.0,
+      "const_pct": 100.0,
+      "qa_pct": 100.0,
+      "ebooks_pct": 100.0,
+      "composite_pct": 99.2
+    },
+    "ar": {
+      "ui_pct": 98.0,
+      "const_pct": 100.0,
+      "qa_pct": 100.0,
+      "ebooks_pct": 100.0,
+      "composite_pct": 99.2
+    },
+    "ru": {
+      "ui_pct": 98.0,
+      "const_pct": 100.0,
+      "qa_pct": 100.0,
+      "ebooks_pct": 100.0,
+      "composite_pct": 99.2
+    },
+    "id": {
+      "ui_pct": 97.3,
+      "const_pct": 100.0,
+      "qa_pct": 100.0,
+      "ebooks_pct": 100.0,
+      "composite_pct": 98.9
+    },
+    "tr": {
+      "ui_pct": 97.5,
+      "const_pct": 100.0,
+      "qa_pct": 100.0,
+      "ebooks_pct": 100.0,
+      "composite_pct": 99.0
     }
   },
   "key_details": [
@@ -3412,22 +3412,22 @@
     {
       "key": "const.subtitle",
       "section": "const",
-      "en_val": "Ten chapters of non-carceral, thermodynamic statutory law. Explore the articles below, search clauses, or download verified PDFs.",
+      "en_val": "The chapters of non-carceral, thermodynamic statutory law. Explore the articles below, search clauses, or download verified PDFs.",
       "statuses": {
         "en": "CANONICAL",
         "it": "TRANSLATED",
         "fr": "TRANSLATED",
         "de": "TRANSLATED",
-        "es": "TRANSLATED",
-        "pt": "TRANSLATED",
-        "zh": "TRANSLATED",
+        "es": "IDENTICAL_TO_EN",
+        "pt": "IDENTICAL_TO_EN",
+        "zh": "IDENTICAL_TO_EN",
         "ja": "TRANSLATED",
-        "ko": "TRANSLATED",
-        "hi": "TRANSLATED",
-        "ar": "TRANSLATED",
-        "ru": "TRANSLATED",
-        "id": "TRANSLATED",
-        "tr": "TRANSLATED"
+        "ko": "IDENTICAL_TO_EN",
+        "hi": "IDENTICAL_TO_EN",
+        "ar": "IDENTICAL_TO_EN",
+        "ru": "IDENTICAL_TO_EN",
+        "id": "IDENTICAL_TO_EN",
+        "tr": "IDENTICAL_TO_EN"
       }
     },
     {
@@ -4420,22 +4420,22 @@
     {
       "key": "gateway.step2_desc",
       "section": "gateway",
-      "en_val": "Browse the 67 articles of non-carceral, thermodynamic constitutional law: sortition lotteries, usufruct tenure, and restorative peace.",
+      "en_val": "Browse the articles of non-carceral, thermodynamic constitutional law: sortition lotteries, usufruct tenure, and restorative peace.",
       "statuses": {
         "en": "CANONICAL",
         "it": "TRANSLATED",
         "fr": "TRANSLATED",
         "de": "TRANSLATED",
-        "es": "TRANSLATED",
-        "pt": "TRANSLATED",
-        "zh": "TRANSLATED",
+        "es": "IDENTICAL_TO_EN",
+        "pt": "IDENTICAL_TO_EN",
+        "zh": "IDENTICAL_TO_EN",
         "ja": "TRANSLATED",
-        "ko": "TRANSLATED",
-        "hi": "TRANSLATED",
-        "ar": "TRANSLATED",
-        "ru": "TRANSLATED",
-        "id": "TRANSLATED",
-        "tr": "TRANSLATED"
+        "ko": "IDENTICAL_TO_EN",
+        "hi": "IDENTICAL_TO_EN",
+        "ar": "IDENTICAL_TO_EN",
+        "ru": "IDENTICAL_TO_EN",
+        "id": "IDENTICAL_TO_EN",
+        "tr": "IDENTICAL_TO_EN"
       }
     },
     {

@@ -1007,7 +1007,7 @@
           </div>
           <div class="primer-action-banner">
             <span>
-              These principles are codified into 11 chapters of immutable statutory law in the <strong>Living Constitution</strong>.
+              These principles are codified as statutory law in the <strong>Living Constitution</strong>.
             </span>
             <a href="#constitution" class="btn btn-primary btn-sm">
               <span>Read the Constitution</span>

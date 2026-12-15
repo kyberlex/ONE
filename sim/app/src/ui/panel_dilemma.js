@@ -486,8 +486,8 @@ export class PanelDilemmaController {
             <span class="meta-pill">⚖️ ${tier.descriptionKey ? t(tier.descriptionKey, tier.descriptionDefault) : tier.descriptionDefault}</span>
             <span class="meta-pill text-cyan">⏱️ ${t('mandateTermDays', 'Day {day} of 30 • Next Rotation in {hours}h').replace('{day}', dayInTerm).replace('{hours}', hoursToNextRot)}</span>
             <span class="meta-pill text-green">🌐 ${t('confederalTrust', 'Confederal Trust')}: ${this.sim.peerReview.confederalTrust}/100</span>
-            <a href="https://one-commons.github.io/#constitution" target="_blank" rel="noopener noreferrer" class="meta-pill meta-pill-link" style="text-decoration: none; color: #34d399; font-weight: 600;" title="Explore the 46 Articles of the Living Constitution">
-              📜 ${t('readConstitutionLink', 'Living Constitution (46 Articles) ↗')}
+            <a href="https://one-commons.github.io/#constitution" target="_blank" rel="noopener noreferrer" class="meta-pill meta-pill-link" style="text-decoration: none; color: #34d399; font-weight: 600;" title="Explore the articles of the Living Constitution">
+              📜 ${t('readConstitutionLink', 'Living Constitution ↗')}
             </a>
           </div>
         </div>

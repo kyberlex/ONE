@@ -2227,6 +2227,8 @@ Chapter I today: 808. Art. 1.8 as drafted in section 5 with its heading: 220. Pa
 
 **Next action:** held at Stage 1 by maintainer decision. When opened: red team H1–H3 against RED-1 to RED-6; align (d) with SIM-QA-25 so that one article carries children's bodily integrity; compression disclosure against the four v1.0 points.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-25: Lost Provision — Children**
@@ -2359,6 +2361,8 @@ Point 1 is the one sentence for Chapter I (about forty words as sketched; Chapte
 
 **Next action (after the red team):** maintainer decisions D-25.1 to D-25.11; a specialist for every age and for the protective measure; then text as hypothesis, shown beside the current text, with a second red-team pass.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-26: Lost Provision — Sentient Animals**
@@ -2402,6 +2406,8 @@ Point 1 is the one sentence for Chapter I (about forty words as sketched; Chapte
 
 **Next action:** held at Stage 1 by maintainer decision. When opened: thermodynamic check of the calorie floor under H1/H2 (SIMONE, synthetic); red team RED-1 to RED-7; compression disclosure against the v1.0 points of XII.3 and XII.4.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-27: Lost Provision — Gene Therapy**
@@ -2436,6 +2442,8 @@ Point 1 is the one sentence for Chapter I (about forty words as sketched; Chapte
 
 **Next action:** held at Stage 1 by maintainer decision. When opened: resolve the Art. 1.2.1 tension (which cases a ban covers); red team H1–H3 against RED-1 to RED-6; Chapter I ceiling check (instruction 10a); compression disclosure against the three v1.0 points.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-28: Lost Provision — Contraception and Coercive Population Control**
@@ -2466,6 +2474,8 @@ Point 1 is the one sentence for Chapter I (about forty words as sketched; Chapte
 * **H3, prohibition both ways:** H1 plus an explicit bar on allocations or penalties tied to the number of children, in either direction.
 
 **Next action:** held at Stage 1 by maintainer decision. When opened: red team H1–H3 against RED-1 to RED-5; align adolescent access with SIM-QA-25; Chapter I ceiling check (instruction 10a); compression disclosure against the two v1.0 points.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
 
 ---
 
@@ -2635,6 +2645,8 @@ Under rule 10a(5), Chapter VII would then receive further detail in Organic Law 
 
 **Next action (revision 1):** maintainer decisions D-29.4 to D-29.9 (board); after them, the purple patch is revised and the docket moves to Stage 3.
 
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/F_data_register_governance.md; text merged into the master.
 
 ---
 
@@ -2832,6 +2844,8 @@ A seed node of 60 persons, 80% contributing; installed capacity (land, water, en
 
 
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/D_allocation_family_basins.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-31: AI and Robots as the Labour Engine**
@@ -2959,6 +2973,8 @@ Points 1 to 5 and 7 change a prohibition, a right or who answers, so the placeme
 
 **Next action:** maintainer decisions D-31.1 to D-31.6; then article text and Organic Law draft as hypothesis, with a second red-team pass on the wording; a SIMONE task for RED-8 and RED-9 before any number; primary-source check on model backdoors.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/C_machines_guilds.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-32: Guilds — Who Executes Day to Day**
@@ -3076,6 +3092,8 @@ Points 1, 3, 6 and 7 and the open entry of point 2 concern the powers of bodies 
 **Maintainer decision 2026-11-20 (conflicts batch, conflict 12):** a guild is the named steward of its mandate and of the machines it works; it answers as a group, by review of the facts and by loss of the mandate (point 1 of section 4.4); no single member answers for the guild. Recorded in full in SIM-QA-31. This does not decide the other points of D-32.1.
 
 **Next action:** maintainer decisions D-32.1 to D-32.6; then article text and Organic Law draft as hypothesis, with a second red-team pass on the wording; a load estimate for oversight seats and outside peers before any number.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/C_machines_guilds.md; text merged into the master.
 
 ---
 
@@ -3206,6 +3224,8 @@ A new jurisdiction and its consequences touch rights, so the core stays in the C
 
 **Next action:** maintainer decisions D-33.1 to D-33.6; then article text and Organic Law definitions as hypothesis, each definition red-teamed again against RED-6; case-load estimate before any number; legal review.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/B_justice_force.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-34: Allocation Above the Survival Floor**
@@ -3322,6 +3342,8 @@ Chapter I cannot take the care sentence without a ceiling decision or a move (in
 **Maintainer decision 2026-11-20 (conflicts batch, conflict 5, [`conflicts_decision_batch_2026-11-20.md`](conflicts_decision_batch_2026-11-20.md)):** the energy allotment is **per person**, and it is enforced by the meter in the dwelling, which reports nothing but the total of its branch (SIM-QA-41 point 2, design proposal A). The red team's pick, adopted. This settles the first guard of D-34.2 (the allotment per person); the second guard (minimum shared residence before succession) and "or something stronger" stay open. *Residuals:* a device that enforces can be tampered with unseen; the number of persons in a dwelling must reach the device (the sealed household record of SIM-QA-36). A specialist reads the design before any wording. Direction only.
 
 **Next action:** maintainer decisions D-34.1 to D-34.7; then article text and Organic Law draft as hypothesis, with a second red-team pass; the signal to a specialist before any parameter; a SIMONE or script estimate of dwelling turnover before any number.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/D_allocation_family_basins.md; text merged into the master.
 
 ---
 
@@ -3447,6 +3469,8 @@ This docket mostly removes words from Chapter I. Art. 1.4.3 holds 141 words; a v
 
 **Next action:** maintainer decisions D-35.1 to D-35.6; then a redraft of Art. 1.4.3 and the sentence for Art. 4.5.1 as hypothesis, shown beside the current text, with a second red-team pass; align with SIM-QA-42 on who may amend before the first assemblies exist.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/E_frame_foundation.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-36: Personal Status and Family**
@@ -3562,6 +3586,8 @@ Three dockets now ask for the remaining room in Chapter II. The conflict goes to
 **Maintainer decision 2026-11-20 (D-36.2, rest; conflicts batch, conflict 7, items 7c and 7d):** RED-13 (the age of consent) goes to SIM-QA-25 and SIM-QA-33, with the rule recorded there. RED-10 (leaving with the child) stays here as a matter of residence: the consent of every recorded carer, or the decision of the outside panel (point 5 of section 4.4). **D-36.2 is fully decided.**
 
 **Next action:** maintainer decisions D-36.1 to D-36.6; then article text and Organic Law draft as hypothesis, with a second red-team pass; align the records with SIM-QA-29 and SIM-QA-41; reading by a family lawyer and a child-protection practitioner.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/D_allocation_family_basins.md; text merged into the master.
 
 ---
 
@@ -3689,6 +3715,8 @@ Every point concerns a power over persons or a right, so the core stays in the C
 
 **Next action:** maintainer decisions D-37.2 to D-37.9; then the D-3 sentence and the article text as hypothesis, shown beside the current text, with a second red-team pass; reading by people with practice in restraint and in defence.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/B_justice_force.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-38: Rich and Poor Basins**
@@ -3802,6 +3830,8 @@ The floor, the duty of solidarity and the order of point 4 are rights and duties
 **Maintainer decision 2026-11-20 (D-38.6; conflicts batch, conflict 11, [`conflicts_decision_batch_2026-11-20.md`](conflicts_decision_batch_2026-11-20.md)):** closure under Art. 3.1.6 is **the goal the audit measures, not a condition.** The audit publishes the gap. Three kinds of input are counted as what they are and are not a failure: certified solidarity for Tier 1; the compacts of Art. 10.3.2 at the level where they close (the bioregion, not the city); imports during the building of a node, with a plan to end them. Each exception is certified from outside and has a term. A machine counts only as far as it is locally maintainable (SIM-QA-31 point 6). Failure is Tier 1 in fact not delivered (SIM-QA-35 point 6). The red team's pick, adopted. *Consequences:* Art. 3.1.6 is **weakened** from a condition to a measure with exceptions: a compression disclosure line, a decision of its own at drafting; an exception renewed each year can become permanent dependence; the level of closure and the donor share are `NOT_RUN` (RED-3, RED-4), and no figure is written before those SIMONE runs. Direction only; no wording.
 
 **Next action:** the two SIMONE tasks (maximum share donors can carry; how far each flow can be carried), entered in `simone/TODO.md` on maintainer go; maintainer decisions D-38.2 to D-38.7; then article text and Organic Law draft as hypothesis, with a second red-team pass.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/D_allocation_family_basins.md; text merged into the master.
 
 ---
 
@@ -3928,6 +3958,8 @@ Under O-A, lines 1 and 2 are touched by the protective hold only.
 **Maintainer decisions 2026-11-20 (Chapter I batch 2, [`chapter_i_decision_batch_2_2026-11-20.md`](chapter_i_decision_batch_2_2026-11-20.md); answered item by item; directions only):** **item 1b:** where nobody can be asked in time, a clinician may give what is needed to save life or prevent grave harm, unless the person's refusal is known. **Item 1c** (D-39.7): the present refusal prevails for anything done to the body, so no medication is ever forced; the advance statement governs everything else. **Item 1d** (D-39.8 in part): anyone may keep a person who cannot judge the danger from immediate harm; a continuing restriction needs a jury drawn from outside to find the incapacity, with periodic review, the least restriction that works, and an Advocate. **Item 1e** (D-39.8): a new docket, SIM-QA-43, for the detail. **Item 2** (D-39.3): three readers for the protective hold (a clinician of acute mental-health emergencies; a person who has been held under such a measure; a lawyer of mental-health detention), the eight questions of the batch file, read together with item 1d; the place in Draft C stays open and nothing about the hold is worded until the reading. **The maintainer finds the readers.**
 
 **Next action:** maintainer decisions D-39.2 to D-39.9; then article text and Organic Law draft as hypothesis, shown beside the current text, with a second red-team pass; specialist review before any merge.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
 
 ---
 
@@ -4081,6 +4113,8 @@ The sentence, the gate rule, the rule that an article leaves S only through a ga
 
 **Next action:** maintainer decisions D-40.2 to D-40.10; then the Chapter IX text as hypothesis with a second red-team pass; the template to counsel in the country of the first node; a cost estimate of mandatory payments per member before any figure.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/E_frame_foundation.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-41: A General Rule on Personal Data**
@@ -4203,6 +4237,8 @@ The principle is a right and stays in the Constitution; everything else is Organ
 **Maintainer decision 2026-11-20 (conflicts batch, conflict 10):** the line between records is confirmed: acts of bodies and guilds are recorded and public; records about a person are held by that person, who may give them as evidence (messages, recordings and videos of their own included) and is never made to. Recording what is done to oneself is not the profiling of point 1; following a person to record them over time is. This does not decide D-41.2.
 
 **Next action:** maintainer decisions D-41.2 to D-41.9; then the principle and the Organic Law draft as hypothesis, with a second red-team pass and one statement of each rule shared with SIM-QA-29 and SIM-QA-20; specialist privacy review and a cryptographer's reading before any merge.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/F_data_register_governance.md; text merged into the master.
 
 ---
 
@@ -4346,6 +4382,8 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 
 **Next action:** maintainer decisions D-42.3 to D-42.11; the eleven questions of D-42.2 and section 5.4 to Swiss counsel; then the German deed redrafted first and Part A after it, as hypothesis, with a second red-team pass; nothing in `foundation/` changes before that.
 
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/E_frame_foundation.md; text merged into the master.
+
 ---
 
 ## **SIM-QA-43: Adults Who Cannot Decide**
@@ -4379,6 +4417,8 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 * **H5, two opinions:** the jury hears two clinicians who have not conferred, and the person.
 
 **Next action:** held at Stage 1 until the readers of the protective hold (SIM-QA-39, batch 2 item 2) have read it together with this subject; then red team.
+
+**Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
 
 ---
 

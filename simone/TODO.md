@@ -151,6 +151,15 @@ Foundation ONE will **only** be legally chartered under Swiss Civil Law (ZGB Art
     6. [ ] Tests: stocks conserved; no sanction ever reduces Tier 1 or eligibility; free-rider share 0 docks with the existing ODE; same seed gives the same run.
     7. [ ] Sweep script `examples/run_free_rider_threshold.jl`: share 0 to 0.6, ladder on and off, 50 seeds each; `C_crit` by bisection with a confidence band.
     8. [ ] Results file `benchmarks/results/challenge1_free_rider_threshold_results.md`, labelled synthetic and not externally reviewed; compare with `sim_qa_30_seed_node_capacity.py`; add a short smoke run of the script to CI.
+- [ ] **Task 8.0b: Challenge 3a, Maximum Donor Share for Tier 1 Solidarity, internal run** *(requested 2026-12-15 by `SIM-QA-38`, residual RED-3; decided on maintainer delegation; first internal, then queued for external review under Task 8.1)*
+  - Goal: the largest share of surplus a donor basin can give each year, as capacity and as flows, without its own Tier 1, Tier 2 or the reserves of Art. 3.5.2 falling below their floors, per flow (energy, food, water, equipment).
+  - Build on Layer 1 (`src/layer1_leontief.jl`, `data/leontief_12sector_matrix.json`) with two or more coupled basins; do not start a new model.
+  - Add: (1) donor and recipient basins with different carrying capacities; (2) transfers of installed capacity (one-off, with Weibull wear and local maintainability) against transfers of flows (yearly); (3) shocks (drought, poor harvest) in the donor.
+  - Output: the donor share per flow at which a donor first breaches its own Tier 1, Tier 2 or reserves, with a confidence band over seeds; a results file in `benchmarks/results/`, labelled synthetic and not externally reviewed; then update `SIM-QA-38` and the cap in OL-29 point 5.
+- [ ] **Task 8.0c: Challenge 3b, Transport Limit of Each Flow, internal run** *(requested 2026-12-15 by `SIM-QA-38`, residual RED-4; same status as Task 8.0b)*
+  - Goal: for water, food, energy and equipment, the distance and terrain at which delivering a unit costs more exergy than the unit is worth to the recipient's Tier 1, and the comparison with delivering capacity instead.
+  - Inputs from cited sources only (pumping head, rail and road exergy per tonne-km, grid losses per km); every value labelled with its source or `PROVISIONAL — UNVERIFIED`.
+  - Output: a table of limits per flow and the cases where capacity beats flows; a results file in `benchmarks/results/`; then update `SIM-QA-38` and OL-29 points 2 and 5.
 - [ ] **Task 8.1: Pillar 1 (Biophysical Economics) Stress-Test**
   - Co-Steward of Economy runs abiotic deficit shocks through `Simone.jl` with external heterodox/ecological economists. Includes external review of Task 8.0.
 - [ ] **Task 8.2: Pillar 2 (Governance & Law) Stress-Test**
