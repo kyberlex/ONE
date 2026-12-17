@@ -98,7 +98,9 @@
     "article_singular": "Article",
     "article_plural": "Articles",
     "no_results": "Aucun article ne correspond à vos critères de recherche.",
-    "badge_available": "Complète & Disponible"
+    "badge_available": "Complète & Disponible",
+    "copy_link": "Copier le lien vers cet article",
+    "link_copied": "Lien copié"
   },
   "roadmap": {
     "title": "Bâtir un Nœud Graine Autonome",

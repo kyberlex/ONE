@@ -98,7 +98,9 @@
     "article_singular": "Articolo",
     "article_plural": "Articoli",
     "no_results": "Nessun articolo corrisponde ai criteri di ricerca.",
-    "badge_available": "Completa e Disponibile"
+    "badge_available": "Completa e Disponibile",
+    "copy_link": "Copia il link a questo articolo",
+    "link_copied": "Link copiato"
   },
   "roadmap": {
     "title": "Come Costruire un Nodo Seme Autonomo",

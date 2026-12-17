@@ -98,7 +98,9 @@
     "article_singular": "Madde",
     "article_plural": "Maddeler",
     "no_results": "Aramanızla eşleşen anayasa maddesi bulunamadı.",
-    "badge_available": "Tam ve Mevcut"
+    "badge_available": "Tam ve Mevcut",
+    "copy_link": "Bu maddenin bağlantısını kopyala",
+    "link_copied": "Bağlantı kopyalandı"
   },
   "roadmap": {
     "title": "Özerk Bir Tohum Düğümü Nasıl İnşa Edilir",

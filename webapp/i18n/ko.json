@@ -98,7 +98,9 @@
     "article_singular": "조",
     "article_plural": "개 조항",
     "no_results": "검색 조건과 일치하는 헌법 조항이 없습니다.",
-    "badge_available": "완전 및 이용 가능"
+    "badge_available": "완전 및 이용 가능",
+    "copy_link": "이 조항 링크 복사",
+    "link_copied": "링크가 복사되었습니다"
   },
   "roadmap": {
     "title": "자율 씨앗 노드를 구축하는 법",

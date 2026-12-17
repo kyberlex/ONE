@@ -2101,6 +2101,60 @@ video::cue {
   border-color: var(--border-subtle);
 }
 
+/* DIRECT ARTICLE LINKS (#art-4.3) */
+.article-card {
+  scroll-margin-top: 96px;
+}
+
+.article-card.art-flash {
+  animation: art-flash 2.2s ease-out;
+}
+
+@keyframes art-flash {
+  0%, 35% {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.25);
+  }
+  100% {
+    border-color: var(--border-hairline);
+    box-shadow: none;
+  }
+}
+
+.article-link-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin: 0 6px 0 10px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.article-card:hover .article-link-btn,
+.article-link-btn:focus-visible {
+  opacity: 1;
+}
+
+.article-link-btn:hover {
+  color: var(--accent-cyan);
+  border-color: var(--border-subtle);
+}
+
+.article-link-btn.copied {
+  opacity: 1;
+  color: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+}
+
 .article-header {
   display: flex;
   justify-content: space-between;

@@ -98,7 +98,9 @@
     "article_singular": "مادة",
     "article_plural": "مواد",
     "no_results": "لا توجد مواد تطابق معايير البحث الخاصة بك.",
-    "badge_available": "مكتملة ومتاحة"
+    "badge_available": "مكتملة ومتاحة",
+    "copy_link": "نسخ رابط هذه المادة",
+    "link_copied": "تم نسخ الرابط"
   },
   "roadmap": {
     "title": "كيفية بناء عقدة بذرية ذاتية الحكم",

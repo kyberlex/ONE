@@ -98,7 +98,9 @@
     "article_singular": "Artikel",
     "article_plural": "Artikel",
     "no_results": "Keine Artikel entsprechen Ihren Suchkriterien.",
-    "badge_available": "Vollständig & Verfügbar"
+    "badge_available": "Vollständig & Verfügbar",
+    "copy_link": "Link zu diesem Artikel kopieren",
+    "link_copied": "Link kopiert"
   },
   "roadmap": {
     "title": "Aufbau Eines Autonomen Saatknotens",

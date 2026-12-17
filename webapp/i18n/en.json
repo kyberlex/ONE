@@ -98,7 +98,9 @@
     "article_singular": "Article",
     "article_plural": "Articles",
     "no_results": "No articles match your search criteria.",
-    "badge_available": "Complete & Available"
+    "badge_available": "Complete & Available",
+    "copy_link": "Copy link to this article",
+    "link_copied": "Link copied"
   },
   "roadmap": {
     "title": "How to Build an Autonomous Seed Node",

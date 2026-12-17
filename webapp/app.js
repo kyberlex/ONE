@@ -166,7 +166,7 @@
     syncFooterNavigation();
 
     // Resilient deep-link anchor navigation after dynamic DOM population
-    handleInitialHashNavigation();
+    if (!openArticleFromHash()) handleInitialHashNavigation();
   }
 
   // Internationalization (i18n) Engine
@@ -546,6 +546,7 @@
   function setupEventListeners() {
     // Navigation link highlighting
     window.addEventListener('hashchange', handleRoute);
+    window.addEventListener('hashchange', openArticleFromHash);
     handleRoute();
 
     // Brand Logo Click -> smooth scroll to top (Home)
@@ -849,7 +850,8 @@
 
   // Handle active navigation state
   function handleRoute() {
-    const hash = window.location.hash || '#manifesto';
+    const rawHash = window.location.hash || '#manifesto';
+    const hash = window.ONEArticleLinks?.isArticleHash(rawHash) ? '#constitution' : rawHash;
     elements.navLinks.forEach(link => {
       if (link.getAttribute('href') === hash) {
         link.classList.add('active');
@@ -857,6 +859,30 @@
         link.classList.remove('active');
       }
     });
+  }
+
+  // Direct article links (#art-4.3, #art-4.3.1): open the chapter, scroll, highlight.
+  // Returns false when the hash is not an article link.
+  function openArticleFromHash() {
+    const links = window.ONEArticleLinks;
+    if (!links || !links.isArticleHash(window.location.hash)) return false;
+    const header = elements.header || document.querySelector('.site-header');
+    const headerHeight = header ? header.offsetHeight : 80;
+    const code = links.parseHash(window.location.hash);
+    const chap = links.findChapter(state.constitution, code);
+    if (!chap) {
+      const section = document.getElementById('constitution');
+      if (section) requestAnimationFrame(() => links.scrollToElement(section, headerHeight));
+      return true;
+    }
+    state.searchTerm = '';
+    if (elements.searchInput) elements.searchInput.value = '';
+    state.activeChapter = chap.number;
+    state.openChapters.add(chap.number);
+    renderConstitutionTabs();
+    renderConstitutionArticles();
+    links.focusArticle(code, headerHeight);
+    return true;
   }
 
   // Resilient Anchor Navigation Handler for Initial Page Load & External Deep Links
@@ -2102,14 +2128,16 @@
 
       if (matchingArticles.length === 0) return '';
 
+      const copyLinkLabel = state.translations?.const?.copy_link || 'Copy link to this article';
       const articlesHtml = matchingArticles.map(art => {
+        const artCode = art.id.replace(/^Article\s*/i, '').trim();
         // Strip markdown hashes and numbers for clean preview snippet
         const cleanSnippet = art.text.replace(/^[#*-\s\d.]+/gm, '').slice(0, 115).trim() + '...';
         const isMatched = state.searchTerm.length > 0;
         const shouldBeOpen = state.allExpanded || isMatched;
 
         return `
-          <div class="article-card glass-panel ${shouldBeOpen ? 'open' : ''} ${isMatched ? 'match' : ''}">
+          <div class="article-card glass-panel ${shouldBeOpen ? 'open' : ''} ${isMatched ? 'match' : ''}" id="art-${artCode}">
             <div class="article-header">
               <div class="article-title-wrap">
                 <span class="article-id-badge">${art.id}</span>
@@ -2118,6 +2146,9 @@
                   <span class="article-preview-line">${cleanSnippet}</span>
                 </div>
               </div>
+              <button type="button" class="article-link-btn" data-art-link="${artCode}" title="${copyLinkLabel}" aria-label="${copyLinkLabel}">
+                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14a5 5 0 007.07 0l3-3a5 5 0 00-7.07-7.07l-1.5 1.5M14 10a5 5 0 00-7.07 0l-3 3a5 5 0 007.07 7.07l1.5-1.5"/></svg>
+              </button>
               <svg class="article-chevron" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
             </div>
             <div class="article-body">
@@ -2184,6 +2215,14 @@
           e.preventDefault();
           header.click();
         }
+      });
+    });
+
+    // Copy-link buttons next to each article
+    const copiedLabel = tConst.link_copied || 'Link copied';
+    elements.articlesList.querySelectorAll('.article-link-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        window.ONEArticleLinks?.copyLink(btn.getAttribute('data-art-link'), btn, copiedLabel);
       });
     });
 

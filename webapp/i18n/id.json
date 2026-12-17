@@ -98,7 +98,9 @@
     "article_singular": "Pasal",
     "article_plural": "Pasal",
     "no_results": "Tidak ada pasal yang cocok dengan pencarian Anda.",
-    "badge_available": "Lengkap & Tersedia"
+    "badge_available": "Lengkap & Tersedia",
+    "copy_link": "Salin tautan ke artikel ini",
+    "link_copied": "Tautan disalin"
   },
   "roadmap": {
     "title": "Cara Membangun Simpul Benih Mandiri",

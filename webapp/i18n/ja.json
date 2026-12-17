@@ -98,7 +98,9 @@
     "article_singular": "条",
     "article_plural": "条文",
     "no_results": "検索条件に一致する条文は見つかりませんでした。",
-    "badge_available": "完成・利用可能"
+    "badge_available": "完成・利用可能",
+    "copy_link": "この条文へのリンクをコピー",
+    "link_copied": "リンクをコピーしました"
   },
   "roadmap": {
     "title": "自律型シードノードの構築法",

@@ -98,7 +98,9 @@
     "article_singular": "条",
     "article_plural": "条款",
     "no_results": "没有找到符合您检索条件的宪法条款。",
-    "badge_available": "完整且可用"
+    "badge_available": "完整且可用",
+    "copy_link": "复制本文链接",
+    "link_copied": "链接已复制"
   },
   "roadmap": {
     "title": "如何构建自主种子节点",

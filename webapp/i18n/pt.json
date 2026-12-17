@@ -98,7 +98,9 @@
     "article_singular": "Artigo",
     "article_plural": "Artigos",
     "no_results": "Nenhum artigo corresponde aos critérios de pesquisa.",
-    "badge_available": "Completa e Disponível"
+    "badge_available": "Completa e Disponível",
+    "copy_link": "Copiar ligação para este artigo",
+    "link_copied": "Ligação copiada"
   },
   "roadmap": {
     "title": "Construir um Nó Semente Autônomo",

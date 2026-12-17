@@ -98,7 +98,9 @@
     "article_singular": "Artículo",
     "article_plural": "Artículos",
     "no_results": "Ningún artículo coincide con los criterios de búsqueda.",
-    "badge_available": "Completa y Disponible"
+    "badge_available": "Completa y Disponible",
+    "copy_link": "Copiar enlace a este artículo",
+    "link_copied": "Enlace copiado"
   },
   "roadmap": {
     "title": "Construir un Nodo Semilla Autónomo",
