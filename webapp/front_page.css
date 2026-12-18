@@ -37,21 +37,13 @@
   text-align: left;
 }
 
-.five-quote {
-  quotes: "\201C" "\201D";
+.five-title {
+  margin: 0;
   font-family: var(--font-heading);
-  font-size: 1.12rem;
+  font-size: 1.25rem;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.25;
   color: var(--text-main);
-}
-
-.five-quote::before {
-  content: open-quote;
-}
-
-.five-quote::after {
-  content: close-quote;
 }
 
 .five-answer {
