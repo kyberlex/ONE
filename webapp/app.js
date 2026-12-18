@@ -2243,10 +2243,30 @@
         const query = chip.getAttribute('data-query');
         if (elements.chatInput) {
           elements.chatInput.value = query;
-          handleUserChatMessage();
+          handleUserChatMessage().catch(err => console.error('Quick question failed:', err));
+          revealLatestQuestion();
         }
       });
     });
+  }
+
+  // Bring the chat panel on screen and show the latest question with its answer below it
+  function revealLatestQuestion() {
+    const history = elements.chatHistory;
+    if (!history) return;
+    const panel = history.closest('.arena-chat') || history;
+    // Run after the answer is appended (local answers land after 140 ms).
+    // Inner scroll is instant (the page sets scroll-behavior: smooth globally),
+    // because a smooth inner scroll still running cancels the page scroll.
+    setTimeout(() => {
+      const userMsgs = history.querySelectorAll('.chat-msg.user');
+      const last = userMsgs[userMsgs.length - 1];
+      if (last) {
+        const offset = last.getBoundingClientRect().top - history.getBoundingClientRect().top;
+        history.scrollTo({ top: history.scrollTop + offset - 8, behavior: 'instant' });
+      }
+      requestAnimationFrame(() => panel.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+    }, 250);
   }
 
   // Render Arena Scenario Chips (focused on core verified stress-test exploits)
