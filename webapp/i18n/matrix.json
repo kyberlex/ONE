@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:17:07.251928",
+  "generated_at": "2026-12-18T02:37:34.169037",
   "total_ui_keys": 480,
   "languages": [
     {
@@ -4651,7 +4651,7 @@
     {
       "key": "front.c5_a",
       "section": "front",
-      "en_val": "No law, no sentence and no rationing can be handed to an AI.",
+      "en_val": "No law, no court sentence and no rationing can be handed to an AI.",
       "statuses": {
         "en": "CANONICAL",
         "it": "TRANSLATED",
@@ -4693,7 +4693,7 @@
     {
       "key": "front.c6_a",
       "section": "front",
-      "en_val": "Surveillance or profiling of a person, by anyone, is a crime.",
+      "en_val": "Algorithmic surveillance, biometric tracking or profiling of a person is a crime. Public sensors measure only non-personal data, such as water, soil and energy.",
       "statuses": {
         "en": "CANONICAL",
         "it": "TRANSLATED",
@@ -4819,7 +4819,7 @@
     {
       "key": "front.c9_a",
       "section": "front",
-      "en_val": "Decisions are taken at the lowest level possible. Higher assemblies can't override local ones, except to stop pollution that reaches others, protect shared water or defend basic rights.",
+      "en_val": "Decisions are taken at the lowest level possible. Higher assemblies can't override local ones, except to stop pollution that reaches others, protect shared groundwater or defend basic rights.",
       "statuses": {
         "en": "CANONICAL",
         "it": "TRANSLATED",
