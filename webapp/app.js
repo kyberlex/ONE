@@ -477,7 +477,7 @@
   }
 
   function syncVideoSubtitles(lang) {
-    const videoIds = ['explainerVideoPlayer', 'heroVideoPlayer'];
+    const videoIds = ['explainerVideoPlayer', 'heroVideoPlayer', 'warsVideoPlayer'];
     const targetLang = (lang || 'en').toLowerCase().trim();
 
     videoIds.forEach(id => {

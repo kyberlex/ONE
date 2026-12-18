@@ -43,6 +43,7 @@
 
   <!-- Master Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261217">
+  <link rel="stylesheet" href="front_page.css?v=20261218">
 
   <!-- Privacy-Friendly Analytics (Zero-Cookie, Open-Source Commons); see ANALYTICS.md -->
   <script src="analytics.js?v=20261215"></script>
@@ -72,20 +73,27 @@
 
       <nav>
         <ul class="nav-menu" id="navMenu">
-          <li><a href="#synoptic" class="nav-link" id="navSynoptic" data-i18n="nav.overview">Overview</a></li>
-          <li><a href="#co-stewards" class="nav-link" id="navStewards" data-i18n="nav.stewards">Co-Stewards</a></li>
+          <li><a href="#five-minutes" class="nav-link" id="navFive" data-i18n="nav.five">5 minutes</a></li>
           <li><a href="#constitution" class="nav-link" id="navConstitution"
               data-i18n="nav.constitution">Constitution</a></li>
-          <li><a href="#benchmark" class="nav-link" id="navBenchmark" data-i18n="nav.benchmark">AI Benchmark</a></li>
-          <li><a href="#roadmap" class="nav-link" id="navRoadmap" data-i18n="nav.roadmap">Roadmap</a></li>
-          <li><a href="#challenge" class="nav-link" id="navChallenge" data-i18n="nav.challenge">Challenge</a></li>
-          <li><a href="#books" class="nav-link" id="navBooks" data-i18n="nav.thrillers">Thrillers</a></li>
-          <li><a href="https://kyberlex.github.io/ONE/" target="_blank" rel="noopener noreferrer"
-              class="nav-link nav-link-simulator" id="navSimulator"
-              title="O.N.E. Interactive Platform (Living Commons Game & O-ASIS Sandbox)" data-i18n="nav.simulator">🎮
-              Play & Simulate ↗</a></li>
-          <li><a href="https://github.com/kyberlex/one/discussions" target="_blank" rel="noopener noreferrer"
-              class="nav-link" id="navForum" title="O.N.E. Dialectic Forum & RFC Proposals">Forum / RFC ↗</a></li>
+          <li><a href="#challenge" class="nav-link" id="navChallenge" data-i18n="nav.break_it">Break it</a></li>
+          <li><a href="#books" class="nav-link" id="navBooks" data-i18n="nav.books">Books</a></li>
+          <li class="nav-more">
+            <button type="button" class="nav-more-btn" id="navMoreBtn" aria-expanded="false" aria-controls="navMoreMenu">
+              <span data-i18n="nav.more">More</span> ▾</button>
+            <ul class="nav-more-menu" id="navMoreMenu">
+              <li><a href="#synoptic" class="nav-link" id="navSynoptic" data-i18n="nav.overview">Overview</a></li>
+              <li><a href="#co-stewards" class="nav-link" id="navStewards" data-i18n="nav.stewards">Co-Stewards</a></li>
+              <li><a href="#benchmark" class="nav-link" id="navBenchmark" data-i18n="nav.benchmark">AI Benchmark</a></li>
+              <li><a href="#roadmap" class="nav-link" id="navRoadmap" data-i18n="nav.roadmap">Roadmap</a></li>
+              <li><a href="https://kyberlex.github.io/ONE/" target="_blank" rel="noopener noreferrer"
+                  class="nav-link nav-link-simulator" id="navSimulator"
+                  title="O.N.E. Interactive Platform (Living Commons Game & O-ASIS Sandbox)" data-i18n="nav.simulator">🎮
+                  Play & Simulate ↗</a></li>
+              <li><a href="https://github.com/kyberlex/one/discussions" target="_blank" rel="noopener noreferrer"
+                  class="nav-link" id="navForum" title="O.N.E. Dialectic Forum & RFC Proposals">Forum / RFC ↗</a></li>
+            </ul>
+          </li>
         </ul>
       </nav>
 
@@ -130,74 +138,155 @@
       <div class="container hero-content">
         <div class="hero-grid">
           <div class="hero-text-col">
-            <div class="hero-tag" data-i18n="hero.tag">An Open-Source Civil Architecture for the Post-Labor Transition
-            </div>
+            <div class="hero-tag" data-i18n="front.hero_tag">A draft constitution, open to attack</div>
             <h1 class="hero-title">
-              <span data-i18n="hero.title_part1">When machines do the work,</span><br>
-              <span class="hero-gradient" data-i18n="hero.title_part2">humanity inherits the Earth.</span>
+              <span data-i18n="front.hero_title_1">When machines take your job,</span>
+              <span class="hero-gradient" data-i18n="front.hero_title_2">how do you eat?</span>
             </h1>
-            <p class="hero-subtitle" data-i18n="hero.subtitle">
-              Artificial Intelligence and robotics are eliminating wage labor forever. Instead of descending into
-              corporate techno-feudalism,
-              <strong>Open Networked Earth (O.N.E.)</strong> turns automation into human emancipation:
-              guaranteed food, housing, energy, and healthcare for every person alive — governed by ordinary citizen
-              juries, not politicians.
-            </p>
-
-            <!-- Decisive CTAs: 2 Primary Paths -->
+            <p class="hero-subtitle" data-i18n="front.hero_desc">O.N.E. is one complete answer: food, housing and care that don't depend on a wage, decisions taken by citizens drawn by lot, and no AI in charge. It's free, open and unfinished.</p>
             <div class="hero-actions">
-              <a href="#synoptic" class="btn btn-primary" id="heroSynopticBtn">
-                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-                <span data-i18n="hero.btn_discover">Discover O.N.E. →</span>
-              </a>
-              <a href="#co-stewards" class="btn btn-secondary" id="heroStewardsBtn">
-                <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                </svg>
-                <span data-i18n="hero.btn_stewards">Build (Co-Steward)</span>
-              </a>
+              <a href="#five-minutes" class="btn btn-primary" id="heroFiveBtn" data-i18n="front.btn_read">Read it in 5 minutes</a>
+              <a href="#challenge" class="btn btn-secondary" id="heroBreakBtn" data-i18n="front.btn_break">Try to break it</a>
             </div>
           </div>
 
           <div class="hero-media-col">
-            <!-- Visual Reel: Civilizational Prologue (9:16 Vertical Video) -->
             <div class="hero-prologue-card glass-panel" id="heroPrologueCard">
               <div class="video-responsive-wrapper" id="heroVideoWrapper">
                 <video id="heroVideoPlayer" controls playsinline preload="metadata"
-                  poster="assets/hero_video_poster_9_16.jpg">
-                  <source src="assets/videos/one-wars-remastered.mp4" type="video/mp4">
+                  poster="assets/work_video_poster_9_16.jpg">
+                  <source src="assets/videos/one-work.mp4" type="video/mp4">
                   <!-- Multi-Language Subtitles (Auto-synchronized with UI language) -->
-                  <track kind="subtitles" label="English" srclang="en" src="assets/subtitles/wars_en.vtt" default>
-                  <track kind="subtitles" label="Italiano" srclang="it" src="assets/subtitles/wars_it.vtt">
-                  <track kind="subtitles" label="Español" srclang="es" src="assets/subtitles/wars_es.vtt">
-                  <track kind="subtitles" label="Français" srclang="fr" src="assets/subtitles/wars_fr.vtt">
-                  <track kind="subtitles" label="Deutsch" srclang="de" src="assets/subtitles/wars_de.vtt">
-                  <track kind="subtitles" label="Português" srclang="pt" src="assets/subtitles/wars_pt.vtt">
-                  <track kind="subtitles" label="Русский" srclang="ru" src="assets/subtitles/wars_ru.vtt">
-                  <track kind="subtitles" label="中文" srclang="zh" src="assets/subtitles/wars_zh.vtt">
-                  <track kind="subtitles" label="日本語" srclang="ja" src="assets/subtitles/wars_ja.vtt">
-                  <track kind="subtitles" label="한국어" srclang="ko" src="assets/subtitles/wars_ko.vtt">
-                  <track kind="subtitles" label="العربية" srclang="ar" src="assets/subtitles/wars_ar.vtt">
-                  <track kind="subtitles" label="हिन्दी" srclang="hi" src="assets/subtitles/wars_hi.vtt">
-                  <track kind="subtitles" label="Bahasa Indonesia" srclang="id" src="assets/subtitles/wars_id.vtt">
-                  <track kind="subtitles" label="Türkçe" srclang="tr" src="assets/subtitles/wars_tr.vtt">
-                  Your browser does not support HTML5 video playback.
+                  <track kind="subtitles" label="English" srclang="en" src="assets/subtitles/work_en.vtt" default>
+                  <track kind="subtitles" label="Italiano" srclang="it" src="assets/subtitles/work_it.vtt">
+                  <track kind="subtitles" label="Español" srclang="es" src="assets/subtitles/work_es.vtt">
+                  <track kind="subtitles" label="Français" srclang="fr" src="assets/subtitles/work_fr.vtt">
+                  <track kind="subtitles" label="Deutsch" srclang="de" src="assets/subtitles/work_de.vtt">
+                  <track kind="subtitles" label="Português" srclang="pt" src="assets/subtitles/work_pt.vtt">
+                  <track kind="subtitles" label="Русский" srclang="ru" src="assets/subtitles/work_ru.vtt">
+                  <track kind="subtitles" label="中文" srclang="zh" src="assets/subtitles/work_zh.vtt">
+                  <track kind="subtitles" label="日本語" srclang="ja" src="assets/subtitles/work_ja.vtt">
+                  <track kind="subtitles" label="한국어" srclang="ko" src="assets/subtitles/work_ko.vtt">
+                  <track kind="subtitles" label="العربية" srclang="ar" src="assets/subtitles/work_ar.vtt">
+                  <track kind="subtitles" label="हिन्दी" srclang="hi" src="assets/subtitles/work_hi.vtt">
+                  <track kind="subtitles" label="Bahasa Indonesia" srclang="id" src="assets/subtitles/work_id.vtt">
+                  <track kind="subtitles" label="Türkçe" srclang="tr" src="assets/subtitles/work_tr.vtt">
                 </video>
-                <button class="video-play-overlay-btn" id="heroVideoPlayOverlayBtn"
-                  aria-label="Play Civilizational Prologue">
+                <button class="video-play-overlay-btn" id="heroVideoPlayOverlayBtn" aria-label="Play video">
                   <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5v14l11-7L8 5z" />
                   </svg>
                 </button>
               </div>
+              <p class="hero-video-caption" data-i18n="front.video_caption">Watch: under 2 minutes. 100,000 years of work, and one question.</p>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
+    <!-- 1b. O.N.E. IN 5 MINUTES -->
+    <section class="section five-section" id="five-minutes">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="front.five_title">O.N.E. in 5 minutes</h2>
+          <p class="section-desc" data-i18n="front.five_desc">Nine things people say today, and what the draft answers. Each one links to the exact article.</p>
+        </div>
+        <div class="five-grid">
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c1_q">Machines will take our jobs.</p>
+            <p class="five-answer" data-i18n="front.c1_a">Here, food, water, housing, healthcare and energy don't depend on a wage.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-1.3" data-goatcounter-click="front/art-1.3"><span data-i18n="front.article">Article</span> 1.3 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c2_q">Politicians are all the same once they're elected.</p>
+            <p class="five-answer" data-i18n="front.c2_a">No parties, no campaigns. Decisions are taken by assemblies of citizens drawn by lot, each for 18 months at most.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-4.1" data-goatcounter-click="front/art-4.1"><span data-i18n="front.article">Article</span> 4.1 →</a>
+              <a class="five-art-link" href="#art-4.2" data-goatcounter-click="front/art-4.2"><span data-i18n="front.article">Article</span> 4.2 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c3_q">No money, no doctor.</p>
+            <p class="five-answer" data-i18n="front.c3_a">No treatment depends on who you are, what you contribute or where you come from.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-1.3.4" data-goatcounter-click="front/art-1.3.4"><span data-i18n="front.article">Article</span> 1.3.4 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c4_q">Rent eats half my pay.</p>
+            <p class="five-answer" data-i18n="front.c4_a">Renting out homes for profit and holding property to speculate have no legal force.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-2.3.2" data-goatcounter-click="front/art-2.3.2"><span data-i18n="front.article">Article</span> 2.3.2 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c5_q">AI will end up deciding for us.</p>
+            <p class="five-answer" data-i18n="front.c5_a">No law, no sentence and no rationing can be handed to an AI.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-7.1" data-goatcounter-click="front/art-7.1"><span data-i18n="front.article">Article</span> 7.1 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c6_q">We're all being watched.</p>
+            <p class="five-answer" data-i18n="front.c6_a">Surveillance or profiling of a person, by anyone, is a crime.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-3.4.4" data-goatcounter-click="front/art-3.4.4"><span data-i18n="front.article">Article</span> 3.4.4 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c7_q">Some people will just live off the others.</p>
+            <p class="five-answer" data-i18n="front.c7_a">Nobody loses food or shelter. But whoever refuses their shifts without cause loses access to the extras until they come back.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-5.2" data-goatcounter-click="front/art-5.2"><span data-i18n="front.article">Article</span> 5.2 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c8_q">They'll take your home and your things.</p>
+            <p class="five-answer" data-i18n="front.c8_a">Your belongings can never be taken by any assembly. The home you live in is protected. An empty one held to speculate is not.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-2.2" data-goatcounter-click="front/art-2.2"><span data-i18n="front.article">Article</span> 2.2 →</a>
+              <a class="five-art-link" href="#art-2.1.3" data-goatcounter-click="front/art-2.1.3"><span data-i18n="front.article">Article</span> 2.1.3 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+          <article class="five-card glass-panel">
+            <p class="five-quote" data-i18n="front.c9_q">The state decides everything.</p>
+            <p class="five-answer" data-i18n="front.c9_a">Decisions are taken at the lowest level possible. Higher assemblies can't override local ones, except to stop pollution that reaches others, protect shared water or defend basic rights.</p>
+            <div class="five-links">
+              <a class="five-art-link" href="#art-10.1" data-goatcounter-click="front/art-10.1"><span data-i18n="front.article">Article</span> 10.1 →</a>
+            </div>
+            <a class="five-break-link" href="#challenge" data-i18n="front.break_link">Doesn't hold? Break it</a>
+          </article>
+        </div>
+
+        <div class="honesty-row glass-panel">
+          <h3 class="honesty-title" data-i18n="front.honesty_title">A draft, not a finished system.</h3>
+          <p class="honesty-text" data-i18n="front.honesty_text">It was written in the past months under a pseudonym, with heavy use of AI, and attacked by AI critics. It has never been tried in the real world. That's why it needs people to break it.</p>
+        </div>
+
+        <div class="breakit-band glass-panel">
+          <div class="breakit-copy">
+            <h3 class="breakit-title" data-i18n="front.breakit_title">Think it doesn't hold? Try to break it.</h3>
+            <p class="breakit-text" data-i18n="front.breakit_text">Pick one of the tested objections or ask your own.</p>
+          </div>
+          <a href="#challenge" class="btn btn-primary" id="breakitBandBtn" data-i18n="front.btn_break">Try to break it</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1c. FEATURES, TRACK A VS TRACK B, AND THE WARS VIDEO -->
+    <section class="section front-more-section" id="overview-strip">
+      <div class="container">
         <!-- Clean, Accessible Features Strip -->
         <div class="features-strip">
           <div class="feature-item">
@@ -356,10 +445,41 @@
           </div>
         </div>
 
+        <div class="then-what-block glass-panel" id="thenWhat">
+          <div class="then-what-copy">
+            <h2 class="section-title" data-i18n="front.then_title">Then what?</h2>
+            <p class="section-desc" data-i18n="hero_video.desc">Watch the visual prologue illustrating human history from territorial warfare to machine-driven emancipation.</p>
+          </div>
+          <div class="then-what-media">
+            <div class="video-responsive-wrapper" id="warsVideoWrapper">
+              <video id="warsVideoPlayer" controls playsinline preload="metadata"
+                poster="assets/hero_video_poster_9_16.jpg">
+                <source src="assets/videos/one-wars-remastered.mp4" type="video/mp4">
+                <track kind="subtitles" label="English" srclang="en" src="assets/subtitles/wars_en.vtt" default>
+                <track kind="subtitles" label="Italiano" srclang="it" src="assets/subtitles/wars_it.vtt">
+                <track kind="subtitles" label="Español" srclang="es" src="assets/subtitles/wars_es.vtt">
+                <track kind="subtitles" label="Français" srclang="fr" src="assets/subtitles/wars_fr.vtt">
+                <track kind="subtitles" label="Deutsch" srclang="de" src="assets/subtitles/wars_de.vtt">
+                <track kind="subtitles" label="Português" srclang="pt" src="assets/subtitles/wars_pt.vtt">
+                <track kind="subtitles" label="Русский" srclang="ru" src="assets/subtitles/wars_ru.vtt">
+                <track kind="subtitles" label="中文" srclang="zh" src="assets/subtitles/wars_zh.vtt">
+                <track kind="subtitles" label="日本語" srclang="ja" src="assets/subtitles/wars_ja.vtt">
+                <track kind="subtitles" label="한국어" srclang="ko" src="assets/subtitles/wars_ko.vtt">
+                <track kind="subtitles" label="العربية" srclang="ar" src="assets/subtitles/wars_ar.vtt">
+                <track kind="subtitles" label="हिन्दी" srclang="hi" src="assets/subtitles/wars_hi.vtt">
+                <track kind="subtitles" label="Bahasa Indonesia" srclang="id" src="assets/subtitles/wars_id.vtt">
+                <track kind="subtitles" label="Türkçe" srclang="tr" src="assets/subtitles/wars_tr.vtt">
+              </video>
+              <button class="video-play-overlay-btn" id="warsVideoPlayOverlayBtn" aria-label="Play video">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7L8 5z" />
+                  </svg>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
-
-
 
     <!-- 2. CALL FOR CO-STEWARDS & DOMAIN CRITICS (PHASE 0 GENESIS HARDENING) -->
     <section class="section" id="co-stewards">
@@ -1757,7 +1877,8 @@
 
   <!-- Application Logic -->
   <script src="article_links.js?v=20261217"></script>
-  <script src="app.js?v=20261217"></script>
+  <script src="app.js?v=20261218"></script>
+  <script src="front_page.js?v=20261218"></script>
 </body>
 
 </html>
