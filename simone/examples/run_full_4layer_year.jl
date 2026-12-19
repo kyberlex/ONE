@@ -73,7 +73,7 @@ function run_integrated_simulation()
             # 12 out of 15 jurors vote to release emergency deep-aquifer reserve (80% > 75% threshold)
             vote_result = evaluate_supermajority_vote(12, council_quorum)
             @printf("  Juror Vote: %d / %d in favor (%.1f%%) -> Ratification: [%s]\n",
-                    12, council_quorum, vote_result.percentage,
+                    12, council_quorum, 100.0 * vote_result.approval_share,
                     vote_result.ratified ? "RATIFIED (>=75%)" : "REJECTED")
             @assert vote_result.ratified "Constitutional 75% supermajority passed"
         end

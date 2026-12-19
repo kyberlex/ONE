@@ -24,8 +24,8 @@ The package has a working core: an aggregate ODE village (Model A), an Agents.jl
 
 | Challenge | Status | Evidence in the tree |
 |---|---|---|
-| 1 Free-rider threshold `C_crit` | **MISSING** | Nothing measures it. `examples/run_hexaco_tipping_point.jl` (named as the base in `TODO.md` Task 8.0) does not use the package's ABM: it adds Gaussian noise to energy demand in a plain loop and measures distance from the ODE, not Tier 1 failure; it also crashes (see 5.2). `benchmarks/sim_qa_30_seed_node_capacity.py` is a related synthetic stdlib model (labour vs installed capacity, admission rules) and states that challenge 1 is NOT_RUN. |
-| 2 Demarchic capture | PARTIAL (static only) | `examples/run_sybil_sortition_attack.jl` computes the binomial chance that a faction holds 75% of one random draw (crashes, see 5.2). `benchmarks/sim_qa_18_summons_refusal.py` has a synthetic faction-capture section. Not modelled: k ≥ 3 strategic agents, the 60% threshold over three consecutive 91-day tranches, information asymmetry. `oasis/sim_resolutions_qa.md` lists SIM-QA-19 RED-2 as NOT_RUN for this reason. |
+| 1 Free-rider threshold `C_crit` | **MISSING** | Nothing measures it. `examples/run_hexaco_tipping_point.jl` (named as the base in `TODO.md` Task 8.0) does not use the package's ABM: it adds Gaussian noise to energy demand in a plain loop and measures distance from the ODE, not Tier 1 failure; its result is uninformative (see 5.2). `benchmarks/sim_qa_30_seed_node_capacity.py` is a related synthetic stdlib model (labour vs installed capacity, admission rules) and states that challenge 1 is NOT_RUN. |
+| 2 Demarchic capture | PARTIAL (static only) | `examples/run_sybil_sortition_attack.jl` computes the binomial chance that a faction holds 75% of one random draw. `benchmarks/sim_qa_18_summons_refusal.py` has a synthetic faction-capture section. Not modelled: k ≥ 3 strategic agents, the 60% threshold over three consecutive 91-day tranches, information asymmetry. `oasis/sim_resolutions_qa.md` lists SIM-QA-19 RED-2 as NOT_RUN for this reason. |
 | 3 Inter-basin reciprocity | **MISSING** | No multi-node model, no trade, no terms-of-trade dynamics. `benchmarks/sim_qa_10_embargo.jl` is a single-economy embargo test, not challenge 3. |
 
 ## 5. What runs (2026-12-10, macOS, Julia 1.13.2, Python 3)
@@ -42,10 +42,10 @@ The package has a working core: an aggregate ODE village (Model A), an Agents.jl
 | `examples/run_orthogonal_seed_nodes_audit.jl` | runs (also in CI) |
 | `examples/run_variable_solar_ensemble.jl` | runs |
 | `benchmarks/sim_qa_10_embargo.jl` | runs |
-| `examples/run_full_4layer_year.jl` | **fails**: reads field `percentage` from `evaluate_supermajority_vote`, which returns `approval_share`. Also the "4-layer" coupling is nominal: the council vote is hard-coded at 12 of 15 and the L_min result is not used. |
-| `examples/run_hexaco_tipping_point.jl` | **fails**: `"-" * 72` (needs `^`). |
-| `examples/run_sybil_sortition_attack.jl` | **fails**: same `"-" * 72` bug. |
-| `examples/run_lmin_drought_stress_test.jl` | **fails**: `KeyError :node_name` when reading the archetype JSONs. |
+| `examples/run_full_4layer_year.jl` | runs since 2026-12-19 (was reading a field `percentage` that the vote function no longer returns). The "4-layer" coupling is nominal: the council vote is hard-coded at 12 of 15 and the L_min result is not used. |
+| `examples/run_hexaco_tipping_point.jl` | runs since 2026-12-19 (was `"-" * 72`). Its output shows 0.00% divergence at every sigma because the battery is full at the end in every case, yet it prints that sigma >= 0.25 breaks the mean field: the printed interpretation is not supported by its own numbers. |
+| `examples/run_sybil_sortition_attack.jl` | runs since 2026-12-19 (same `"-" * 88` bug). |
+| `examples/run_lmin_drought_stress_test.jl` | runs since 2026-12-19 (was reading JSON keys `node_name` and `rain_daily_liters`; the files use `name` and `rain_daily_l`). It prints "[PASS] Hawkins-Simon ... verified" without computing it. |
 
 `benchmarks/benchmark_solvers.jl` was not run (timing only).
 

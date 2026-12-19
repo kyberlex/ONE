@@ -49,13 +49,13 @@ function run_drought_simulation()
         path = joinpath(archetype_dir, af)
         data = JSON3.read(read(path, String))
         code = String(data.seed_node_code)
-        name = String(data.node_name)
+        name = String(data.name)
         biome = String(data.koppen_class)
         vp = data.village_params
 
         # Baseline supplies
         solar_nom = Float64(vp.solar_daily_kwh)
-        water_nom = Float64(vp.rain_daily_liters)
+        water_nom = Float64(vp.rain_daily_l)
 
         # 40% shock
         solar_shock = solar_nom * 0.60

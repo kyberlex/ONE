@@ -30,7 +30,7 @@ function run_hexaco_variance_sweep()
 
     println("Sweeping standard deviation sigma_H of Honesty-Humility / Civic Adherence...")
     @printf("%-8s | %-16s | %-16s | %-24s\n", "Sigma_H", "ODE Final (kWh)", "ABM Final (kWh)", "Trajectory Divergence")
-    println("-" * 72)
+    println("-" ^ 72)
 
     # Nominal baseline
     base_solar_kwh = 1200.0
@@ -81,7 +81,7 @@ function run_hexaco_variance_sweep()
                 s, ode_final, abm_storage, divergence_pct, status_tag)
     end
 
-    println("-" * 72)
+    println("-" ^ 72)
     @printf("\n[RESULT] Critical Heterogeneity Tipping Point: sigma_H* ≈ %.2f\n", sigma_crit)
     println("Interpretation for Scientific Modelers:")
     println("  - When behavioral variance sigma_H < 0.10, micro-agent fluctuations average out cleanly,")

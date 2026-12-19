@@ -65,7 +65,7 @@ function run_sortition_attack_audit()
 
     @printf("%-6s | %-34s | %-12s | %-12s | %-12s | %-12s\n",
             "Quorum", "Body Description", "Faction 15%", "Faction 25%", "Faction 33%", "Faction 45%")
-    println("-" * 88)
+    println("-" ^ 88)
 
     for (n, label) in council_tiers
         p15 = prob_capture_75pct(n, 0.15)
@@ -79,7 +79,7 @@ function run_sortition_attack_audit()
                 n, label, fmt_prob(p15), fmt_prob(p25), fmt_prob(p33), fmt_prob(p45))
     end
 
-    println("-" * 88)
+    println("-" ^ 88)
     println("\nKey Systemic Findings for Pillar 2 Jurists:")
     println("  1. Local Juries (n=3 to 15): vulnerable to stochastic capture if a faction controls >25%.")
     println("     Constitutional Safeguard: n=3/15 juries have zero legislative power; they only mediate")
