@@ -41,6 +41,13 @@ export eligible_sortition_pool, Petition, petition_intake, draw_triage_panel, Be
 export petition_cosigners_required, petition_fast_lane_threshold, quadratic_endorsement_cost, max_affordable_endorsements
 export ENDORSEMENT_TOKENS_PER_QUARTER, PETITION_POOL_EXPIRY_WEEKS, TRIAGE_PANEL_SIZE
 
+# Art. 5.2.2 reciprocity ladder & challenge 1 model (Task 8.0)
+export LadderStage, LADDER_COMPLIANT, LADDER_MEDIATION, LADDER_TIER3_EXCLUDED, LADDER_FLOOR_AREA_REASSIGNED
+export LadderParams, ladder_stage, ladder_tier1_entitlement, ladder_sortition_eligible, ladder_tier3_access
+export mediation_panel_due, panel_finds_burnout
+export ContributionType, CONTRIB_NOT_OWED, CONTRIB_CONDITIONAL, CONTRIB_UNCONDITIONAL, CONTRIB_FREE_RIDER
+export Citizen, ReciprocityParams, initialize_reciprocity_abm, run_reciprocity_model
+
 # P2P REA Event Substrate Exports (Task 6.1)
 export REAFlowEvent, parse_rea_event, fold_rea_events, reconcile_rea_with_ode_delta
 
@@ -51,6 +58,8 @@ include("layer0_abiotic.jl")
 include("layer1_leontief.jl")
 include("layer2_psychometrics.jl")
 include("layer3_sortition.jl")
+include("layer3_reciprocity_ladder.jl")
+include("reciprocity_abm.jl")
 include("rea_adapter.jl")
 
 end # module Simone

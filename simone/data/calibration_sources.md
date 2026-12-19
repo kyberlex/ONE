@@ -94,3 +94,23 @@ With the illustrative import-dependence vector, the Art. 3.1.6 audit **fails** (
 1. Measured input coefficients for every non-zero entry of A (Ecoinvent, FAO, utility data), with units audited.
 2. Site-specific installed capacity and import-dependence surveys (bill of materials per asset, share of consumables and parts sourced externally).
 3. Seasonal profiles (the audit is static per day) and Weibull-driven capacity decay over the reserve horizon.
+
+---
+
+## **6. Cooperation Types in Public-Goods Experiments (Challenge 1, Layer 2)**
+
+Used by `src/reciprocity_abm.jl` and `examples/run_free_rider_threshold.jl`. The studies below classify people with the strategy method of Fischbacher, Gächter and Fehr (2001): each subject states how much they would contribute for every possible average contribution of the others. A "free rider" contributes nothing in every case; a "conditional cooperator" contributes more when others do.
+
+| Study | Sample | Free riders | Conditional cooperators | Checked on 2026-12-19 against |
+| :--- | :--- | :--- | :--- | :--- |
+| Fischbacher, Gächter & Fehr (2001), *Economics Letters* 71:397–404 | 44 students, Zurich | about one third | 50% | Abstract of the working paper (IEW WP 16, Univ. Zurich) |
+| Fischbacher & Gächter (2010), *American Economic Review* 100(1):541–556 | 140 students | 23% | 55% | CeDEx working paper 2009-04 (figures as quoted by secondary sources; journal page not read) |
+| Kocher, Cherry, Kroll, Netzer & Sutter (2008), *Economics Letters* 101(3):175–178 | 36 students each in USA, Austria, Japan | 8.3% / 22.2% / 36.1% | 80.6% / 44.4% / 41.7% | Table 1 of the working paper (Univ. Innsbruck 2007-02), read directly |
+| Thöni, Tyran & Wengström (2012), *Journal of Public Economics* 96(7–8):635–643 | Large sample of the Danish adult population, online | 15% (14% in the first draft) | 69% (70%) | Abstracts of the two working-paper versions (Univ. Copenhagen DP 09-24); published article not read |
+| Thöni & Volk (2018), *Economics Letters* 171:37–40 | 17 replication studies, more than 7,000 observations | about 19% | about 61% | Abstract (counts of studies and observations, "unconditional cooperation is very rare") and two later papers that quote 61% and 19%; full text not read |
+
+**Values used.** Reference band for the share of free riders: **10% to 35%**, central value about 20%. Share of unconditional cooperators: the specification (`simone-specs.md` §4) assumes 15%; Thöni & Volk report it as "very rare". The model is run with both a high value (spec) and a low value (3%, an assumption standing in for "very rare"; the exact pooled figure was not verified).
+
+**Limits.** (1) These are games with small stakes, played once or over a few rounds; they do not measure refusal of work shifts over months. (2) Students are over-represented; the Danish study is the only general-population sample here. (3) With a stricter classification (zero in every single decision) Burlando & Guala find 8% free riders, so the share depends on the rule used. (4) `simone-specs.md` attributes a four-type split (50 / 25 / 15 / 10, the last being "altruistic punishers") to Fehr & Gächter; the strategy-method studies above do not identify punishers as a type, and that split was not found in a source.
+
+Sources: <https://econpapers.repec.org/RePEc:zur:iewwpx:016>, <https://nottingham.ac.uk/cedex/documents/papers/2009-04.pdf>, <https://www2.uibk.ac.at/downloads/c4041030/wpaper/2007-02.pdf>, <https://www.economics.ku.dk/research/publications/wp/dp_2009/0924.pdf>, <https://ideas.repec.org/p/lau/crdeep/18.03.html>.

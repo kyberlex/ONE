@@ -143,23 +143,18 @@ Foundation ONE will **only** be legally chartered under Swiss Civil Law (ZGB Art
   - Compare with the synthetic stdlib model [`benchmarks/sim_qa_30_seed_node_capacity.py`](benchmarks/sim_qa_30_seed_node_capacity.py): does capacity still bind before labour in a seed node once agents, fatigue and sanctions are modelled?
   - Output: an example script and a results file in `benchmarks/results/`, labelled synthetic and not externally reviewed; then update `SIM-QA-30` (OL-23 values, residuals).
   - Shortest path to a first reproducible result (from the inventory in [`STATUS.md`](STATUS.md), 2026-12-10). Arrivals (point 3 above) come after step 8.
-    1. [ ] Write a one-page model card before any code: who counts as a free-rider (`H < 2.0` as in the spec, or a share set directly and swept); what "Tier 1 collapses" means (reserve below the 30-day floor of Art. 6.1.2, or pro-rata `α < 1` for a set number of days); horizon, node size, seeds. Ladder taken from the master Art. 5.2.2 and 5.2.3, not from the 4-stage ladder in `simone-specs.md`. Needs maintainer decisions.
-    2. [ ] Agent state: give each villager a `PsychometricProfile`, fatigue, a contribution type and a ladder stage, in a new model constructor (new file), leaving `initialize_village_abm` and docking untouched.
-    3. [ ] Labour to Tier 1: daily Tier 1 output = min(shift hours × productivity, installed capacity), consumption for everyone, reserve stock; Tier 1 shortfall served pro-rata through `lexicographic_allocate`.
-    4. [ ] Daily decision: contribute or not from `civic_contribution_propensity` (trust from the share of peers who worked), fatigue from `update_agent_fatigue`.
-    5. [ ] Art. 5.2.2 ladder as a small state machine (new file in Layer 3): mediation panel, Tier 3 exclusion, floor-area step; return *ipso jure* at the first shift; Tier 1 and sortition eligibility never touched. Response of agents to each step is an assumption, labelled.
-    6. [ ] Tests: stocks conserved; no sanction ever reduces Tier 1 or eligibility; free-rider share 0 docks with the existing ODE; same seed gives the same run.
-    7. [ ] Sweep script `examples/run_free_rider_threshold.jl`: share 0 to 0.6, ladder on and off, 50 seeds each; `C_crit` by bisection with a confidence band.
-    8. [ ] Results file `benchmarks/results/challenge1_free_rider_threshold_results.md`, labelled synthetic and not externally reviewed; compare with `sim_qa_30_seed_node_capacity.py`; add a short smoke run of the script to CI.
-- [ ] **Task 8.0b: Challenge 3a, Maximum Donor Share for Tier 1 Solidarity, internal run** *(requested 2026-12-15 by `SIM-QA-38`, residual RED-3; decided on maintainer delegation; first internal, then queued for external review under Task 8.1)*
-  - Goal: the largest share of surplus a donor basin can give each year, as capacity and as flows, without its own Tier 1, Tier 2 or the reserves of Art. 3.5.2 falling below their floors, per flow (energy, food, water, equipment).
-  - Build on Layer 1 (`src/layer1_leontief.jl`, `data/leontief_12sector_matrix.json`) with two or more coupled basins; do not start a new model.
-  - Add: (1) donor and recipient basins with different carrying capacities; (2) transfers of installed capacity (one-off, with Weibull wear and local maintainability) against transfers of flows (yearly); (3) shocks (drought, poor harvest) in the donor.
-  - Output: the donor share per flow at which a donor first breaches its own Tier 1, Tier 2 or reserves, with a confidence band over seeds; a results file in `benchmarks/results/`, labelled synthetic and not externally reviewed; then update `SIM-QA-38` and the cap in OL-29 point 5.
-- [ ] **Task 8.0c: Challenge 3b, Transport Limit of Each Flow, internal run** *(requested 2026-12-15 by `SIM-QA-38`, residual RED-4; same status as Task 8.0b)*
-  - Goal: for water, food, energy and equipment, the distance and terrain at which delivering a unit costs more exergy than the unit is worth to the recipient's Tier 1, and the comparison with delivering capacity instead.
-  - Inputs from cited sources only (pumping head, rail and road exergy per tonne-km, grid losses per km); every value labelled with its source or `PROVISIONAL — UNVERIFIED`.
-  - Output: a table of limits per flow and the cases where capacity beats flows; a results file in `benchmarks/results/`; then update `SIM-QA-38` and OL-29 points 2 and 5.
+    1. [x] Model card: [`CHALLENGE1_MODEL_CARD.md`](CHALLENGE1_MODEL_CARD.md). Free-rider share set directly and swept; both collapse signals recorded. Sources for the reference band in `data/calibration_sources.md` §6. Two maintainer decisions still open (listed in the card).
+    2. [x] Agent state: `Citizen` in `src/reciprocity_abm.jl` (new constructor; docking untouched).
+    3. [x] Labour to Tier 1 output, reserve, pro-rata service through `lexicographic_allocate`.
+    4. [x] Daily decision from `civic_contribution_propensity`, fatigue from `update_agent_fatigue`.
+    5. [x] Art. 5.2.2 ladder: `src/layer3_reciprocity_ladder.jl`.
+    6. [x] Tests: `test/test_reciprocity.jl` (ladder invariants, conservation, determinism, two closed-form limits in place of an ODE docking, since the model is in rations and has no ODE twin yet).
+    7. [x] Sweep: `examples/run_free_rider_threshold.jl` (grid of shares 0 to 1 instead of bisection, 50 seeds, nine scenarios).
+    8. [x] Results: [`benchmarks/results/challenge1_free_rider_threshold_results.md`](benchmarks/results/challenge1_free_rider_threshold_results.md); smoke run added to CI. Comparison with `sim_qa_30` is not possible yet (no arrivals in this model).
+  - Next, in order of effect on the result:
+    9. [ ] Arrivals with the entry period and core hospitality of draft Art. 9.1.4 / OL-23; then the comparison with `sim_qa_30` and the update of `SIM-QA-30`.
+    10. [ ] A sourced rule for how conditional cooperators respond to peers (the current formula does not reproduce the decay of cooperation seen in experiments) and a limit on how long overtime is accepted.
+    11. [ ] Evidence or bounds for the response to each ladder measure; strategic gaming of the count (one shift every 13 days); audit cost and error.
 - [ ] **Task 8.1: Pillar 1 (Biophysical Economics) Stress-Test**
   - Co-Steward of Economy runs abiotic deficit shocks through `Simone.jl` with external heterodox/ecological economists. Includes external review of Task 8.0.
 - [ ] **Task 8.2: Pillar 2 (Governance & Law) Stress-Test**

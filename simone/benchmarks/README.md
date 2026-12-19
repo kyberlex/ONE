@@ -34,4 +34,5 @@ Every Round 2 Adversarial Critic Docket tracked in [`oasis/external_critics_roun
 * [`results/sim_qa_19_tier_representativeness_results.md`](results/sim_qa_19_tier_representativeness_results.md)
 * [`results/sim_qa_29_reidentification_results.md`](results/sim_qa_29_reidentification_results.md)
 * [`results/sim_qa_30_seed_node_capacity_results.md`](results/sim_qa_30_seed_node_capacity_results.md)
+* [`results/challenge1_free_rider_threshold_results.md`](results/challenge1_free_rider_threshold_results.md) — challenge 1 internal run (synthetic), from `examples/run_free_rider_threshold.jl`
 

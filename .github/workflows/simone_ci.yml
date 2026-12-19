@@ -42,3 +42,7 @@ jobs:
         run: |
           julia --project=simone simone/examples/run_orthogonal_seed_nodes_audit.jl
 
+      - name: Run Challenge 1 free-rider threshold smoke sweep
+        run: |
+          julia --project=simone simone/examples/run_free_rider_threshold.jl 3 smoke
+

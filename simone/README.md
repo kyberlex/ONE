@@ -106,7 +106,8 @@ simone/
 │   ├── run_lmin_drought_stress_test.jl    # Pillar 1: 90-day drought & L_min allocation stress-test
 │   ├── run_sybil_sortition_attack.jl      # Pillar 2: Sybil / factional capture Monte Carlo
 │   ├── run_hexaco_tipping_point.jl        # Pillar 3: HEXACO-H psychometric tipping point sweep
-│   └── run_autarkic_closure_audit.jl      # Art. 3.1.6 Tier 1 Autarkic Closure audit & Art. 3.5.2 reserve gaps
+│   ├── run_autarkic_closure_audit.jl      # Art. 3.1.6 Tier 1 Autarkic Closure audit & Art. 3.5.2 reserve gaps
+│   └── run_free_rider_threshold.jl        # Challenge 1: free-rider share sweep with and without the Art. 5.2.2 ladder (synthetic)
 ├── src/
 │   ├── Simone.jl             # Main module entrypoint & API exports
 │   ├── aggregate_ode.jl      # Model A: Continuous stock-flow ODE system
@@ -116,6 +117,8 @@ simone/
 │   ├── layer1_leontief.jl    # Layer 1: Leontief I-O, matrix-aware L_min, Art. 3.1.6 audit & Weibull MTBF (Pillar 1)
 │   ├── layer2_psychometrics.jl # Layer 2: HEXACO-H & bounded rationality (Pillar 3)
 │   ├── layer3_sortition.jl   # Layer 3: Odd-parity sortition, 75% rule, Art. 4.3.5 petition intake (Pillar 2)
+│   ├── layer3_reciprocity_ladder.jl # Layer 3: Art. 5.2.2 reciprocity ladder as a state machine
+│   ├── reciprocity_abm.jl    # Challenge 1 model: shifts, fatigue, ladder, Tier 1 reserve (see CHALLENGE1_MODEL_CARD.md)
 │   └── rea_adapter.jl        # P2P event-stream deserializer for Elohim REA events
 └── test/
     ├── runtests.jl           # Top-level test runner
@@ -123,7 +126,8 @@ simone/
     ├── test_docking.jl       # Statistical equivalence tests (Model A vs Model B)
     ├── test_layers.jl        # Unit tests for Layers 0-3 and 5 Seed Node archetypes
     ├── test_autarkic_closure.jl # Art. 3.1.6 audit, matrix-aware L_min, v2 14-sector data
-    └── test_petition_intake.jl  # Art. 4.3.5 / OL-9 petition intake, Art. 5.2.3 universal eligibility
+    ├── test_petition_intake.jl  # Art. 4.3.5 / OL-9 petition intake, Art. 5.2.3 universal eligibility
+    └── test_reciprocity.jl      # Art. 5.2.2 ladder invariants, conservation and determinism of the challenge 1 model
 ```
 
 ---

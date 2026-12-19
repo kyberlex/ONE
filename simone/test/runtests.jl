@@ -9,4 +9,5 @@ using Simone
     include("test_layers.jl")
     include("test_autarkic_closure.jl")
     include("test_petition_intake.jl")
+    include("test_reciprocity.jl")
 end
