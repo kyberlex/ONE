@@ -4519,6 +4519,154 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 
 ---
 
+## **SIM-QA-45: Two Readings Made Single (Arts. 1.2.5 and 5.1.4)**
+
+* **Date Recorded:** 2026-12-19  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, first pass), opened 2026-12-19 on maintainer instruction from the Project chat. Reasoning on text only. No canon text changed; the master is untouched.  
+* **Originating Context:** maintainer reading of the master, 2026-12-19.  
+* **Articles:** Arts. 1.2.5, 1.7.2, 1.8.3, 5.1.4, 5.6.1, 8.4.4; OL-40 point 10.  
+* **Counts (instruction 10a method; this docket's count may differ from the recount by 1 or 2):** Chapter I 1,832 of 1,850; Chapter V 1,024 of 1,050.
+
+### **1. The Friction**
+* **Point A, Art. 1.2.5, last sentence of the list:** "Opinion, belief and speech on public matters, short of a threat of violence, are never such acts." It follows case (f) directly. "Such acts" reads two ways: (i) the acts of case (f), an act that endangers only the person's own life; (ii) the acts on which any holding of point 5 may rest, cases (a) to (f). **Maintainer intention (2026-12-19): reading (ii), every case.**
+* **Point B, Art. 5.1.4, last clause:** "liberating human existence for caregiving, empirical science, craftsmanship, and ecological stewardship." The four can be read as a closed list of what freed time is for. **Maintainer position (2026-12-19): the Constitution does not list what people do with their free time; the four are examples.** The maintainer thought of "e.g."; the alternative is "such as", already used in Art. 1.8.3.
+
+### **2. Hypotheses** *(not canon)*
+* **H-A1 (recommended):** "Opinion, belief and speech on public matters, short of a threat of violence, never ground a holding under this point." (+3 words.) "Under this point" names point 5, so every case is covered; the sentence keeps its place after (f).
+* **H-A2 (stronger, from RED-2 below):** "Opinion, belief and speech on public matters, short of a threat of violence, are never a ground or evidence for holding under this point." (+7 words.)
+* **H-B1 (recommended):** "liberating human existence for whatever each person chooses, such as caregiving, empirical science, craftsmanship or ecological stewardship." (+6 words.) "Such as" rather than "e.g.": one term for one thing across the text (Art. 1.8.3; plain-language rule 5); an abbreviation is read past more easily and translates less reliably.
+* **H-B2 (minimal):** "liberating human existence for pursuits such as caregiving, empirical science, craftsmanship or ecological stewardship." (+3 words.) Marks the four as examples but still frames free time as "pursuits".
+* **H-B3 (no list):** "liberating human existence for whatever each person chooses." (−3 words.) Removes the four examples. *Compression disclosure (instruction 8):* the four names are examples, not a right or duty, so no point is lost; listed here because words that were canon would go. Caregiving keeps its protection in Art. 5.6.1 and OL-40 point 10.
+* In H-B1 and H-B2 "and" becomes "or", so the four are read as alternatives, not a set that must be pursued together.
+
+### **3. Red Team** *(2026-12-19; first pass; reasoning on text only)*
+* **RED-1, "such acts" survives in another place. `BLUE_HOLDS`.** Searched the master: the parallel rule in Art. 8.4.4 ("No opinion or belief, and no speech on public matters short of a threat of violence, is an element of any act") already has the wide reading. H-A1 aligns Art. 1.2.5 with it.
+* **RED-2, speech as evidence, not ground. `NARROWED` under H-A1; `BLUE_HOLDS` under H-A2.** A panel holds a person under case (e) ("cannot judge the danger") and cites their political statements as the sign of incapacity. The holding's stated ground is incapacity, so H-A1 does not formally bar it; this is the classic route of psychiatric abuse against dissidents. H-A2 bars public speech as evidence too. *Cost of H-A2:* none found; a threat of violence stays outside the protection in both versions, and case (a) rests on acts, not speech.
+* **RED-3, words that are not "on public matters". `NARROWED`, unchanged by the patch.** Private words are protected only inside case (f) ("never for words, a refusal, a protest"). Cases (a) to (e) rest on acts, so a holding for private words already has no ground. Recorded, not changed.
+* **RED-4, protest by self-harm. Open; outside this docket's scope.** Case (f) says "never for ... a protest". A person who sets themselves on fire as a political protest performs an act that endangers only their own life and is also speech on a public matter. Whether case (f) lets anyone interrupt it is unclear under the current text and under H-A1 and H-A2 alike. For the maintainer (D-45.4).
+* **RED-5, Chapter I lock. Procedural.** Art. 1.7.2 forbids diminishing the provisions of Chapter I. H-A1 and H-A2 widen a protection and narrow no case, so they pass the lock in direction. Before the Foundation Genesis Lock the change is made by maintainer decision, as for SIM-QA-44.
+* **RED-6, H-B weakens the transition duty. `BLUE_HOLDS`.** Art. 5.1.4 states the goal of automation and that shifts contract toward zero. H-B1 to H-B3 change only the clause about freed time; the goal, the transitional mandate and the duty of Art. 5.1.1 are untouched.
+* **RED-7, H-B3 loses the signal that care counts. `NARROWED`.** A reader could take the removal of "caregiving" as a demotion of care. Care is protected by Art. 5.6.1 (exemption) and OL-40 point 10; the risk is in how the change reads, not in the rule. H-B1 keeps the name.
+
+### **4. Word Counts After the Patch**
+* Chapter I: 1,832 + 3 (H-A1) = 1,835 of 1,850; with H-A2, 1,839.
+* Chapter V: 1,024 + 6 (H-B1) = 1,030 of 1,050; shared with SIM-QA-47 (section 6 there).
+* Translations of Chapters I and V would be regenerated by the pipeline after a merge; no hand edits.
+
+### **5. Decisions Owed by the Maintainer**
+* **D-45.1:** Art. 1.2.5: H-A1 or H-A2 (recommended after RED-2: H-A2).
+* **D-45.2:** Art. 5.1.4: H-B1, H-B2 or H-B3 (recommended: H-B1).
+* **D-45.3:** "such as" or "e.g." (recommended: "such as").
+* **D-45.4:** protest by self-harm under case (f) (RED-4): a new docket, or leave as is.
+
+**Next action:** maintainer decisions D-45.1 to D-45.4. Nothing in the master changes without an explicit yes.
+
+---
+
+## **SIM-QA-46: More for Those Who Give More**
+
+* **Date Recorded:** 2026-12-19  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, first pass), opened 2026-12-19 on maintainer instruction from the Project chat. Reasoning on text only; no measurement, no mechanism-design reading. No canon or annex text changed.  
+* **Originating Context:** maintainer idea, 2026-12-19: extras for whoever commits more to the community; the extras cannot be transferred or accumulated and they expire, so they are not money.  
+* **Closest current canon:** Art. 5.1.3 (ergonomic time multipliers); OL-49 (hours above the roster go to a personal balance, spent only against one's own future shifts, capped at [40] hours); Art. 3.3.3 (Tier 3 through quadratic preference signalling and Fab-Lab rosters; claims personal); OL-42 point 6 (equal signal budget per person; scarce items by lot among those who asked); Art. 1.3.4 (treatment never conditioned on status, contribution or origin); Art. 5.1.2 (effort cannot be bought, rented or traded); Art. 5.2.3 (no stigma; political rights never conditioned on labour). **Today commitment is recognised only in time.**  
+* **Articles:** Arts. 1.3.3, 1.3.4, 1.8.2, 1.8.4, 3.3.3, 3.6.2, 5.1.2, 5.1.3, 5.2, 5.6.1; OL-2, OL-40 point 10, OL-42, OL-48 point 4, OL-49.  
+* **Cross-references:** SIM-QA-04 (anti-brokerage of machine slots), SIM-QA-29 (time balances, OL-49), SIM-QA-32 (guilds), SIM-QA-34 (claims and the demand signal, OL-42).
+
+### **1. The Friction**
+* People who serve beyond the roster get time back and nothing else. The maintainer asks whether they should also get something more, without creating a currency.
+* The maintainer names the weak point to attack: **who measures commitment without favouritism.**
+
+### **2. Hypotheses** *(not canon)*
+* **H0, status quo:** recognition in time only (Art. 5.1.3, OL-49).
+* **H1, extra lot weight:** each certified hour above the roster gives extra entries in the Tier 3 lots (scarce items, machine slots, travel places), personal, expiring after [one season], capped at [double] the base chance. It creates no goods and moves no share; it changes only the odds among those who asked.
+* **H2, extra Tier 3 claims:** certified hours above the roster give extra claims (an extra machine slot, an extra place), personal, expiring, capped.
+* **H3, recognition without material effect:** public thanks, recorded only if the person wishes.
+* **Common bounds in H1 and H2:** never on Tier 1, Tier 2, treatment or care (Art. 1.3.4); never in the signal budget (OL-42 point 6); never on sortition, any register, any office or any political right (Art. 5.2.3); not transferable, not accumulable beyond the cap, expiring; the hours that earn extras do not also go to the OL-49 balance (the person chooses one).
+* **Measure:** only hours certified by the roster and countersigned on the same shift (OL-49 point 3), with the multipliers of Art. 5.1.3 and care counted as under Art. 5.6.1. **No judgment of quality, merit or zeal by anyone.**
+
+### **3. Red Team** *(2026-12-19; first pass; reasoning on text only)*
+* **RED-1, who measures (the maintainer's question). `RED_WINS` for any measure that needs a judgment; `NARROWED` for certified hours.** A peer vote rewards the popular and the well connected; a rating by a coordinator creates a boss; a committee that judges "commitment" is a patronage office, and the extras become its currency of favour. Any of these brings back the hierarchy Art. 5.1.1 is written against. Certified hours need no judgment: the roster says the shift existed, a fellow worker says the person was there. What hours do not see: quality of work, and commitment that is not on a roster (a neighbour who helps every evening). That blind spot is the price of no favouritism.
+* **RED-2, two people certify each other. `NARROWED`.** Under OL-49 point 3 two friends countersign each other's phantom hours. Today the gain is time off; with extras it grows, and so does the motive. *Guard:* the countersigner is drawn from those on the shift, not chosen; a random sample of shifts is checked in person by a panel from outside the node, as the rows of the civic register are under OL-22 point 10 (a new rule); a false entry is already an act under Art. 8.4.4 ("false entries in ledgers").
+* **RED-3, extras turn into goods. `NARROWED` under H2; `BLUE_HOLDS` under H1.** An extra machine slot makes an object; the object is a personal possession and passes by gift (OL-42 point 3); gifts can carry a return favour; a shadow exchange forms around the people with the most extras. H1 gives odds, not extra output, so the leak is smaller.
+* **RED-4, the signal. `RED_WINS` if extras touch the signal.** The signal decides what is produced for everyone. More signal for those who serve more gives one group more say over common production. Kept out by the common bounds.
+* **RED-5, indirect discrimination. `NARROWED`.** Extras go mostly to the young, healthy and childless; the old, the disabled and carers can serve fewer hours. Under Art. 1.8.4 a neutral rule with markedly unequal weight is reviewed. *Guard:* care counted as service (Art. 5.6.1); hours weighted for a person with an assessed limit; the cap keeps the gap small. Residual: the gap does not vanish.
+* **RED-6, labour bought in kind. `NARROWED`; for the maintainer.** Art. 5.1.2: effort cannot be bought. An extra paid per hour looks like a wage in kind. *Blue:* no contract, no exchange, no one can demand it or sell it, and the obligation itself is unchanged. *Red:* the more it is worth, the closer it gets to pay. Bounded only by the cap.
+* **RED-7, the cap grows. `NARROWED`.** A majority raises the cap until much of Tier 3 goes by reward and the equal path shrinks. *Guard:* a ceiling in the Constitution (placement test: a 60% majority could make one group gain), the figure in Organic Law.
+* **RED-8, burnout and danger. `NARROWED`.** Extras multiplied by the 3x to 5x hazard multipliers pull people toward hazardous shifts and long weeks. *Guard:* hazard hours count toward extras at 1x; a weekly maximum of hours that earn extras.
+* **RED-9, waste near expiry. `NARROWED`.** Claims that expire are spent so as not to lose them: slots used for nothing, material drawn and wasted (invariant 6). H1 limits it (odds, not claims); H2 needs a rule that an unused claim returns to the lot, as for scarce places in OL-49 point 4.
+* **RED-10, crowding out. Open; literature only, not measured here.** Studies of rewards for voluntary acts (blood donation is the usual case) report that a material reward can reduce willingness in some people. Whether that happens here is a question for field data from seed nodes.
+* **RED-11, it is not money. `BLUE_HOLDS` under the bounds.** Not transferable (no medium of exchange), expiring and capped (no store of value), not divisible across people (no unit of account between them). Invariant 1 holds if the bounds hold.
+
+### **4. Verdict**
+H1 with the common bounds and the measure by certified hours: **`NARROWED`**. H2: **`NARROWED`**, weaker on RED-3 and RED-9. Any measure that needs a judgment of commitment: **`RED_WINS`** (RED-1). H0 and H3: no new risk; H0 is the baseline.
+
+### **5. Placement** *(hypothesis)*
+* The bounds in the Constitution, because a 60% majority could otherwise turn extras into a privilege. A candidate sentence for Art. 3.3.3, Chapter III (1,002 of 1,050, 48 free): "Hours served beyond the roster may earn a personal, expiring and capped advantage in the lots of Tier 3, never in the signal, in Tiers 1 and 2, in care or in any civic right." (+35 words.)
+* The mechanism (what an hour gives, the cap, the expiry, the weekly maximum, the choice against the OL-49 balance) in Organic Law, amending OL-42 and OL-49. Not drafted until D-46.1.
+
+### **6. Decisions Owed by the Maintainer** *(project decisions: they change what O.N.E. rewards)*
+* **D-46.1:** H0, H1, H2 or H3.
+* **D-46.2:** measure only by certified hours, accepting that unrostered help is not seen (RED-1).
+* **D-46.3:** extras instead of the OL-49 balance (the person chooses), or on top of it.
+* **D-46.4:** hazard hours at 1x for extras (RED-8).
+* **D-46.5:** bounds in Art. 3.3.3, or all in Organic Law.
+
+**Next action:** maintainer decisions D-46.1 to D-46.5; then an Organic Law draft and a second red-team pass; a mechanism-design reading before any figure.
+
+---
+
+## **SIM-QA-47: Schools and Universities**
+
+* **Date Recorded:** 2026-12-19  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, first pass), opened 2026-12-19 on maintainer instruction from the Project chat. Direction from the maintainer: one sentence in the Constitution, details in Organic Law. Reasoning on text only; no educator has read it. No canon or annex text changed.  
+* **Originating Context:** maintainer gap review, 2026-12-19.  
+* **Closest current canon:** Art. 5.3 (method, the three age stages, apprenticeship from 13, languages of schools); Art. 4.4.6 (a diploma recorded by its school is one of three kinds of evidence; none is required); OL-9 point 14, sub-points 3, 5, 19 and 21 (diplomas and schools in the Register); OL-29 point 5 (no child is assigned to a teacher, no enrolment is compelled; carers choose with the child, the young person alone from sixteen); OL-29 point 2 (a lawful choice of education is never a ground for a care measure); OL-30 point 2 (no association allocates commons resources); OL-45 point 5 (in the transition, education under Art. 5.3 runs in a form the law allows, otherwise beside the state school). **"University" appears nowhere in the Constitution or the Annex; "school" three times, in passing. No article says that schools exist, who runs them, or how advanced study is organised.**  
+* **Articles:** Arts. 1.3.2, 1.4.1, 1.4.2, 1.4.3, 1.7.3, 1.8.3, 3.3.3, 4.4, 4.4.6, 5.1, 5.3, 9.1.5; OL-9 point 14, OL-29, OL-30, OL-40, OL-45, OL-49.  
+* **Cross-references:** SIM-QA-20 (the Register; no gatekeeping by title), SIM-QA-22 (common language, Art. 5.3.3), SIM-QA-32 (guilds, OL-40), SIM-QA-40 (law of the place), SIM-QA-36 (children and carers).
+
+### **1. The Friction**
+* The Constitution describes what children learn and how, never where or under whom. Higher study and research exist only as "exploratory science" in Tier 3 and the Heretic's Commons of Art. 1.4.3.
+* An adult who wants to study medicine or engineering finds no institution, no rule of access and no rule on who teaches.
+
+### **2. Hypotheses** *(not canon)*
+* **H1, the sentence (recommended):** new Art. 5.3.4: "Schools and universities, open at every age, are commons run under Organic Law." (+14 words, numbering included.)
+* **H1b, without the word "university":** "Schools and open places of advanced study for every age are commons, run under Organic Law." (+17 words, numbering included.) Avoids the legacy meaning of the word (degrees, tenure, selection); less plain.
+* **H2, Organic Law draft OL-51** *(hypothesis; not entered in the annex; `PROPOSED (needs 60%)`; brackets `PROVISIONAL`)*:
+  1. **Who runs them.** A school is run by its node or a group of nodes, a university by the bioregion, each under a mandate as in OL-40 point 1 from the competent drawn body (OL-40 point 2). Every bioregion keeps at least one university or a shared one with a neighbour.
+  2. **Teachers.** Teachers and researchers form guilds under OL-40. Teaching counts hour for hour against rotational shifts (OL-40 point 10).
+  3. **Access.** Free of charge, at every age. The drawn body publishes the prerequisites of each course; a prerequisite is a practical demonstration as in OL-40 point 5, never a ranking test (Art. 5.3.1). Where applicants who meet them exceed places, places go by public lot.
+  4. **Study and shifts.** A full-time student of [up to five (5) years] owes [half] the rotational obligation.
+  5. **Freedom.** What a teacher teaches and what a researcher studies is not set by any body, within Art. 5.3.1 and the bar of Art. 1.4.3. A dispute over whether teaching is empirical goes to rival panels (Art. 4.4), never to the guild or the drawn body alone.
+  6. **Diplomas.** A school records the competences a person has demonstrated. A diploma is never required for any function (Art. 4.4.6).
+  7. **Distance.** A course open in one bioregion is open to residents of all; travel under OL-49 point 4; remote study where the subject allows.
+  8. **Transition.** State law on compulsory schooling and recognised degrees applies (OL-45 point 5).
+
+### **3. Red Team** *(2026-12-19; first pass; reasoning on text only)*
+* **RED-1, the academic guild. `NARROWED`.** Professors become a closed body: they choose successors, set entry, and turn diplomas into a gate. *Guards:* OL-40 (coordinators by lot, external examiner, places by lot); Art. 4.4.6 (no diploma required). Residual: informal prestige of a school.
+* **RED-2, who decides what is indoctrination. `RED_WINS` if the drawn body sets content; `NARROWED` under point 5.** Art. 5.3.1 bars "ideological indoctrination". A drawn body that judges curricula becomes the censor Art. 1.4.2 forbids. Point 5 leaves content to teachers and sends disputes to rival panels; the risk moves to how those panels are drawn.
+* **RED-3, small nodes. `NARROWED`.** Advanced study exists only where people are; a remote node has none. *Guards:* point 1 (every bioregion), point 7 (travel, remote study). Residual: unequal access by place, as for any specialised facility.
+* **RED-4, lot against aptitude. `NARROWED`.** Lot for a medical course seats people unable to follow it. *Guard:* prerequisites by demonstration first, lot only among those who pass.
+* **RED-5, closed community schools. Open; project question.** An association runs its own school under Art. 1.4.1 (free association) and teaches its faith or doctrine. Part of the answer exists: OL-29 point 5 lets carers choose a teacher with the child and the young person choose alone from sixteen; OL-29 point 2 bars a care measure for a lawful choice of education; OL-30 point 2 gives no association commons resources, so such a school runs without commons rooms or hours beyond ordinary reservation. What is not answered: whether a school that teaches against Art. 5.3.1 (doctrine as fact) is a "lawful choice of education", and whether the child keeps a right to the commons' school beside it (OL-29 point 5, last sentence, suggests yes). Not a technical choice (D-47.4).
+* **RED-6, study as an escape from shifts. `NARROWED`.** Point 4 lowers the obligation; people enrol to avoid shifts. *Guards:* a time limit, attendance certified like a shift. Residual: none measurable without field data.
+* **RED-7, research danger. `BLUE_HOLDS`.** University labs fall under the bar of Art. 1.4.3 like every other facility.
+* **RED-8, the transition. Cross-docket.** Compulsory schooling and degree recognition stay with the state until a phase gate (SIM-QA-40); a node's school is either recognised under state law or runs beside the state school.
+
+### **4. Verdict**
+H1 with OL-51: **`NARROWED`**. Without point 5, **`RED_WINS`** on RED-2.
+
+### **5. Word Count**
+* Chapter V: 1,024 of 1,050 (26 free). H1 +14; with SIM-QA-45 H-B1 (+6): 1,044. H1b +17; with H-B1: 1,047. All within the ceiling; the rule "no change may raise a ceiling" holds.
+
+### **6. Decisions Owed by the Maintainer**
+* **D-47.1:** the sentence: H1 ("schools and universities") or H1b.
+* **D-47.2:** OL-51 as direction, point by point; in particular the reduced shift obligation of point 4.
+* **D-47.3:** universities run by the bioregion, or by any group of nodes.
+* **D-47.4:** schools run by associations with their own doctrine (RED-5): allowed, allowed within Art. 5.3.1, or not allowed (project question).
+
+**Next action:** maintainer decisions D-47.1 to D-47.4; an educator's reading of OL-51; then the patch with a second red-team pass. Nothing in the master or the annex changes without an explicit yes.
+
+---
+
 ## **Cross-Docket Check 2026-11-13: SIM-QA-18, 19, 20, 21, 22** *(after the maintainer decisions of 2026-11-13; inconsistencies listed, none resolved here)*
 
 **Resolved today and verified across dockets:** X-1 (panels of three per dispute: SIM-QA-19 Art. 4.2 and H6 clause, SIM-QA-21 Art. 4.2.1 and OL-10 point 8, OL-11 point 6); X-2 (notice, SIM-QA-19); X-3 (one outside-panel rule: Art. 4.2 closing paragraph, Art. 4.3.6, OL-10 point 8, OL-11 point 6); X-4 (OL-9.3, SIM-QA-18); X-5 and X-10 (Art. 4.3.2 and OL-9.11, SIM-QA-18; SIM-QA-20 section 9); X-7, X-8, X-9 (SIM-QA-21); X-11 (Art. 4.4.2, SIM-QA-20); I-3 (OL-11 point 5a, referenced from SIM-QA-20). Hiatus counted on length of service is the same rule for panels of three (SIM-QA-19) and Evidence Panels (SIM-QA-20).

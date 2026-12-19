@@ -35,7 +35,7 @@ If you identify a genuine systemic gap (an unresolved Class-1 operational protoc
 3. Submit formal simulation runs or plain-language specifications.
 
 ### C. Translations & Internationalization
-O.N.E. is currently published in 15 languages (English, Italian, German, French, Spanish, Portuguese, Russian, Chinese, Japanese, Korean, Hindi, Arabic, Bahasa Indonesia, Turkish).  
+O.N.E. is currently published in 14 languages (English, Italian, German, French, Spanish, Portuguese, Russian, Chinese, Japanese, Korean, Hindi, Arabic, Bahasa Indonesia, Turkish).  
 Corrections to grammar, cultural nuance, and audio synchronizations are welcome via Pull Requests.
 
 ---
