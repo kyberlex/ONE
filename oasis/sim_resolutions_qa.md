@@ -4997,6 +4997,8 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 
 *Counts by script:* +67; Chapter V 1,045 → **1,112**; whole 13,630 → 13,697. The ceiling of Chapter V goes from 1,050 to **1,150**, by maintainer decision given together with the yes. *Residual, declared:* no educator, child-protection reader, disability-rights reader or lawyer has read it; the change can be made more easily before the Genesis Lock than after.
 
+**Correction P-6b** *(applied 2026-12-21 on explicit maintainer yes)*: in Art. 5.3.5 "one never taught it" becomes "a child never taught it". "One" could be read as anyone, adults included; five translations read it so. +1 word: Chapter V 1,113 of 1,150, whole 13,698.
+
 **Next action:** D-47.12, D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
 
 ---
