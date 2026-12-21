@@ -4708,14 +4708,14 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 *Seven of eight points survive, one of them changed; only point 5 is written again.* D-44.16 has no object any more. D-44.17 and the booking condition of D-44.19 are needed only if the author keeps the choice in life (K-3).
 
 ### **20. Decisions Owed After the Fourth Pass** *(one at a time)*
-* **D-44.22** *(project; first)*: unreleased work that concerns no one, while its author lives. *A:* any lawful holder may publish it, after notice (D-44.21 as decided, K-1 or K-2). *B:* the author chooses in life, and D-44.21 applies after death (K-3). *Proposed: B.*
-* **D-44.23** *(project; only if A)*: whether a promise of confidence binds, for how long, and for what never.
+* **D-44.22** *(project; first)*: unreleased work that concerns no one, while its author lives. *A:* any lawful holder may publish it, after notice (D-44.21 as decided, K-1 or K-2). *B:* the author chooses in life, and D-44.21 applies after death (K-3). *Proposed: B.* *(Decided 2026-12-21: **B**, with K-3 as direction; no wording adopted, no patch. In life only the author releases a work; after the author's death D-44.21 applies. The maintainer confirms that the consent given at each booking of common means or common data for a project (D-44.19, D-44.15) counts as release by the author, so what was made with those means goes out under that consent, in life as after death; notice at each booking stays. The ceiling of Chapter I for D-44.20 (line W, +18) is decided apart, under D-44.26.)*
+* **D-44.23** *(project; only if A)*: whether a promise of confidence binds, for how long, and for what never. *(Without object after D-44.22 = B.)*
 * **D-44.24** *(project)*: the rule covers only work published by someone other than its author, and a "no" never covers public acts nor what was done to the author (RED-49). *Proposed: yes to both.*
 * **D-44.25:** the label: "unfinished work" or "not released by its author" (RED-43). *Proposed: the second.*
 * **D-44.26** *(project)*: words in Chapter I for withholding a dangerous method, and the ceiling of 1,850 (RED-52).
 * **D-44.18** *(unchanged)*: persons whose silence cannot count; now also a living child's work (RED-51).
 
-**Next action:** D-44.22; then the copyright lawyer on RED-48, RED-50 and RED-54. Whatever enters Art. 1.5.2 enters before the Genesis Lock. No text for the master without the maintainer's explicit yes.
+**Next action:** D-44.24 and D-44.25; D-44.26 when the maintainer decides the ceiling; then the copyright lawyer on RED-48, RED-50 and RED-54. Whatever enters Art. 1.5.2 enters before the Genesis Lock. No text for the master without the maintainer's explicit yes.
 
 ---
 
