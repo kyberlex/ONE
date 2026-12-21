@@ -4976,7 +4976,8 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 8. **Transition.** The law of the place governs (OL-45 point 5). The meeting and the course are offered to members by agreement.
 
 ### **17. Decisions Owed After the Third Pass**
-* **D-47.8** *(ready to be decided)*: which of S-1 to S-4 enter Chapter V, and the ceiling (1,100 or 1,150) or the cuts.
+* **D-47.8** *(ready to be decided)*: which of S-1 to S-4 enter Chapter V, and the ceiling (1,100 or 1,150) or the cuts. *(Decided 2026-12-21 as direction: all four, S-1b, S-2, S-3 and S-4. No patch before an explicit yes to the exact text. The ceiling of Chapter V is a separate decision, still owed: 1,150.)*
+  * *Checked together the same day:* S-3 cannot enter as worded. Until the common language is chosen every child is "without" it, so the sentence would send every child to a common school (RED-29). It waits for D-47.11. *Wording if the obligation sleeps until then:* "Once the common language is chosen, a child left without it attends a common school until able to use it." (+20 instead of +16; the four together +64, Chapter V 1,109, whole 13,694).
 * **D-47.9** *(narrowed)*: the drafts above propose ages, persons, exceptions and length; the figures need an educator and a child-protection reader.
 * **D-47.10** *(new, project)*: what the commons may do if the carers refuse (RED-24). *A:* mediation and a repeated offer, never force nor removal; a closed family can hold out. *B:* a refusal that lasts goes to the panel of Art. 5.4.4 as neglect; the obligation is real, and children can be taken from their home over school. *C:* as A, and the teaching goes to where the child lives, without the consent of the carers being needed for the child to attend it. *(Decided 2026-12-21: C. Drafted as OL-29 point 5, sub-point 7, in section 16; S-4 follows from it.)*
   * *Residuals, not red-teamed:* the teaching comes to the place, not into the dwelling, so carers who keep a child indoors can still stop it, and force stays excluded; the child who attends against the carers' wish goes home to them the same evening (child-protection reading); a remote place needs teachers who travel.
@@ -4985,7 +4986,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 * **D-47.12** *(new)*: one yearly contact for both the course and the meeting, or two (RED-32).
 * **D-47.13** *(new, project)*: a child under sixteen who wants the common school against the carers' wish (RED-31).
 
-**Next action:** D-47.8, now that D-47.10 is decided; then D-47.11 to D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
+**Next action:** D-47.11, which fixes the wording of S-3; then the ceiling and the patch for Chapter V; then D-47.12, D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
 
 ---
 
