@@ -5006,7 +5006,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 ## **SIM-QA-48: Entering the Draw Before Eighteen**
 
 * **Date Recorded:** 2026-12-21  
-* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, first pass), opened 2026-12-21 on maintainer instruction. Reasoning on text only; nothing simulated; no one who works with children, no educator and no disability-rights reader has read it. No canon or annex text changed, and **no wording for the master is proposed here** until D-48.1 to D-48.7 are decided.  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, second pass), opened 2026-12-21 on maintainer instruction. Reasoning on text only; nothing simulated; no one who works with children, no educator and no disability-rights reader has read it. No canon or annex text changed, and **no wording for the master is proposed here**. D-48.1 to D-48.9 decided 2026-12-21; **the hypothesis in force is section 8**.  
 * **Scope:** reopens **only** the entry into the draw. The protection of every person under eighteen (Arts. 1.7.3, 5.4.4, 8.4.4, 8.4.7; OL-24, OL-29) stays as it is.  
 * **Originating Context:** decision of 2026-11-20 (a person is an adult at eighteen; same age for the draw), in the master in Arts. 1.7.3 and 1.8.3. Maintainer's objection: **age measures maturity badly.** The same objection was raised on 2026-11-20 about Art. 8.4.4 and answered with a fixed floor plus a test above it (SIM-QA-25).  
 * **Articles:** Arts. 1.7.2, 1.7.3, 1.8.2, 1.8.3, 1.8.4, 4.2.1, 4.2.2, 4.3.1, 4.3.2, 4.3.3, 4.5.5, 5.2.2, 5.3.1, 5.3.2, 5.3.3, 5.4.2, 5.6.2, 7.1.2, 7.4.5, 8.4.3; OL-9, OL-10, OL-13, OL-22, OL-29, OL-35, OL-43, OL-48.  
@@ -5016,7 +5016,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 * A person of seventeen who understands how an assembly works is outside the draw; a person of eighteen who does not is inside. The line is an age, and age says little about the person.
 * Any other line needs someone or something to draw it. A judge of maturity, a test or a parent's word can each be captured, and each can shut people out.
 
-### **2. Hypothesis** *(decided in chat by the maintainer 2026-12-21; not canon)*
+### **2. Hypothesis, First Version** *(decided in chat by the maintainer 2026-12-21; not canon; replaced the same day by section 8)*
 1. **One course, the same in every node, open from fourteen.** Drafted with AI, approved by a drawn assembly, never by a standing group. It explains how an assembly works, never what to think.
 2. **One test, on the course only, repeatable without limit.** Two results: passed / not yet. No ranking.
 3. **Three steps that apply by themselves:**
@@ -5100,7 +5100,112 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 * **D-48.9 (found by the red team):** which assembly approves the course, for how long, and how dissent is shown (RED-3). *(Decided 2026-12-21: the outline of the course, that is, what it must cover, is the same everywhere and sits in Organic Law; the text is approved by each Bioregional Assembly at 75%, as Art. 5.6.2 provides. In every case the approval expires and is renewed, a dissenting text of equal length is published beside the course, and the list of changes is public. Point 1 of the hypothesis changes in part: there is one outline, but not one text. Not decided, left to the red team: the overlap with the subject "how O.N.E. works" of SIM-QA-47 (D-47.5); the course cannot enter the yearly course of Art. 5.3.5, which holds two subjects only.)*
 * **D-48.10 (found by the red team):** protection of a minor who sits with adults (RED-12); after a child-protection reading.
 
-**Next action:** D-48.1 to D-48.10, one at a time; readings by a child-protection specialist, an educator and a disability-rights reader; then a revised hypothesis and a second red-team pass. No text for the master before that.
+### **8. Revised Hypothesis** *(2026-12-21, from D-48.1 to D-48.9; replaces section 2; not canon and not in the Annex; no wording proposed)*
+**It does not claim to measure maturity.** It opens one door early, at fourteen, to a person who asks and prepares (RED-7).
+
+1. **One course, no test.** Open from fourteen. It explains how an assembly works, never what to think. Whoever has finished it may enter the local draw. No examination, no mark, no ranking (D-48.5). What "finished" means is open (D-48.11).
+2. **One outline, one text per bioregion.** What the course must cover is the same everywhere and sits in Organic Law. Each Bioregional Assembly approves its text at 75% (Art. 5.6.2). The approval expires and is renewed; a dissenting text of equal length is published beside it; the list of changes is public (D-48.9).
+3. **Before eighteen, only the local draw:** a Neighborhood Sortition Council of fifteen. In a node without a Council, that of the nearest larger node; in a founding node, none. Everything else stays closed until eighteen, whatever its size: panels of three, tribunals, custody juries, blind panels of fifteen, bodies of 101 seats or more, votes on amending the Constitution, the assembly of all adult residents (D-48.2, D-48.3, D-48.7). *The rule is best written as what is open, one body, so that no closed list can miss one.*
+4. **A member, not an adult resident.** The young person votes as a full member of that Council. They are not counted for the council threshold or the quorum of the node, and owe no shifts (D-48.1).
+5. **A right, not a duty.** They may decline a summons and leave a seat on simple request, without a reason and without consequence; an alternate takes the seat (D-48.4).
+6. **The young person alone decides** on the course, the draw and the seat. Carers are informed and can neither impose nor forbid. A drawn jury hears complaints of pressure or obstruction, on facts only, never on readiness (D-48.8; RED-2).
+7. **Access is guaranteed.** The course is given in the language of the young person's school, in forms a person with a disability can use, and in person or on paper where there is no connection. If the node does not offer it in a usable form within the term of Organic Law, the young person enters the local draw without it. The failure counts against the node (D-48.6).
+8. **At eighteen everyone enters the full draw,** course or not. No adult is ever asked for it.
+
+**What the nine decisions do to the first pass**
+
+| Finding | Now |
+| :--- | :--- |
+| RED-1, RED-2 | Hold. With no test, nothing can spread to adults. |
+| RED-3 (one author) | Reduced by D-48.9; what remains is in RED-19 and RED-20. |
+| RED-4 (access) | Answered by D-48.6; what remains is in RED-17 and RED-18. |
+| RED-5 (home) | Half answered by D-48.8; kin in RED-24, pressure in RED-25. |
+| RED-6 (load) | Not decided: RED-26. |
+| RED-7 (maturity) | The claim is dropped: RED-32. |
+| RED-8, RED-9, RED-11 | Closed: there is no full draw before eighteen. |
+| RED-10 (record) | "Mandate served" is no longer needed; the rest is in RED-27. |
+| RED-12 (safeguarding) | **Open** (D-48.10). |
+| RED-13 (counts) | Closed by D-48.1; cost in RED-31. |
+| RED-14 (placement) | Section 10. |
+| RED-15 (state law) | Unchanged, cross-docket (SIM-QA-40). |
+
+### **9. Second Red Team** *(2026-12-21; on section 8; reasoning on text only, nothing simulated; no child-protection reader, educator, disability-rights reader or lawyer has read it)*
+
+**What "finished" means**
+* **RED-16, "finished" becomes an examination again. `RED_WINS` while undefined; `NARROWED` with a definition by presence.** Four ways back: (a) whoever signs the attendance withholds it from someone who "did not take part"; (b) a practice assembly inside the course is judged; (c) a pupil sent out for conduct never finishes; (d) one missed hour restarts the course. *Guards:* a fixed number of short parts; a part counts when the person was there or, on paper, received it; missed parts are made up at any time; no question need be answered and no remark is written; the only ground to refuse is a part not attended, and a complaint goes to the jury on that one fact. *Cost, to be declared:* a person who slept through it has finished it. Presence shows that the course was given, not that it was understood.
+  * *The other option,* a declaration by the person that they have read it, is lighter and never excludes. It comes close to "entry on request alone", which the maintainer rejected in section 3.
+* **RED-17, a course that can be skipped is not a condition. `BLUE_HOLDS`, if described honestly.** Someone enters without it when the node fails, and everyone does at eighteen. So it cannot be called proof that a person is fit to sit. It is a service the node owes, and a sign that the person asked. Presented as a filter it falls to its own exception.
+* **RED-18, automatic entry against free choice. `RED_WINS` as worded.** If a node's failure enters every young person automatically, some enter who never asked, against point 6. *Repair:* the term starts when the person asks for the course; at its end they are entered, unless they withdraw. This narrows what D-48.6 says, so it is a decision (D-48.12). Two more gaps. (a) A node may offer the course at hours nobody can attend, and nothing says who finds it unusable: the complaint jury, on facts. (b) A child who learns outside a school has no "language of their school": there, the language of the family (Art. 5.3.3).
+
+**The text of the course**
+* **RED-19, a minority can stop the course. `RED_WINS` as worded; repairable.** 75% of 101 seats is 76, so 26 members can block a renewal. When the old text expires no node has a course, everyone who asks enters without it, and **the failure counts against nodes that did nothing wrong.** The door stays open, which is a merit of D-48.6; the course disappears. *Repair:* a text whose renewal fails stays in use for a stated time with the objections beside it; a failure of the bioregion is counted against the bioregion. *Also:* a course finished in one bioregion counts in all, since the outline is the same.
+* **RED-20, the outline as a lever. `NARROWED`.** Organic Law moves at 60%, so a majority could add a title such as "the duties of a good citizen". *Guards:* titles only, as for the core of D-47.5 (RED-33 in SIM-QA-47); at least one of the strongest objections to the draw itself is included; the bar on doctrine applies. *Gap:* the second sentence of Art. 5.3.4 speaks of schools and universities. A course given elsewhere is reached only by the older wording of Art. 5.3.1 ("ideological indoctrination"). *Repair without touching the Constitution:* a school is always the one that runs the course, also outside its walls. *Also open:* who writes the dissenting text, and which one is printed when there are several.
+
+**The overlap with SIM-QA-47 and Art. 5.3.5**
+* **RED-21, the same content under two rules. `RED_WINS` if one stands for the other; `NARROWED` if they stay separate.** In "how O.N.E. works" the teacher is free (OL-51 point 5, draft). In this course a text is approved by an assembly. If the subject counts as the course, a teacher holds the door to the draw, with a content nobody approved. If the approved text becomes the subject, the freedom of D-47.5 is lost on the one subject where O.N.E. speaks of itself. A child outside school would have neither. *Proposed:* the course is a short module of its own, with its own text, offered by the school to every young person of the place, pupil or not. The subject may prepare for it and never replaces it. *Second risk:* a school that puts the module in the timetable makes it compulsory in practice. It stays by request, and finishing it enters nobody who does not ask. *Cost:* a pupil hears part of it twice. (D-48.13)
+* **RED-22, the yearly course of Art. 5.3.5. `BLUE_HOLDS` with one line of separation.** Art. 5.3.5 limits **that** course to two subjects; it does not forbid another one, which is voluntary. The line: that the right to enter the draw exists belongs to "their rights" and **may, and should, be told in the yearly course**; how an assembly works may not. *Guard:* never the same session, enrolment or record. Held back to back by the same persons, the draw course is a third subject in fact, and Art. 5.3.5 is broken.
+* **RED-23, the orientation of Art. 4.3.2 already exists. `NARROWED`.** Every summoned citizen attends an orientation at a first mandate. An adult gets it after being drawn; a young person would have to do something similar before, on top of it. That is a difference by age (Art. 1.8.2). It stands under Art. 1.8.3 only if the Constitution states the condition (section 10). *Guard:* whoever has finished the course does not repeat the orientation.
+
+**Home**
+* **RED-24, parent and child on one Council. `RED_WINS`: no rule covers it.** The bar on kin exists only for panels in founding nodes (Art. 4.2.1). Votes are secret, but what is said in the session is heard by the parent at the same table. Each simple bar fails: *the young person steps aside,* and a parent who sits shuts the door that D-48.8 says no carer can shut; *the parent steps aside,* and a child's entry removes an adult, which invites pressure at home. *Proposed:* whoever is drawn second does not sit; an alternate does, and the person drawn second keeps a place that opens when the other's mandate ends. It treats both alike. *Limit:* a person of seventeen may be eighteen by then. It rests on self-declaration (OL-43 point 6) and should cover first-degree kin, recorded carers and the household. *Also seen:* two adults of one household may sit together today; the rule would bind only where one is under eighteen. (D-48.14)
+* **RED-25, pressure: jury or tribunal. `RED_WINS`: two rules contradict.** D-48.8 sends pressure to the complaint jury. Art. 8.4.4 and OL-35 point 2 make an instruction "backed by a sanction", or a reward, given to a drawn member an act for a **tribunal**, with jurors from another watershed (OL-36 point 4). A parent who grounds a child over a vote, or promises a bicycle, would be tried. The child would then have a reason to say nothing. *Possible way out:* Organic Law may narrow a definition (Art. 8.4.4), so a carer's conduct goes first to the jury, which speaks with both; the tribunal stays for repetition or violence. *Edge to draw:* bedtime and homework are not obstruction unless used to stop the seat. *Also open:* what carers are told. That the child sits, and when and where, is needed for safety. That the child declined or left, if told, puts them under the pressure D-48.4 removes. (D-48.15)
+
+**Load and record**
+* **RED-26, hours. `NARROWED`; the first pass overstated it.** Half a working week is the constitutional limit. OL-9 point 15 gives councils of fifteen a share of 10%, raised to at most 20%: four and eight hours a week (`PROVISIONAL`). With apprenticeship (OL-29 point 6):
+
+| Age | Apprenticeship, at most | With a seat | With raised hours |
+| :--- | :--- | :--- | :--- |
+| Under sixteen | 15 h | 19 h | 23 h |
+| Sixteen and seventeen | 25 h | 29 h | 33 h |
+
+  School hours come on top, and no text gives their number. The release of Art. 4.3.2 covers "routine labor", not school. *Guards, all in Organic Law:* hours of the seat count inside the apprenticeship ceiling, so the first column never grows; no raised hours before eighteen, with seat and vote kept (as OL-9 point 15.7 does for others); school hours are released without a mark of absence; no session late in the evening. *Side effect:* a council that seats a young person must hold its sessions when that person can come.
+* **RED-27, the register. `RED_WINS` on the key; the rest `NARROWED`.** Three facts are needed: the person is fourteen, the course is finished or the term has passed, the person wants to be in the draw.
+  * *Age:* the band of five years shows neither birthday. *Repair:* the index holds, for those under eighteen only, the month in which each date falls, set when the row is created, read only by the draw code under seal, erased at eighteen. This also closes the gap in OL-22 for the full draw.
+  * *Course:* a signed proof held by the person (as OL-48 point 4). The school keeps no list; attendance sheets are destroyed when the proof is given.
+  * *Wish:* a status on the row, set and withdrawn by the person in a civic booth, never published.
+  * ***The key.*** OL-22 point 7: at fourteen the young person creates their secret, and "those who raised the child confirm identity". **A carer who does not come blocks the key, and with it the draw.** That is the veto D-48.8 forbids. *Repair:* anyone who knows the person may confirm, or the jury of OL-22 point 4.
+  * *Small numbers:* in a small node those under eighteen in the draw may be fewer than ten, so their rates are published only as OL-22 point 1 allows. A node's failure is published as yes or no, never as a count of complaints.
+
+**The draw itself**
+* **RED-28, early service has a price at eighteen. `RED_WINS`: undefined.** Art. 4.3.3 puts after each mandate a hiatus of twice its length. A person who ends a mandate of eighteen months on their eighteenth birthday is out of the Council draw until twenty-one, while D-48.7 says that at eighteen everyone enters the full draw. If someone leaves after a month, a hiatus counted on the whole mandate is a consequence, against D-48.4. *Also undefined:* a birthday in the middle of a mandate. *Proposed:* the seat continues, and from that day the person counts as an adult. (D-48.16)
+* **RED-29, a stratum too small for a seat. `NARROWED`; technical.** With fifteen seats and bands of five years there may be more age groups than seats. If those under eighteen are few and hold a fixed seat, the same persons are drawn again and again; if they follow only their number, many Councils have none. No figure is given (`NOT_RUN`). *Proposed:* no reserved seat; each person in the draw has the same chance as any adult of the node; if no alternate of the same stratum exists, the next one is used, so that fifteen stays fifteen. *Checked:* with fourteen seated, 60% is still nine votes, so one young member who leaves does not move the threshold.
+* **RED-30, small nodes turned upside down. `NARROWED`, cost of D-48.2.** A person of sixteen in a node of eighty can vote on the utilities of the larger node and has no vote on the water of their own. In a founding node they have neither. *Guard:* they may speak in their own assembly without a vote. The travel to the larger node goes to the child-protection reading.
+* **RED-31, a vote without the burden. `BLUE_HOLDS`.** Councils supervise the rosters (Art. 5.6.2); a member who owes no shifts votes on the shifts of others. Carers are exempt too (Art. 5.6.1) and sit with full rights. Refusals of shifts go to panels of three (Art. 5.2.2), closed to the young. *Residual:* some adults will not accept it.
+
+**The reason for the docket**
+* **RED-32, the original objection. `RED_WINS` on any claim to have answered it.** The docket opened because "age measures maturity badly". The result has two ages, fourteen and eighteen, instead of one. With the test gone, nothing shows what a person can do. It can be defended on another ground: learning to govern by governing, on local matters, with a free exit. That is the reason to give. *Contrast left standing:* at fourteen a person votes on the common water and does not decide their own treatment until sixteen (OL-29 point 4).
+* **RED-33, a minor among adults. Open, unchanged (D-48.10).** Places of contact the reader should see: the persons who give the course; sessions in person; travel to a larger node; site visits; the assembly staff; the drawn verifier at fourteen; the jury that hears the complaint. SIM-QA-49 would add adults seated or staffing beside a minor to its closed list of roles (RED-12 there).
+
+**Verdict: `NARROWED`, much stronger than the first version; not ready for text.** The frame holds: one body, no test, free exit, everyone in at eighteen. The three failures that came from the full draw are gone. Eight points fail as worded: "finished" (RED-16), automatic entry (RED-18), the expiring text (RED-19), the overlap if the two are merged (RED-21), kin (RED-24), pressure (RED-25), the key (RED-27), the hiatus (RED-28). Each has a repair above. Six need a project decision; RED-19 and RED-27, with RED-26 and RED-29, are technical and take the proposed repair. **Safeguarding has no answer, and nothing goes further without it.**
+
+### **10. What the Constitution Would Need** *(estimate, no patch and no wording; words counted by the docket's method on trial sentences not shown here, so each figure can move by about ten)*
+*Test of instruction 10: if a 60% majority changed it, could someone lose a right or a group gain power?*
+
+| Article | Why | Words |
+| :--- | :--- | :--- |
+| **Art. 4.3.2** (new bullet) | It says the summons is a duty and sets no age. Holds the core: from fourteen, a finished course, no examination, Councils only, own choice, free exit | **about +40** |
+| Art. 4.3.2, same bullet | Entry without the course if it is not offered; not an adult resident, no shifts. Could stay in Organic Law, with the risk that 60% removes the guarantee of access | about +23 more |
+| Art. 1.8.3 | "adulthood for civic service". With the condition stated in Art. 4.3.2, reading (b) is enough: Art. 1.8.3 limits differences and does not forbid opening a door earlier | **0**; about +1 to remove all doubt (Chapter I) |
+| Art. 4.3.3 | Only if early service is to leave no hiatus at eighteen (D-48.16) | 0, or about +10 |
+| Art. 4.2.1 or 4.2.2 | Only if the kin rule is to stand above Organic Law (D-48.14) | 0, or about +15 |
+| Arts. 1.7.3, 4.2.1 (adult residents), 4.2.2, 4.3.1, 4.5.5, 5.2.2, 5.3.1, 5.3.4, 5.3.5, 5.6.2, 7.4.5, 8.4.4 | Compatible as they stand | 0 |
+
+* **Smallest version:** one article, about +40. **Fuller version:** about +63. With both optional rows, about +88.
+* **Chapter IV has 25 words free** (2,425 of 2,450, counted 2026-12-21). None of the versions fits: about 2,465, 2,488 or 2,513. The ceiling would go to 2,500, or 2,550 for the last; or cuts, each with its own list and decision. Chapter I has 10 free (1,840 of 1,850), and D-44.19 may need them all. The whole is 13,698.
+* **Timing:** Chapter IV can be amended by the transitional body, Chapter I cannot (Art. 4.5.5). If the word in Art. 1.8.3 is wanted, it must enter before the Genesis Lock.
+* **Organic Law would change in:** OL-22 (months, status, key), OL-29 (hours, the course), OL-35 and OL-36 (carers), OL-9 point 15 (no raised hours), OL-43 point 6 (kin), and a new point for the course beside OL-51. Nothing drafted.
+
+### **11. Decisions Owed After the Second Pass** *(project decisions; one at a time)*
+* **D-48.10** *(unchanged, first in weight)*: protection of a minor who sits with adults; after the child-protection reading.
+* **D-48.11** (RED-16): what "finished" means. *A:* present at every part, missed parts made up, nothing asked. *B:* the person's own declaration of having read it. *Proposed: A.*
+* **D-48.12** (RED-18): automatic entry when the course is missing, for those who asked for it, or for every person of fourteen. *Proposed: those who asked.*
+* **D-48.13** (RED-21): the course as a separate module, or as part of the subject "how O.N.E. works". *Proposed: separate.*
+* **D-48.14** (RED-24): a carer and a young person drawn for one Council. *A:* whoever is drawn second waits and keeps the place. *B:* the young person steps aside. *C:* the adult steps aside. *D:* no rule, as for two adults. *Proposed: A.*
+* **D-48.15** (RED-25): a carer who presses or rewards: the jury first, or the tribunal at once; and what carers are told. *Proposed: jury first; carers know of the seat, times and places, not of a refusal or the reason for leaving.*
+* **D-48.16** (RED-28): service before eighteen: the ordinary hiatus, a hiatus on the time really served, or none. *Proposed: on the time really served.*
+* **D-48.17:** what enters Art. 4.3.2 (about +40 or +63), the ceiling of Chapter IV, and whether Art. 1.8.3 is touched. Last, after the reading.
+
+**Next action:** D-48.11 to D-48.16, one at a time; D-48.10 waits for the reading of a child-protection specialist, with those of an educator and a disability-rights reader. No text for the master or the Annex without the maintainer's explicit yes.
 
 ---
 
