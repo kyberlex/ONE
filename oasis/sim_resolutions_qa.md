@@ -5109,7 +5109,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 4. **A member, not an adult resident.** The young person votes as a full member of that Council. They are not counted for the council threshold or the quorum of the node, and owe no shifts (D-48.1).
 5. **A right, not a duty.** They may decline a summons and leave a seat on simple request, without a reason and without consequence; an alternate takes the seat (D-48.4).
 6. **The young person alone decides** on the course, the draw and the seat. Carers are informed and can neither impose nor forbid. A drawn jury hears complaints of pressure or obstruction, on facts only, never on readiness (D-48.8; RED-2).
-7. **Access is guaranteed.** The course is given in the language of the young person's school, in forms a person with a disability can use, and in person or on paper where there is no connection. If the node does not offer it in a usable form within the term of Organic Law, the young person enters the local draw without it. The failure counts against the node (D-48.6).
+7. **Access is guaranteed.** The course is given in the language of the young person's school, in forms a person with a disability can use, and in person or on paper where there is no connection. If the node does not offer it in a usable form within the term of Organic Law, counted from the person's request, whoever asked for it enters the local draw without it, unless they withdraw. The failure counts against the node (D-48.6, D-48.12).
 8. **At eighteen everyone enters the full draw,** course or not. No adult is ever asked for it.
 
 **What the nine decisions do to the first pass**
@@ -5198,14 +5198,14 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 ### **11. Decisions Owed After the Second Pass** *(project decisions; one at a time)*
 * **D-48.10** *(unchanged, first in weight)*: protection of a minor who sits with adults; after the child-protection reading.
 * **D-48.11** (RED-16): what "finished" means. *A:* present at every part, missed parts made up, nothing asked. *B:* the person's own declaration of having read it. *Proposed: A.* *(Decided 2026-12-21: A, presence. The course is finished when the person was present at every part or, on paper, received it; missed parts are made up at any time; nothing is asked, marked or remarked on. Cost declared: it shows that the course was given, not that it was understood.)*
-* **D-48.12** (RED-18): automatic entry when the course is missing, for those who asked for it, or for every person of fourteen. *Proposed: those who asked.*
+* **D-48.12** (RED-18): automatic entry when the course is missing, for those who asked for it, or for every person of fourteen. *Proposed: those who asked.* *(Decided 2026-12-21: A, only those who asked. The term starts when the person asks for the course; if it passes without a usable course, they enter the local draw without it, unless they withdraw. Risk declared: a person who does not know of the course does not ask; the yearly course of Art. 5.3.5 tells them that the right exists (RED-22).)*
 * **D-48.13** (RED-21): the course as a separate module, or as part of the subject "how O.N.E. works". *Proposed: separate.*
 * **D-48.14** (RED-24): a carer and a young person drawn for one Council. *A:* whoever is drawn second waits and keeps the place. *B:* the young person steps aside. *C:* the adult steps aside. *D:* no rule, as for two adults. *Proposed: A.*
 * **D-48.15** (RED-25): a carer who presses or rewards: the jury first, or the tribunal at once; and what carers are told. *Proposed: jury first; carers know of the seat, times and places, not of a refusal or the reason for leaving.*
 * **D-48.16** (RED-28): service before eighteen: the ordinary hiatus, a hiatus on the time really served, or none. *Proposed: on the time really served.*
 * **D-48.17:** what enters Art. 4.3.2 (about +40 or +63), the ceiling of Chapter IV, and whether Art. 1.8.3 is touched. Last, after the reading.
 
-**Next action:** D-48.12 to D-48.16, one at a time; D-48.10 waits for the reading of a child-protection specialist, with those of an educator and a disability-rights reader. No text for the master or the Annex without the maintainer's explicit yes.
+**Next action:** D-48.13 to D-48.16, one at a time; D-48.10 waits for the reading of a child-protection specialist, with those of an educator and a disability-rights reader. No text for the master or the Annex without the maintainer's explicit yes.
 
 ---
 
