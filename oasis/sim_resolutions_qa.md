@@ -2404,6 +2404,8 @@ Point 1 is the one sentence for Chapter I (about forty words as sketched; Chapte
 
 **Maintainer decision 2026-11-20 (the age in Organic Law):** fourteen, equal to the constitutional floor of Art. 8.4.4; entered in the Annex as OL-24, `PROPOSED (needs 60%)`. The red team had suggested sixteen (Organic Law can be lowered later, never below fourteen); not adopted. Effect: below fourteen a sexual act of an adult is always somatic violation; from fourteen to seventeen it is one where the adult exploits immaturity or dependence, judged case by case. No one who works with children has read this.
 
+*Note 2026-12-21:* the choice of fourteen is replaced in direction by the maintainer decision recorded in SIM-QA-49 (sixteen, with a distance of three years). OL-24 is unchanged until a text is approved.
+
 **Next action:** held at Stage 1 by maintainer decision. When opened: thermodynamic check of the calorie floor under H1/H2 (SIMONE, synthetic); red team RED-1 to RED-7; compression disclosure against the v1.0 points of XII.3 and XII.4.
 
 **Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/A_chapter_i.md; text merged into the master.
@@ -4765,6 +4767,96 @@ H1 with OL-51: **`NARROWED`**. Without point 5, **`RED_WINS`** on RED-2.
 * **D-48.10 (found by the red team):** protection of a minor who sits with adults (RED-12); after a child-protection reading.
 
 **Next action:** D-48.1 to D-48.10, one at a time; readings by a child-protection specialist, an educator and a disability-rights reader; then a revised hypothesis and a second red-team pass. No text for the master before that.
+
+---
+
+## **SIM-QA-49: Age of Consent: Distance in Age**
+
+> **READING OWED BEFORE ANY TEXT.** No one who works with children has read the rule in force (Art. 8.4.4, OL-24) or this one. That reading is due before any wording is drafted, for the Constitution or for the Annex.
+
+* **Date Recorded:** 2026-12-21  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, first pass), opened 2026-12-21 on maintainer instruction. Reasoning on text only; no specialist and no lawyer has read it. No canon or annex text changed: **OL-24 still says fourteen** until the maintainer approves a text. No wording is proposed here.  
+* **Scope:** the age of protection and who it binds. Separate from SIM-QA-48 (entry into the draw).  
+* **Originating Context:** OL-24 (maintainer decision 2026-11-20) sets fourteen; from fourteen to seventeen an act is a violation only if the adult exploits immaturity or dependence, case by case. Maintainer's objection: between peers this is right, but with an adult or an old person a fourteen-year-old may have been manipulated, and **manipulation that succeeds leaves no evidence**.  
+* **Articles:** Arts. 1.7.3, 1.8.3, 5.3.2, 5.4.4, 7.4.5, 8.3.1, 8.4.3, 8.4.4, 8.4.7; OL-22, OL-24, OL-29, OL-35, OL-36, OL-45, OL-48.  
+* **Cross-references:** SIM-QA-25 (children; the rule of 2026-11-20), SIM-QA-36 (D-36.2, RED-13: where the question was found), SIM-QA-33 (listed acts), SIM-QA-29 (civic register), SIM-QA-40 (law of the place), SIM-QA-48 (RED-12, minors beside adults).
+
+### **1. Maintainer Decision 2026-12-21** *(direction; replaces the choice of fourteen; not canon and not in the Annex)*
+1. **Age of protection: sixteen.**
+2. Between two persons up to three years apart, no violation.
+3. More than three years apart, with a person under sixteen: always a violation. Nothing to prove; the young person's consent does not count.
+4. A person with a role over the young person (mentor, teacher, whoever raises them, anyone they depend on): always a violation, up to eighteen (adult mentors from thirteen, Art. 5.3.2).
+5. At sixteen and seventeen the present clause on exploiting immaturity or dependence stays.
+
+**Alternative rejected by the maintainer:** protection up to eighteen. It would give one number in the whole text, but a couple of seventeen and twenty-one would become a violation.
+
+### **2. The Reference Model, Checked at the Source**
+Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/en#art_187), as amended in force since 1 July 2024; read 2026-12-21. The English text has no legal force.
+
+| Point | Swiss rule | This hypothesis |
+| :--- | :--- | :--- |
+| Age | under sixteen (Art. 187 no. 1) | the same |
+| Close in age | no penalty up to three years' difference (no. 2) | the same |
+| Older person under twenty | the authority may waive the case in special circumstances (no. 3) | absent |
+| Mistake about the age | a lower penalty if due care would have avoided the mistake (no. 4) | open (D-49.4) |
+| Dependent persons, sixteen and over | a violation only when the relationship is **exploited** (Art. 188) | **stricter:** the role alone is enough |
+| Who is bound | "any person", minors included | open: Art. 8.4.4 binds only "an adult" (D-49.2) |
+
+### **3. Comparison With the Current Text**
+
+| Provision | What it says | Effect |
+| :--- | :--- | :--- |
+| Art. 8.4.4, age | "A sexual act of an adult with a person below the age set by Organic Law, never lower than fourteen (14), is somatic violation, whatever that person said" | Sixteen is allowed today, in Organic Law alone. **The three-year exception is not written anywhere**, and the sentence has none (RED-1). |
+| Art. 8.4.4, "an adult" | Binds persons of eighteen and over | A person of seventeen with one of thirteen is outside the sentence. Point 3 as decided goes further than the canon. |
+| Art. 8.4.4, exploitation | A violation above the set age if it "exploits the immaturity or dependence" | Point 4 drops the need to show exploitation. That is wider than the canon (RED-2). |
+| Art. 8.4.4, limit on Organic Law | Organic Law "may narrow a definition, never widen it" | Points 3 (older minors) and 4 cannot enter through the Annex alone. |
+| Art. 8.4.7 | No one under the age set by Organic Law, never lower than fourteen, is tried or held | An older child under fourteen gets care and mediation, never a tribunal. Unchanged. |
+| Art. 1.7.3 | The child exercises their rights increasingly as capacity grows | Compatible if the rule binds only the older person. The protected person never commits anything. |
+| Art. 1.8.3 | Age may justify a difference where a protection requires it | Compatible. |
+| Art. 5.3.2 | Apprenticeship from thirteen "alongside adult mentors" | The reason for point 4: the canon itself places adults with authority beside persons of thirteen. |
+| OL-29 point 4 | Confidential sexual-health care and contraception from fourteen; autonomy from sixteen; both may be passed earlier by showing understanding | Sixteen matches the age of autonomy. **The "earlier by showing understanding" rule must not reach this age**, or the maturity argument returns. |
+| OL-22 points 1, 2, 5 and 6 | The index holds an **age band of five years**, not the year of birth; the full date of birth is in the sealed record, never opened for "policing" | The premise of open point (c) is corrected in D-49.3. |
+
+### **4. Red Team** *(2026-12-21; first pass; reasoning on text only)*
+
+**What holds**
+* **RED-3, manipulation without evidence, under sixteen. `BLUE_HOLDS`.** Beyond three years the tribunal no longer asks whether the young person was manipulated. It asks two facts: the act and the ages. This answers the objection that opened the docket.
+* **RED-4, a lawful couple becomes unlawful with a birthday. `BLUE_HOLDS`.** The distance between two persons never changes, so a couple within three years stays within it. Only a new role can change their position (D-49.5).
+* **RED-5, the rule used against the young. `BLUE_HOLDS`, if stated.** It binds the older person only. It must never be a ground to question, record or sanction the protected person.
+
+**What holds only with guards**
+* **RED-6, the act itself still needs proof. `NARROWED`.** Art. 8.4.3 accepts testimony only when a second source confirms it. A young person who was manipulated often will not testify, or will defend the adult. The rule removes one proof and leaves the other. "Nothing to prove" is true of the manipulation, not of the act.
+* **RED-7, a sharp edge. `NARROWED`, cost accepted by the rule.** Three years and one day is a violation, three years is not. A person of nineteen with one of fifteen is always in violation. Switzerland softens this for persons under twenty; the hypothesis does not. The consequences here are not prison but restitution, distance and removal from a function (Art. 8.4.4), so the edge costs less.
+* **RED-8, a young person who avoids care. `NARROWED`; serious.** A person of fifteen with an older partner may not ask for contraception or treatment if the clinician must report. OL-29 promises confidence from fourteen; OL-36 lets any person file; OL-45 point 4 requires reporting harm to a child to the state's authority during the transition. The three have never been read together (D-49.8).
+* **RED-9, the harmed person facing the adult. `NARROWED`.** The ladder of Art. 8.4 starts with a direct sitting. Art. 8.3.1 lets the harmed person decline; a manipulated person may accept. *Possible guard:* these cases start at the tribunal.
+
+**What does not hold**
+* **RED-1, the three-year exception against the canon. `RED_WINS` with a fixed age of sixteen.** With sixteen in OL-24 and nothing else, a person of eighteen with one of fifteen is in violation "whatever that person said". Organic Law may narrow a definition, but it is unclear whether that covers this sentence, which states a result. *What makes it possible:* an adult within three years of another person is never with anyone under fifteen. The exception for adults therefore concerns persons of fifteen only and **never touches the floor of fourteen**. Organic Law could set the age by distance: sixteen, or fourteen within three years. **This works only while the floor stays at fourteen.** If the floor rises to sixteen, the exception must be written in the Constitution (D-49.1).
+* **RED-2, the role rule in Organic Law alone. `RED_WINS`.** At sixteen and seventeen the canon asks for exploitation. A rule that skips it widens the definition, which Art. 8.4.4 forbids to Organic Law. It needs constitutional text, or the weaker Swiss form.
+* **RED-10, "up to three years, no violation", without limits. `RED_WINS` as worded.** (a) Read literally it covers acts by force between peers. The exception can remove only the age rule; force and coercion stay violations. (b) It has no lower limit: twelve and nine are three years apart. The Swiss text has the same gap in its words. (c) Manipulation between persons fifteen and seventeen is not seen at all.
+* **RED-11, points 2 and 4 collide. `RED_WINS` until ordered.** A mentor of seventeen and an apprentice of fifteen are within three years, and one has a role over the other. One point says no violation, the other says always (D-49.7).
+* **RED-12, "anyone they depend on" has no edge. `RED_WINS` as an automatic rule.** With exploitation to be shown, a vague word is judged case by case. With "always", each word decides alone. A partner of twenty who shares a dwelling with a person of seventeen could be someone they depend on. An automatic rule needs a closed list of roles that leave a record: mentor, teacher, recorded carer, clinician, and, if SIM-QA-48 goes ahead, adults seated or staffing beside a minor. The rest can stay under exploitation. *Also open:* a mentor who resigns the day before.
+* **RED-13, the objection survives at sixteen and seventeen. `RED_WINS` on the claim that this closes it.** A person of sixty with one of sixteen, no role, remains case by case, and there manipulation that succeeds still leaves no evidence. This is the price of point 5. It should be stated, not presented as solved.
+* **RED-14, what counts as a sexual act. `RED_WINS`: undefined.** Neither the canon nor the Annex says. Images, acts online without contact, and causing a child to act with others are not mentioned, and an approach made before sixteen to wait for the birthday is not covered (D-49.9).
+
+**Cross-docket**
+* **RED-15, state law. Cross-docket (SIM-QA-40).** During the transition the law of the place applies to offences. Where it is stricter it prevails; where it is looser, the node's rule adds only its own measures.
+
+### **5. Verdict**
+**Direction `NARROWED`: better than the rule in force on the objection that opened it, not ready for text.** Sixteen with a distance in age holds. Four repairs are needed: the exception must fit Art. 8.4.4 (RED-1), the role rule needs constitutional text or a weaker form (RED-2), the exception needs limits (RED-10), and roles need a closed list and an order (RED-11, RED-12). One limit remains by choice: sixteen and seventeen with a much older person (RED-13).
+
+### **6. Decisions Owed by the Maintainer** *(project decisions; put one at a time)*
+* **D-49.1 (a):** the floor in Art. 8.4.4 stays at fourteen, with sixteen in Organic Law, or rises too. *Found:* with the floor at fourteen the exception can live in Organic Law; with sixteen it must be written in the Constitution. With the floor at fourteen, a 60% majority could bring the age back to fourteen.
+* **D-49.2 (b):** two persons both under sixteen and more than three years apart. *Found:* the same question arises for a person of sixteen or seventeen with a much younger child, because Art. 8.4.4 binds only adults.
+* **D-49.3 (c):** how the difference is measured. *Premise corrected:* the index holds a band of five years, which cannot measure three years; the full date is in the sealed record. A drawn jury could open it and answer only "over" or "not over" three years, but OL-22 point 6 would need a new ground.
+* **D-49.4 (d):** a mistake about the other person's age. *Found:* Art. 8.4.4 already says "whatever that person said", and no one can check an age in the register.
+* **D-49.5 (e):** a relationship that began lawfully before the role of point 4 arose.
+* **D-49.6 (found):** whether the exception has a lower age limit (RED-10).
+* **D-49.7 (found):** which point prevails when a role exists within three years, and the closed list of roles (RED-11, RED-12).
+* **D-49.8 (found):** confidence in care against reporting (RED-8); after the specialist reading.
+* **D-49.9 (found):** what counts as a sexual act, images and online acts included (RED-14); after the specialist reading.
+
+**Next action:** the reading named at the head of this docket (child protection; youth health; a lawyer for Art. 8.4.4); D-49.1 to D-49.9, one at a time; then a revised hypothesis and a second red-team pass. No text for the master or the Annex before that, and none without the maintainer's explicit yes.
 
 ---
 
