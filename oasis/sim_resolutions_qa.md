@@ -4846,17 +4846,37 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 **Direction `NARROWED`: better than the rule in force on the objection that opened it, not ready for text.** Sixteen with a distance in age holds. Four repairs are needed: the exception must fit Art. 8.4.4 (RED-1), the role rule needs constitutional text or a weaker form (RED-2), the exception needs limits (RED-10), and roles need a closed list and an order (RED-11, RED-12). One limit remains by choice: sixteen and seventeen with a much older person (RED-13).
 
 ### **6. Decisions Owed by the Maintainer** *(project decisions; put one at a time)*
-* **D-49.1 (a):** the floor in Art. 8.4.4 stays at fourteen, with sixteen in Organic Law, or rises too. *Found:* with the floor at fourteen the exception can live in Organic Law; with sixteen it must be written in the Constitution. With the floor at fourteen, a 60% majority could bring the age back to fourteen.
+* **D-49.1 (a):** *decided 2026-12-21, option B: sixteen in the Constitution (section 7).* The floor in Art. 8.4.4 stays at fourteen, with sixteen in Organic Law, or rises too. *Found:* with the floor at fourteen the exception can live in Organic Law; with sixteen it must be written in the Constitution. With the floor at fourteen, a 60% majority could bring the age back to fourteen.
 * **D-49.2 (b):** two persons both under sixteen and more than three years apart. *Found:* the same question arises for a person of sixteen or seventeen with a much younger child, because Art. 8.4.4 binds only adults.
-* **D-49.3 (c):** how the difference is measured. *Premise corrected:* the index holds a band of five years, which cannot measure three years; the full date is in the sealed record. A drawn jury could open it and answer only "over" or "not over" three years, but OL-22 point 6 would need a new ground.
-* **D-49.4 (d):** a mistake about the other person's age. *Found:* Art. 8.4.4 already says "whatever that person said", and no one can check an age in the register.
+* **D-49.3 (c):** how the difference is measured. *Placed in Organic Law 2026-12-21; the method is open.* *Premise corrected:* the index holds a band of five years, which cannot measure three years; the full date is in the sealed record. A drawn jury could open it and answer only "over" or "not over" three years, but OL-22 point 6 would need a new ground.
+* **D-49.4 (d):** a mistake about the other person's age. *Placed in Organic Law 2026-12-21; the rule is open.* *Found:* Art. 8.4.4 already says "whatever that person said", and no one can check an age in the register.
 * **D-49.5 (e):** a relationship that began lawfully before the role of point 4 arose.
-* **D-49.6 (found):** whether the exception has a lower age limit (RED-10).
-* **D-49.7 (found):** which point prevails when a role exists within three years, and the closed list of roles (RED-11, RED-12).
+* **D-49.6 (found):** *decided in principle 2026-12-21: the exception has a lower age limit; the number is set with the specialist* (RED-10).
+* **D-49.7 (found):** *decided 2026-12-21: the role rule prevails ("never, up to eighteen"), and the list of roles is closed and in Organic Law; its content is open.* Which point prevails when a role exists within three years, and the closed list of roles (RED-11, RED-12).
 * **D-49.8 (found):** confidence in care against reporting (RED-8); after the specialist reading.
-* **D-49.9 (found):** what counts as a sexual act, images and online acts included (RED-14); after the specialist reading.
+* **D-49.9 (found):** *decided in part 2026-12-21: defined in Organic Law, online acts included; the definition waits for the reading.* What counts as a sexual act, images and online acts included (RED-14); after the specialist reading.
+* **D-49.10 (found after D-49.1):** a minimum that the list of roles and the definition of the act cannot go below (RED-16).
 
-**Next action:** the reading named at the head of this docket (child protection; youth health; a lawyer for Art. 8.4.4); D-49.1 to D-49.9, one at a time; then a revised hypothesis and a second red-team pass. No text for the master or the Annex before that, and none without the maintainer's explicit yes.
+### **7. Maintainer Decision 2026-12-21 (D-49.1, option B)** *(direction only; no wording; not canon and not in the Annex)*
+**In the Constitution (Art. 8.4.4), only the core, in plain words:**
+1. Protection up to sixteen. Lowering it takes the two votes at 75% of Art. 4.5.5.
+2. No violation between persons at most three years apart. The exception never covers acts by force, and it has a minimum age, to be set with the specialist.
+3. A person with a role over the young person: never, up to eighteen.
+
+**In Organic Law:** the closed list of roles; the definition of a sexual act, online acts included; how the difference in age is measured; a mistake about the age.
+
+**No text** before someone who works with children has read the rule.
+
+**Effect on the red team** *(reasoning on text only)*
+* **RED-1 and RED-2: answered in direction.** The exception and the role rule both stand in the Constitution, so Organic Law no longer has to widen or bend Art. 8.4.4. `BLUE_HOLDS` once written.
+* **RED-10: `NARROWED`.** Force is excluded and a minimum age will exist. Manipulation between persons at most three years apart is still not seen.
+* **RED-11: answered.** "Never" is read as prevailing over the three-year exception: a mentor of seventeen and an apprentice of fifteen fall under the role rule.
+* **RED-12: `NARROWED`.** The list will be closed.
+* **RED-16 (new), the core emptied from below. Open.** The list of roles and the definition of the act sit in Organic Law, which 60% can amend, and Art. 8.4.4 lets Organic Law narrow a definition. A majority could strike "teacher" from the list, or online acts from the definition, and lower the protection without touching the sixteen. The placement test (instruction 10) asks for a bound in the Constitution whenever detail moves out. To be settled when the text is drafted: a minimum the list and the definition cannot go below.
+* **Not mentioned in this decision, so kept:** the clause on exploiting immaturity or dependence at sixteen and seventeen (section 1, point 5), which is in Art. 8.4.4 today. It is not dropped without an explicit decision (instruction 8).
+* **RED-6, RED-8, RED-13 and RED-14's definition:** unchanged.
+
+**Next action:** the reading named at the head of this docket (child protection; youth health; a lawyer for Art. 8.4.4); D-49.2 and the open parts of section 6, one at a time; then a revised hypothesis and a second red-team pass. No text for the master or the Annex before that, and none without the maintainer's explicit yes.
 
 ---
 
