@@ -4573,6 +4573,64 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 
 **Housekeeping found:** Statutes Part C section 5 lists CC0 (waits for counsel, with D-44.5); `roadmap/roadmap.md` line 75 still gives the Foundation an "exclusive legal monopoly" on commercial licences, against D-42.8. Neither changed here.
 
+### **12. Third Red Team** *(2026-12-21; on D-44.14 and D-44.17; reasoning on text only; no lawyer has read it)*
+
+**D-44.14: after death, only a refusal keeps the work closed**
+* **RED-25, the person who never knew. `NARROWED` for adults; `RED_WINS` for children and for adults who could not decide.** Silence becomes consent, and silence proves nothing in someone who never heard of the rule. A diary of a seventeen-year-old is the hard case. *Guard for adults:* the question is put to every person when they name someone under OL-43 point 1, and again when they first use the common archive. *No guard* for a person who dies before eighteen, or who was found unable to decide (Art. 1.2.6): their silence cannot count (D-44.18).
+* **RED-26, letters. `NARROWED`.** The writer does not hold the letter and cannot mark it. A refusal declared once for all works covers it, but only for those who made one. The person who received the letter keeps the protection of their own data (Art. 1.5.2, last sentence) for as long as they live, not longer.
+* **RED-27, the mark that disappears. `RED_WINS` for the mark alone; `NARROWED` with a sealed declaration.** Whoever holds the object can tear off the page, and a copied file loses its label. *Guard:* the declaration is kept in the sealed record of Art. 7.4.5, beside the named person. The panel that certifies the death and opens the wish (OL-43 point 3) states whether a refusal exists, and nothing is published before that statement. A mark on the object still counts when it is found.
+* **RED-28, published too early. `RED_WINS`, not repairable.** A work released by mistake cannot be called back. The archive removes it, but the copies stay. This is the reason to check before release, and a cost to declare.
+* **RED-29, must anyone hand the work over? `BLUE_HOLDS`.** "Free" means that no one may forbid publication. It obliges no one to publish, to hand over the object or to open a drawer. Letters and notebooks are possessions and follow OL-43 point 3. *Residual:* whoever receives them can also destroy them.
+* **RED-30, after the lock. `RED_WINS` after the Genesis Lock; `BLUE_HOLDS` before it.** Today consent has no exception. Adding one takes something from the author, and Art. 1.7.2 bars any vote that diminishes Chapter I. The transitional body cannot touch Chapter I at all (Art. 4.5.5). The words enter before the lock or never. For the lawyer.
+
+**D-44.17: a refusal does not cover work made with the means of the commons**
+* **RED-31, everything is made with the means of the commons. `RED_WINS` as worded.** Home, light, network, paper and free time all come from the commons. Read widely, no refusal survives, and a private diary written in a common dwelling is published. "Hours of the commons" is the widest door. *Repair:* a closed test in Organic Law: a laboratory, a machine or a data set that the person **booked or was assigned**, for the work that came out of it. Never the dwelling, energy, network, library, personal devices or hours.
+* **RED-32, "knew beforehand". `NARROWED`.** A notice buried in the rules of a workshop is not knowledge. *Guard:* the notice is given at each booking, in plain words, and is recorded. Without it the refusal holds. The word must stay in the Constitution: if a 60% majority dropped it, people would lose a right without knowing.
+* **RED-33, the dead are bound and the living are not. `RED_WINS` on coherence.** Under D-44.17 a researcher can keep results made in a common laboratory closed for a whole life, because consent is required in life. On the day of death the same refusal is worth nothing. The reason given (common means, common result) is just as true on the day before. Either the rule holds in life too, or its reason is a different one. Project decision (D-44.19).
+* **RED-34, the refusal that protects others. `RED_WINS` without an exception.** A researcher finds by accident how to make something that could kill many, and refuses publication for that reason. Under D-44.17 the refusal does not hold. Art. 1.4.3 bars such research from the commons but says nothing about results already found. *Repair:* results in the classes of Art. 1.4.3 are never published under this rule. The same gap exists today in the automatic publication of Art. 3.3.3.
+* **RED-35, unfinished work. `NARROWED`.** Raw notes go out under the name of someone who never checked them. *Guard:* the label "unfinished, not checked by the author". The name may be withheld if the author asked for it.
+* **RED-36, living co-authors. `NARROWED`.** A living co-author still has to consent (Art. 1.5.2). With common means and prior notice, the same question as RED-33 returns.
+* **RED-37, data about patients and other persons. `BLUE_HOLDS`.** The last sentence of Art. 1.5.2 comes first; OL-48 point 7 strips the file.
+* **RED-38, the Heretic's Commons. `NARROWED`.** Someone who works against the consensus may fear the publication of failed attempts. They know beforehand, and may work under a pseudonym (OL-48 point 6).
+
+**D-44.16: can one line do both jobs?**
+* **RED-39, "scientific" needs a judge. `RED_WINS` for the line scientific against personal; `BLUE_HOLDS` for the line common means against own means.** A laboratory notebook, a letter between researchers or a field diary is both scientific and personal. Someone would have to read it to decide, and reading is what the author refused. Whether a laboratory was booked is a fact that leaves a record. *One line would be enough:* work made with common means is free at death; work made by a person's own means stays closed for [twenty-five (25) years], unless refused. *What it changes in the maintainer's direction:* scientific work done at home would wait for the period instead of being free at death. Not decided here.
+
+**Verdict:** D-44.14: **`NARROWED`**, holds with a sealed declaration and a rule for those whose silence cannot count. D-44.17: **`RED_WINS` as worded**; **`NARROWED`** with a closed test for "common means", notice at each booking and the exception of RED-34. Its coherence (RED-33) is a project decision.
+
+### **13. Candidate Sentences for Art. 1.5.2** *(`[STATUS: SIMULATION_HYPOTHESIS]`; no patch proposed)*
+*Counts by script. Chapter I holds 1,840 of 1,850: ten words free. Each candidate replaces "Unpublished work is published only with its author's consent." (9 words).*
+
+| | Candidate | Words | Chapter I |
+| :--- | :--- | :--- | :--- |
+| C-1 | "Unpublished work is published only with its author's consent; after death, unless the author refused." | +6 | 1,846 |
+| C-2 | "First publication needs the author's consent; after death, only refusal bars it, save for work knowingly made with common means." | +11 | 1,851 |
+| C-2b | "First publication needs the author's consent; after death, only refusal bars it, save work knowingly made with common means." | +10 | 1,850 |
+| C-3 | "First publication needs the author's consent or, after death, no refusal, save for work knowingly made with common means." | +10 | 1,850 |
+| C-4 | "Unpublished work is published only with its author's consent or, after death, absent a refusal; after death none covers work knowingly made with common means." | +16 | 1,856 |
+
+* **C-1** carries D-44.14 alone and reads badly: "only with consent; unless refused" leaves the reader to fill in the step.
+* **C-2b** carries D-44.14 and D-44.17 as decided (after death only) and fills Chapter I to the last word. **Recommended if D-44.17 stays as it is.** C-2 is easier to read and is one word over.
+* **C-3** extends the rule on common means to the author's lifetime (RED-33). It fits only if D-44.19 goes that way.
+* **C-4** is the plainest and does not fit; it needs six words from elsewhere in Chapter I.
+* *Not in any candidate, listed under instruction 8:* the period of closure, the test for "common means", the exception of RED-34 and the persons whose silence does not count. The first two may go to Organic Law, as a period and a definition. **The last two may not go there alone:** each could cost someone a right at 60%. They have no room in Chapter I today.
+
+### **14. Does the Same Line Resolve D-44.15?**
+**Not as decided; yes if it also holds in life.**
+* Art. 3.3.3 publishes a toolpath when it is run, that is, while the author is alive. D-44.17 speaks only of the time after death, so C-1, C-2, C-2b and C-4 leave the conflict of RED-21 where it was: Chapter I requires consent, and Art. 3.3.3 does not ask for it.
+* C-3 resolves it in the text. A file run on a booked common machine, with notice at each booking, is "work knowingly made with common means".
+* *On RED-21 (consent as the price of access is weak):* C-3 does not call it consent; it states an exception. The weakness becomes smaller, because Tier 3 machines are not part of the baseline of Art. 1.3 and personal tools at home stay outside the rule (Art. 2.2.1). It does not vanish: a person without tools of their own has no other way to make the piece. OL-2 point 3 (an exemption for personal artworks) could remain as a guard.
+* *What C-3 takes away:* today a living author may keep closed what they made in a common laboratory. Under C-3 they could not.
+
+### **15. Decisions Owed After the Third Pass**
+* **D-44.19** *(new, project; first in line)*: does the rule on common means hold only after death (C-2b), or in life too (C-3, which also closes D-44.15)?
+* **D-44.18** *(new, project)*: persons whose silence cannot count, because they died before eighteen or could not decide: closed for good, closed for the period, or decided by the person closest to them.
+* **D-44.16** *(narrowed)*: one line (common means against own means) or two (RED-39).
+* **D-44.20** *(new)*: results that could cause mass death: never published automatically, under this rule or under Art. 3.3.3 (RED-34), and where that is written.
+* **D-44.15** stays open and follows D-44.19.
+
+**Next action:** D-44.19; then the copyright lawyer on RED-30 and the wording. Whatever enters Art. 1.5.2 enters before the Genesis Lock.
+
 ---
 
 ## **SIM-QA-45: Two Readings Made Single (Arts. 1.2.5 and 5.1.4)**
