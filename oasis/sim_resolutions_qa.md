@@ -4807,7 +4807,7 @@ H1 with OL-51: **`NARROWED`**. Without point 5, **`RED_WINS`** on RED-2.
 6. **Diplomas.** A school records the competences a person has demonstrated. A diploma is never required for any function (Art. 4.4.6).
 7. **Distance.** A course open in one bioregion is open to residents of all; travel under OL-49 point 4; remote study where the subject allows.
 8. **Transition.** State law on compulsory schooling and recognised degrees applies (OL-45 point 5).
-9. **What a school teaches.** *(Not drafted; H3, waits for D-47.5 to D-47.7.)*
+9. **What a school teaches.** *(Draft in section 16.)*
 
 ### **11. Where H3 Would Live** *(hypothesis; no patch proposed)*
 A 60% majority that removed point a or b could give one doctrine the schools, so the core belongs in the Constitution (instruction 10). A candidate: "No school presents a belief or an agreement as a fact, or teaches a single religion or doctrine." (+18 words.) After H-B1 and H1 Chapter V stands at 1,045 of 1,050, so it **does not fit** (1,063). It needs cuts in the chapter or a separate decision on the ceiling (D-47.8).
@@ -4834,6 +4834,98 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
     * *Further residuals for the red team:* (7) a compulsory yearly course for every child is the tool a majority would use to teach its own doctrine, O.N.E.'s included: the two subjects, the bar on adding others and point b have to sit where 60% cannot move them; (8) who gives the course, from outside family and association; (9) a fixed list can be rehearsed; (10) in the transition state law on compulsory schooling governs (Art. 9.1.5, SIM-QA-40).
 * **D-47.9 (opened 2026-12-21 by D-47.7):** the ages of the meeting; who holds it; what the obligation consists of and when it ends; who it falls on and how it is enforced; the exceptions of residual 3; for the yearly course: from which age to which, how long it is, who gives it, who approves its content. Placement: an obligation on families fails the test of instruction 10 if left to Organic Law alone, so its core belongs in Chapter V, with D-47.8.
 * **D-47.8:** the core of H3 in Chapter V, and its ceiling.
+
+### **13. Third Red Team** *(2026-12-21; on H3 as changed by D-47.5 to D-47.7; reasoning on text only; no educator, no child-protection reader, no disability-rights reader and no lawyer has read it)*
+
+**The ten residuals of D-47.7, one by one**
+* **RED-18, residual 1: fluency now has a consequence. `NARROWED`.** The letter of Art. 5.3.3 holds: school is neither sortition, nor a register, nor an office. The second line of attack is Art. 1.8.2, which names language among the forbidden grounds. A difference is lawful only where a protection set by the Constitution requires it, education included (Art. 1.8.3). *Guard:* the ground is that the child **was never taught** the language, never the language the child speaks.
+* **RED-19, residual 1 again: the rights told in a language the child does not know. `RED_WINS` as worded.** The child who cannot follow the common language is the one who most needs to hear their rights, and would hear them in words they do not understand. *Repair:* the rights are told in the child's own language, with an interpreter if needed. The common language is tried afterwards, in a separate part.
+* **RED-20, residual 2: a test by another name. `NARROWED`.** There is no mark and no ranking, so it is not a "standardized testing cartel" (Art. 5.3.1). It still has two outcomes, and one of them sends a child to school. *Guards:* two persons, not one; a second meeting with two others before any consequence; the question is only whether the conversation took place.
+* **RED-21, residual 3: children who cannot hold the meeting for another reason. `RED_WINS` as worded.** A deaf child, a child who does not speak, a child who arrived last month and a child of four would all be sent to school. *Repair:* the obligation arises only where the cause is lack of teaching. Sign, writing and aids count as holding the meeting. Newcomers have a period of grace, and the meeting has a lowest age.
+* **RED-22, residual 4: the language is a proxy. `RED_WINS` against doctrine; `BLUE_HOLDS` against isolation.** A closed group that teaches the common language well passes every meeting and still teaches one doctrine. The meeting finds children who are cut off, not children who are indoctrinated. The yearly course is the only answer H3 has to doctrine, and it is a small one. This cost should be declared, not hidden.
+* **RED-23, residual 5: the inspection of families. `NARROWED`.** *Guards:* never in the home; a closed list of topics; one fact recorded; no file on the family (Art. 7.4.6). *Two gaps.* (a) A stranger alone with a child is itself a risk: two persons, within sight of someone the child trusts and out of their hearing. (b) A child may disclose violence. The person does not ask, but listens, and Art. 5.4.4 applies.
+* **RED-24, residual 6: an obligation with no means. `RED_WINS` as it stands.** If the carers refuse, nothing in the text says what happens. Force is excluded: Art. 1.2.5 is a closed list and school is not on it. Removal is excluded: OL-29 point 2 bars care measures for beliefs and way of life. A penalty on the carers may not lower the child's conditions (OL-29 point 6). *A door to close:* Art. 1.7.3 says that caring for a child "is not holding", and someone could read it as leave to take a child to school by force. Project decision (D-47.10).
+* **RED-25, residual 7: the course as the majority's tool. `RED_WINS` in Organic Law alone; `NARROWED` with the bound in the Constitution.** A 60% majority adds a third subject, and every child hears it every year. The two subjects and the words "only" or "no other" must sit in Chapter V. *What remains:* the examples. A course on checking claims that uses only religions as examples teaches a doctrine. *Guard:* at least one claim of O.N.E. itself is checked every year, and dissent is annexed at equal length, as in Art. 4.4.3.
+* **RED-26, residual 8: who gives the course. `NARROWED`.** The same teacher every year becomes an authority over one group. *Guards:* two persons drawn from the teachers' guild and from another node, changed each year; the material is public and carers may read it beforehand; children take it together.
+* **RED-27, residual 9: the list can be rehearsed. `BLUE_HOLDS`.** A child who has rehearsed the list has heard their rights, which is the purpose. The language part cannot be learned by heart, because its practical questions change. It holds only as long as the meeting is not an examination.
+* **RED-28, residual 10: the transition. Cross-docket (SIM-QA-40).** State law decides on schooling. A node can offer the meeting and the course to its members by agreement and can impose neither. Where state law compels school attendance, the child is already in school.
+
+**Found in this pass**
+* **RED-29, the common language does not exist yet. `RED_WINS` as worded.** Art. 5.3.3 leaves its choice to the Global Commons Assembly, which will be seated late. Until then no child can hold the meeting in it, so the obligation would fall on every child or on none. Needs a rule for the time before (D-47.11).
+* **RED-30, the commons fails the child, and the family pays. `NARROWED`.** A remote community may have no one who can teach the common language. *Guard:* the duty falls first on the commons, which offers the teaching. The obligation on the family begins only after that offer.
+* **RED-31, the child says yes and the carers say no. Open.** The person asks the child whether they want the common school. OL-29 point 5 says that carers choose with the child until sixteen, and also that no one blocks the child's own access. The second sentence suggests that the child prevails, at any age. It should say so or not (D-47.13).
+* **RED-32, two devices for one purpose. `NARROWED`.** The yearly course, given in the common language, already shows who cannot follow it. A separate meeting adds a second contact, a second body and more words. One yearly contact could carry both (D-47.12).
+
+**The core of D-47.5**
+* **RED-33, who approves the core "everywhere". `BLUE_HOLDS` with a split.** The list of subjects is Organic Law and is the same everywhere. How each subject is taught falls under Art. 5.6.2, by bioregion, at 75%. The two do not collide so long as the list holds titles only.
+* **RED-34, the list as a lever. `RED_WINS` without the bound of D-47.8.** At 60% a majority adds a title that carries a doctrine. The rule against a single doctrine must sit in the Constitution.
+* **RED-35, thirteen subjects eat the freedom of teachers. `NARROWED`.** *Guard:* the core takes at most a stated share of school time.
+* **RED-36, a regime that teaches itself. `NARROWED`.** "How O.N.E. works and why" is what every state does with civics. *Guards:* taught as an agreement that can be changed (point b), beside its strongest objections. The published red-team dockets are ready material.
+
+**The wording of D-47.6**
+* **RED-37, Chapter I applies and may be questioned. `BLUE_HOLDS`.** It closes RED-16. Pupils and teachers may question a right; no class and no teacher may act against it.
+
+**Verdict on H3 as it is now: `NARROWED`, not ready for a patch.** Points a, b and c, the common core and D-47.6 hold with guards. The meeting and the obligation fail as worded on five points: the language in which rights are told (RED-19), the exceptions (RED-21), the missing means (RED-24), the place of the bound (RED-25) and a language not yet chosen (RED-29). RED-19, RED-21 and RED-25 have repairs in the drafts below. RED-24 and RED-29 are project decisions. **The claim that the meeting protects a child from doctrine does not hold (RED-22).**
+
+### **14. Candidate Sentences for Chapter V** *(`[STATUS: SIMULATION_HYPOTHESIS]`; no patch proposed; for D-47.8)*
+*Counts by script. Chapter V holds 1,045 of 1,050: five words free.*
+
+| | Candidate | Words | Alone, Chapter V |
+| :--- | :--- | :--- | :--- |
+| S-1 | "No school presents a belief or an agreement as a fact, or teaches a single religion or doctrine." | +18 | 1,063 |
+| S-1b | "Schools present no belief or agreement as fact and teach no single religion or doctrine." | +15 | 1,060 |
+| S-2 | "Every child attends a short yearly course on two subjects only: their rights, and how to check a claim." | +19 | 1,064 |
+| S-3 | "A child left without the common language attends a common school until able to use it." | +16 | 1,061 |
+| S-4 | "No force, and no removal from home, enforces either duty." *(only if D-47.10 goes that way)* | +10 | 1,055 |
+
+* **None fits, not even alone.** S-1b with S-2 and S-3 is +50: **1,095**. With S-4, +60: **1,105**. The ceiling would become 1,100 or 1,150 (rounded up to the next fifty). The whole would be 13,680 or 13,690.
+* S-1b drops no point of S-1. S-2 leaves out "of every age", and S-3 leaves out the offer that comes first (RED-30); both go to Organic Law and are listed here under instruction 8.
+* *Minimum:* S-1b alone needs ten words from elsewhere in the chapter. No cut is proposed: each one needs its own list and decision.
+
+### **15. Placement** *(instruction 10: if a 60% majority changed it, could someone lose a right or a group gain power?)*
+
+| Point | Constitution | Organic Law |
+| :--- | :--- | :--- |
+| No single doctrine; no belief or agreement presented as fact | **yes** (S-1) | complaints, correction |
+| Chapter I applies in every school | already there (Arts. 1.7.1, 1.7.2) | one line for schools |
+| The list of core subjects | no, given S-1 | **yes** |
+| The share of time of the core | no | **yes**, with a ceiling |
+| The yearly course: that it exists, its two subjects, no other | **yes** (S-2) | ages, length, who gives it |
+| The meeting: closed topics, nothing asked on belief | covered in part by Arts. 1.4.2 and 1.8.5; otherwise only a bound in Organic Law | **yes** |
+| The obligation to attend school, and its only ground | **yes** (S-3) | ages, exceptions, proof, the offer that comes first |
+| What may never be used to enforce it | **yes** (S-4), if so decided | procedure |
+| Living together by practice, by stage | no | **yes** |
+
+### **16. Organic Law Drafts** *(`PROPOSED (needs 60%)`; hypothesis; **not entered in the Annex**; brackets `PROVISIONAL — UNVERIFIED`)*
+**OL-51, point 9 — What a school teaches** *(replaces "Not drafted" in section 10)*
+1. **Three kinds of sentence.** A fact can be checked; an agreement is decided together and can be changed; a belief is not verified. No adult presents an agreement or a belief as a fact at school. This holds for religions, for their absence, for ideologies and for O.N.E. What is still debated is taught as debated.
+2. **Core subjects, titles only:** practical life; the language of the family or community, and the common language; mathematics; nature and the sciences; physical limits and ecology; history and geography, with all religions as beliefs and as human history; how to check a claim; ethics, by practice; the body and health, consent included; the child's own rights and whom to turn to; how O.N.E. works, as an agreement, beside its strongest objections; innovation (inventing, making, repairing); arts, music and movement.
+3. **Limits of the core.** It takes at most [half] of school time. What is taught inside a subject, and how, stays with the teacher (point 5). No title may name or carry one religion or doctrine.
+4. **Living together** is learned by practice: mixed ages, shared tasks and care; then listening, mediation between classmates and a class assembly with a chair drawn by lot; then real responsibilities. No mark or record is made of a child's character. The assembly never judges a pupil. Violence goes to an adult at once.
+5. **Chapter I** applies in every school and no vote suspends it. Anyone may question it, pupils first.
+6. **Disputes** go to rival panels (Art. 4.4). An honest mistake is corrected, never punished.
+7. **Universities** are bound by sub-point 1 and by the bar on a single doctrine. No programme binds them.
+8. **The yearly course.** From [seven (7)] to [seventeen (17)], every child attends [six (6) hours] a year on two subjects only: their own rights, and how to check a claim. Two persons give it, drawn from the teachers' guild and from another node, changed each year. The material is public beforehand, checks at least one claim of O.N.E. each year, and annexes dissent at equal length. No child is examined.
+
+**OL-29, point 5, redrafted**
+1. No child is assigned to a teacher. No enrolment is compelled, save under sub-point 5. Carers choose with the child, and the young person chooses from the age of point 4. No one blocks a child's own access to the commons' education.
+2. **The meeting.** At [seven, ten and thirteen (7, 10, 13)] every child meets two persons drawn by lot from outside the family, the association and the node. It takes place outside the home, within sight of someone the child trusts and out of their hearing.
+3. **Closed list.** In the child's own language, with an interpreter if needed, the child hears the rights they hold, that the common school is open to them and whom to turn to, and says them back in their own words. Then a short practical conversation takes place in the common language. Beliefs, family and opinions are never asked about. What a child discloses unasked is heard, and Art. 5.4.4 applies.
+4. **The only record** is whether that conversation took place. Sign, writing and aids count. If it did not, two other persons meet the child again within [sixty (60) days].
+5. **The obligation.** Where a child cannot hold the conversation because they were never taught the language, the commons first offers the teaching where the child lives, for [one (1) year]. If the offer is refused or fails, the child attends a common school until able to hold the conversation.
+6. **Never a ground:** disability, illness, age below [seven (7)], or arrival within the last [two (2) years].
+7. **If the carers refuse:** *not drafted; D-47.10.* **Until the common language is chosen:** *not drafted; D-47.11.*
+8. **Transition.** The law of the place governs (OL-45 point 5). The meeting and the course are offered to members by agreement.
+
+### **17. Decisions Owed After the Third Pass**
+* **D-47.8** *(ready to be decided)*: which of S-1 to S-4 enter Chapter V, and the ceiling (1,100 or 1,150) or the cuts.
+* **D-47.9** *(narrowed)*: the drafts above propose ages, persons, exceptions and length; the figures need an educator and a child-protection reader.
+* **D-47.10** *(new, project)*: what the commons may do if the carers refuse (RED-24). *A:* mediation and a repeated offer, never force nor removal; a closed family can hold out. *B:* a refusal that lasts goes to the panel of Art. 5.4.4 as neglect; the obligation is real, and children can be taken from their home over school. *C:* as A, and the teaching goes to where the child lives, without the consent of the carers being needed for the child to attend it.
+* **D-47.11** *(new, project)*: until the common language is chosen (RED-29). *A:* the obligation sleeps; only the course and the telling of rights exist. *B:* the main language of the place's common school stands in for it, which gives a national language the role Art. 5.3.3 denies to any.
+* **D-47.12** *(new)*: one yearly contact for both the course and the meeting, or two (RED-32).
+* **D-47.13** *(new, project)*: a child under sixteen who wants the common school against the carers' wish (RED-31).
+
+**Next action:** D-47.10 first, since S-4 and D-47.8 depend on it; then the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
 
 ---
 
