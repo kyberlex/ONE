@@ -4934,7 +4934,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 | S-1b | "Schools present no belief or agreement as fact and teach no single religion or doctrine." | +15 | 1,060 |
 | S-2 | "Every child attends a short yearly course on two subjects only: their rights, and how to check a claim." | +19 | 1,064 |
 | S-3 | "A child left without the common language attends a common school until able to use it." | +16 | 1,061 |
-| S-4 | "No force, and no removal from home, enforces either duty." *(only if D-47.10 goes that way)* | +10 | 1,055 |
+| S-4 | "No force, and no removal from home, enforces either duty." *(D-47.10 decided 2026-12-21: C, so S-4 is a candidate in full)* | +10 | 1,055 |
 
 * **None fits, not even alone.** S-1b with S-2 and S-3 is +50: **1,095**. With S-4, +60: **1,105**. The ceiling would become 1,100 or 1,150 (rounded up to the next fifty). The whole would be 13,680 or 13,690.
 * S-1b drops no point of S-1. S-2 leaves out "of every age", and S-3 leaves out the offer that comes first (RED-30); both go to Organic Law and are listed here under instruction 8.
@@ -4951,7 +4951,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 | The yearly course: that it exists, its two subjects, no other | **yes** (S-2) | ages, length, who gives it |
 | The meeting: closed topics, nothing asked on belief | covered in part by Arts. 1.4.2 and 1.8.5; otherwise only a bound in Organic Law | **yes** |
 | The obligation to attend school, and its only ground | **yes** (S-3) | ages, exceptions, proof, the offer that comes first |
-| What may never be used to enforce it | **yes** (S-4), if so decided | procedure |
+| What may never be used to enforce it | **yes** (S-4; D-47.10 decided) | procedure |
 | Living together by practice, by stage | no | **yes** |
 
 ### **16. Organic Law Drafts** *(`PROPOSED (needs 60%)`; hypothesis; **not entered in the Annex**; brackets `PROVISIONAL — UNVERIFIED`)*
@@ -4972,18 +4972,20 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 4. **The only record** is whether that conversation took place. Sign, writing and aids count. If it did not, two other persons meet the child again within [sixty (60) days].
 5. **The obligation.** Where a child cannot hold the conversation because they were never taught the language, the commons first offers the teaching where the child lives, for [one (1) year]. If the offer is refused or fails, the child attends a common school until able to hold the conversation.
 6. **Never a ground:** disability, illness, age below [seven (7)], or arrival within the last [two (2) years].
-7. **If the carers refuse:** *not drafted; D-47.10.* **Until the common language is chosen:** *not drafted; D-47.11.*
+7. **If the carers refuse:** mediation, and the offer is repeated every [three (3) months]. The teaching goes to where the child lives, in a common room and never inside the dwelling, and the child may attend without the carers' consent. No force and no removal from home is used, and refusal of school is never neglect under Art. 5.4.4. Art. 1.7.3 ("is not holding") gives no leave to take a child to school. *(D-47.10, option C.)* **Until the common language is chosen:** *not drafted; D-47.11.*
 8. **Transition.** The law of the place governs (OL-45 point 5). The meeting and the course are offered to members by agreement.
 
 ### **17. Decisions Owed After the Third Pass**
 * **D-47.8** *(ready to be decided)*: which of S-1 to S-4 enter Chapter V, and the ceiling (1,100 or 1,150) or the cuts.
 * **D-47.9** *(narrowed)*: the drafts above propose ages, persons, exceptions and length; the figures need an educator and a child-protection reader.
-* **D-47.10** *(new, project)*: what the commons may do if the carers refuse (RED-24). *A:* mediation and a repeated offer, never force nor removal; a closed family can hold out. *B:* a refusal that lasts goes to the panel of Art. 5.4.4 as neglect; the obligation is real, and children can be taken from their home over school. *C:* as A, and the teaching goes to where the child lives, without the consent of the carers being needed for the child to attend it.
+* **D-47.10** *(new, project)*: what the commons may do if the carers refuse (RED-24). *A:* mediation and a repeated offer, never force nor removal; a closed family can hold out. *B:* a refusal that lasts goes to the panel of Art. 5.4.4 as neglect; the obligation is real, and children can be taken from their home over school. *C:* as A, and the teaching goes to where the child lives, without the consent of the carers being needed for the child to attend it. *(Decided 2026-12-21: C. Drafted as OL-29 point 5, sub-point 7, in section 16; S-4 follows from it.)*
+  * *Residuals, not red-teamed:* the teaching comes to the place, not into the dwelling, so carers who keep a child indoors can still stop it, and force stays excluded; the child who attends against the carers' wish goes home to them the same evening (child-protection reading); a remote place needs teachers who travel.
+  * *Effect on D-47.13:* a child may attend this teaching without the carers' consent. Whether a child under sixteen may also choose the common school itself against their wish stays open.
 * **D-47.11** *(new, project)*: until the common language is chosen (RED-29). *A:* the obligation sleeps; only the course and the telling of rights exist. *B:* the main language of the place's common school stands in for it, which gives a national language the role Art. 5.3.3 denies to any.
 * **D-47.12** *(new)*: one yearly contact for both the course and the meeting, or two (RED-32).
 * **D-47.13** *(new, project)*: a child under sixteen who wants the common school against the carers' wish (RED-31).
 
-**Next action:** D-47.10 first, since S-4 and D-47.8 depend on it; then the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
+**Next action:** D-47.8, now that D-47.10 is decided; then D-47.11 to D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
 
 ---
 
