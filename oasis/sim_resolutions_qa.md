@@ -5078,7 +5078,7 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 
 ---
 
-## **Master Patches Awaiting the Maintainer's Yes (2026-12-21)** *(SIM-QA-44 to 47; shown one at a time; nothing is applied before an explicit yes to each; P-1 to P-3 applied 2026-12-21)*
+## **Master Patches Awaiting the Maintainer's Yes (2026-12-21)** *(SIM-QA-44 to 47; shown one at a time; nothing is applied before an explicit yes to each; P-1 to P-4 applied 2026-12-21)*
 
 *Counts by script from the master, 2026-12-21 (instruction 10a method): Chapter I 1,833; III 1,003; V 1,025; VIII 1,293; whole 13,560.*
 
@@ -5087,7 +5087,7 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 | P-1 | 1.2.5 | "are never such acts" → "are never a ground or evidence for holding under this point" (D-45.1) | +7 | I: 1,840 of 1,850 | **applied 2026-12-21** on explicit maintainer yes |
 | P-2 | 5.1.4 | "for caregiving, empirical science, craftsmanship, and ecological stewardship" → "for whatever each person chooses, such as caregiving, empirical science, craftsmanship or ecological stewardship" (D-45.2, D-45.3) | +6 | V: 1,031 of 1,050 | **applied 2026-12-21** on explicit maintainer yes |
 | P-3 | 3.3.3 | added: "Hours served beyond the roster may earn a personal, expiring advantage in the lots of Tier 3, at most double a person's chance, never in the signal, in Tiers 1 and 2, in care or in any civic right." (D-46.5) | +39 | III: 1,042 of 1,050 | **applied 2026-12-21** on explicit maintainer yes |
-| P-4 | 5.3.4 (new) | "Schools and universities, open at every age, are commons run under Organic Law." (D-47.1) | +14 | V: 1,045 of 1,050 | yes |
+| P-4 | 5.3.4 (new) | "Schools and universities, open at every age, are commons run under Organic Law." (D-47.1) | +14 | V: 1,045 of 1,050 | **applied 2026-12-21** on explicit maintainer yes |
 | P-5 | 8.4.4 | added to the list: "false attribution of authorship" (+4), or "false attribution of a work" (+5) (D-44.2) | +4 or +5 | VIII: 1,297 or 1,298 of 1,350 | yes, with "authorship", +4, VIII 1,297 (D-44.13 decided 2026-12-21) |
 
 *Whole after all five: 13,630 (13,631 with "of a work").* A yes to a patch covers the master only. The Organic Law drafts of SIM-QA-44, 46 and 47 need a separate yes to enter the Annex. *Not patches yet:* Art. 1.5.2 on work left by the dead (D-44.14); Art. 3.3.3 on automatic publication (D-44.15); the core of H3 in Chapter V (D-47.8). *Room to share:* Chapter VIII also has to hold the text of SIM-QA-49 (Art. 8.4.4).
