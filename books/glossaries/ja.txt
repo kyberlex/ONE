@@ -5,6 +5,7 @@ Usufruct -> 用益権（Usufruct）
 Universal Usufruct -> 普遍的用益権
 Sortition -> 抽籤制（Sortition）
 Rotational Sortition -> 輪番抽籤
+Organic Law -> 基本法
 Class 0 Invariants -> クラス0不変原理
 Thermodynamic Accounting -> 熱力学的資源会計
 Thermodynamic Balance -> 熱力学的均衡
