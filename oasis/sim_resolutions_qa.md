@@ -4986,7 +4986,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 * **D-47.12** *(new)*: one yearly contact for both the course and the meeting, or two (RED-32).
 * **D-47.13** *(new, project)*: a child under sixteen who wants the common school against the carers' wish (RED-31).
 
-### **18. Patch P-6, Awaiting the Maintainer's Yes** *(2026-12-21; not applied)*
+### **18. Patch P-6** *(applied 2026-12-21 on explicit maintainer yes, with the ceiling of Chapter V raised from 1,050 to 1,150; counts after the merge, by script: Chapter V 1,112, whole 13,697)*
 *Last reading of the four sentences together, on text only. Three words changed against section 14:*
 * **"Every child" includes a newborn** (Art. 1.7.3: a person under eighteen). "Of school age" added; the age is set in Organic Law.
 * **"Left without" also describes a deaf child or a child who arrived yesterday** (RED-21). "Never taught it" names the only ground. Newcomers keep their period of grace in Organic Law.
@@ -4995,9 +4995,9 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 *Art. 5.3.4, added at the end:* "They present no belief or agreement as fact and teach no single religion or doctrine." (+15)
 *Art. 5.3.5, new:* "5. Every child of school age attends a short yearly course on two subjects only: their rights, and how to check a claim. Once the common language is chosen, one never taught it attends a common school until able to use it. No force, and no removal from home, enforces either duty." (+52, number included)
 
-*Counts by script:* +67; Chapter V 1,045 → **1,112**; whole 13,630 → 13,697. The ceiling of Chapter V would go from 1,050 to **1,150**, a separate maintainer decision given together with the yes or not at all. *Residual, declared:* no educator, child-protection reader, disability-rights reader or lawyer has read it; the change can be made more easily before the Genesis Lock than after.
+*Counts by script:* +67; Chapter V 1,045 → **1,112**; whole 13,630 → 13,697. The ceiling of Chapter V goes from 1,050 to **1,150**, by maintainer decision given together with the yes. *Residual, declared:* no educator, child-protection reader, disability-rights reader or lawyer has read it; the change can be made more easily before the Genesis Lock than after.
 
-**Next action:** the maintainer's yes or no to P-6 with the ceiling; then D-47.12, D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
+**Next action:** D-47.12, D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
 
 ---
 
