@@ -4717,6 +4717,20 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 
 **Next action:** the patch to Art. 1.5.2 and line W, each for an explicit yes; then the copyright lawyer on RED-48, RED-50 and RED-54. Whatever enters Art. 1.5.2 enters before the Genesis Lock. No text for the master without the maintainer's explicit yes.
 
+### **21. Patches Proposed After D-44.21 to D-44.26** *(2026-12-21; `[STATUS: SIMULATION_HYPOTHESIS]`; each needs an explicit yes; counts by script on the master as it stands: Chapter I 1,840, whole 13,698)*
+
+| Patch | Where | Exact text | Words | Chapter I | Decisions |
+|---|---|---|---|---|---|
+| **P-7** | Art. 1.5.2, third sentence | replaces "Unpublished work is published only with its author's consent." (8) with "In life only its author releases a work; after death anyone may, unless a person it concerns refused." | 18 (+10) | 1,849 of 1,850 | D-44.21, D-44.22 (K-3), D-44.24 |
+| **P-8** | Art. 1.5.2, after P-7 | "A method able to cause mass death may be withheld, never destroyed, on the finding of rival expert panels (Article 4.4), with public reasons, for a stated, renewable time until a defence exists; its danger and defence are published at once." | 41 | 1,890 of 1,900 | D-44.20, D-44.26; ceiling of Chapter I from 1,850 to 1,900 |
+| none | Chapter V | D-47.12 (one yearly contact) and D-47.13 (the child prevails) change nothing in Arts. 5.3.4 and 5.3.5: the meeting is not in the canon, and no sentence gives carers a say over the child's schooling. Both go to OL-29 point 5 and OL-51 point 8. | 0 | — | D-47.12, D-47.13 |
+| none | Art. 4.3.2 | SIM-QA-48: waits for the reading (D-48.17) | 0 | — | — |
+| none | — | SIM-QA-49: nothing | 0 | — | — |
+
+* *P-8 against line W of section 17.* W (18 words) holds mass death and a term but not two limits that D-44.26 names: rival panels and public reasons. P-8 adds them, with "never destroyed" and the publication of the danger at once (D-44.20). *Placement:* Art. 1.5.2, because it limits "universal public goods"; Art. 1.4.3 bars research, not a result already found (RED-52). Technical choice; Art. 1.4.3 is the alternative.
+* *What P-7 leaves to Organic Law (OL-50):* the label "not released by its author" (D-44.25); that a "no" never covers public acts nor what was done to the author (D-44.24); consent given at each booking of common means or data as release (D-44.22); persons whose silence cannot count and a living child's work (D-44.18).
+* *Spelling:* the master uses both "defence" and "defense"; P-8 follows the most recently merged use (the point on defence against violence).
+
 ---
 
 ## **SIM-QA-45: Two Readings Made Single (Arts. 1.2.5 and 5.1.4)**
