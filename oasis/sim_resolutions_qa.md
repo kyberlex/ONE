@@ -4972,7 +4972,7 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 4. **The only record** is whether that conversation took place. Sign, writing and aids count. If it did not, two other persons meet the child again within [sixty (60) days].
 5. **The obligation.** Where a child cannot hold the conversation because they were never taught the language, the commons first offers the teaching where the child lives, for [one (1) year]. If the offer is refused or fails, the child attends a common school until able to hold the conversation.
 6. **Never a ground:** disability, illness, age below [seven (7)], or arrival within the last [two (2) years].
-7. **If the carers refuse:** mediation, and the offer is repeated every [three (3) months]. The teaching goes to where the child lives, in a common room and never inside the dwelling, and the child may attend without the carers' consent. No force and no removal from home is used, and refusal of school is never neglect under Art. 5.4.4. Art. 1.7.3 ("is not holding") gives no leave to take a child to school. *(D-47.10, option C.)* **Until the common language is chosen:** *not drafted; D-47.11.*
+7. **If the carers refuse:** mediation, and the offer is repeated every [three (3) months]. The teaching goes to where the child lives, in a common room and never inside the dwelling, and the child may attend without the carers' consent. No force and no removal from home is used, and refusal of school is never neglect under Art. 5.4.4. Art. 1.7.3 ("is not holding") gives no leave to take a child to school. *(D-47.10, option C.)* **Until the common language is chosen** sub-points 4 to 6 have no effect; the child still hears their rights, in their own language. *(D-47.11, option A.)*
 8. **Transition.** The law of the place governs (OL-45 point 5). The meeting and the course are offered to members by agreement.
 
 ### **17. Decisions Owed After the Third Pass**
@@ -4982,11 +4982,22 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 * **D-47.10** *(new, project)*: what the commons may do if the carers refuse (RED-24). *A:* mediation and a repeated offer, never force nor removal; a closed family can hold out. *B:* a refusal that lasts goes to the panel of Art. 5.4.4 as neglect; the obligation is real, and children can be taken from their home over school. *C:* as A, and the teaching goes to where the child lives, without the consent of the carers being needed for the child to attend it. *(Decided 2026-12-21: C. Drafted as OL-29 point 5, sub-point 7, in section 16; S-4 follows from it.)*
   * *Residuals, not red-teamed:* the teaching comes to the place, not into the dwelling, so carers who keep a child indoors can still stop it, and force stays excluded; the child who attends against the carers' wish goes home to them the same evening (child-protection reading); a remote place needs teachers who travel.
   * *Effect on D-47.13:* a child may attend this teaching without the carers' consent. Whether a child under sixteen may also choose the common school itself against their wish stays open.
-* **D-47.11** *(new, project)*: until the common language is chosen (RED-29). *A:* the obligation sleeps; only the course and the telling of rights exist. *B:* the main language of the place's common school stands in for it, which gives a national language the role Art. 5.3.3 denies to any.
+* **D-47.11** *(new, project)*: until the common language is chosen (RED-29). *A:* the obligation sleeps; only the course and the telling of rights exist. *B:* the main language of the place's common school stands in for it, which gives a national language the role Art. 5.3.3 denies to any. *(Decided 2026-12-21: A, the obligation sleeps until the common language is chosen. Cost declared: until then an isolated child has the course and the telling of rights, and no obligation to protect them.)*
 * **D-47.12** *(new)*: one yearly contact for both the course and the meeting, or two (RED-32).
 * **D-47.13** *(new, project)*: a child under sixteen who wants the common school against the carers' wish (RED-31).
 
-**Next action:** D-47.11, which fixes the wording of S-3; then the ceiling and the patch for Chapter V; then D-47.12, D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
+### **18. Patch P-6, Awaiting the Maintainer's Yes** *(2026-12-21; not applied)*
+*Last reading of the four sentences together, on text only. Three words changed against section 14:*
+* **"Every child" includes a newborn** (Art. 1.7.3: a person under eighteen). "Of school age" added; the age is set in Organic Law.
+* **"Left without" also describes a deaf child or a child who arrived yesterday** (RED-21). "Never taught it" names the only ground. Newcomers keep their period of grace in Organic Law.
+* **"Schools" left out universities,** which D-47.5 binds to the same rule. "They", after the first sentence of Art. 5.3.4, covers both.
+
+*Art. 5.3.4, added at the end:* "They present no belief or agreement as fact and teach no single religion or doctrine." (+15)
+*Art. 5.3.5, new:* "5. Every child of school age attends a short yearly course on two subjects only: their rights, and how to check a claim. Once the common language is chosen, one never taught it attends a common school until able to use it. No force, and no removal from home, enforces either duty." (+52, number included)
+
+*Counts by script:* +67; Chapter V 1,045 → **1,112**; whole 13,630 → 13,697. The ceiling of Chapter V would go from 1,050 to **1,150**, a separate maintainer decision given together with the yes or not at all. *Residual, declared:* no educator, child-protection reader, disability-rights reader or lawyer has read it; the change can be made more easily before the Genesis Lock than after.
+
+**Next action:** the maintainer's yes or no to P-6 with the ceiling; then D-47.12, D-47.13 and the readings by an educator, a child-protection specialist and a disability-rights reader, before any patch.
 
 ---
 
