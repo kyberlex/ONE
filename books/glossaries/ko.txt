@@ -6,6 +6,7 @@ Universal Usufruct -> 보편적 용익권
 Sortition -> 추첨제
 Rotational Sortition -> 순환 추첨제
 Organic Law -> 기본법
+a child never taught it (the common language; taught, not learned) -> 이를 한 번도 가르침받지 못한 아동
 Class 0 Invariants -> 0급 불변원칙
 Thermodynamic Accounting -> 열역학적 회계
 Thermodynamic Balance -> 열역학적 균형

@@ -5,6 +5,7 @@ Usufruct -> Usufruto
 Universal Usufruct -> Usufruto Universal
 Sortition -> Sorteio
 Rotational Sortition -> Sorteio Rotativo
+a child never taught it (the common language; taught, not learned) -> a criança a quem ela nunca foi ensinada
 Class 0 Invariants -> Invariantes de Classe 0
 Thermodynamic Accounting -> Contabilidade Termodinâmica
 Thermodynamic Balance -> Equilíbrio Termodinâmico

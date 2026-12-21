@@ -5,6 +5,7 @@ Usufruct -> حق الانتفاع
 Universal Usufruct -> حق الانتفاع الشامل
 Sortition -> القرعة الدستورية
 Rotational Sortition -> القرعة الدورية بالتعاقب
+a child never taught it (the common language; taught, not learned) -> الطفل الذي لم تُدرَّس له قط
 Class 0 Invariants -> ثوابت الفئة صفر
 Thermodynamic Accounting -> المحاسبة الديناميكية الحرارية
 Thermodynamic Balance -> التوازن الديناميكي الحراري
