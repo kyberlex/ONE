@@ -4667,6 +4667,107 @@ H1 with OL-51: **`NARROWED`**. Without point 5, **`RED_WINS`** on RED-2.
 
 ---
 
+## **SIM-QA-48: Entering the Draw Before Eighteen**
+
+* **Date Recorded:** 2026-12-21  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST, first pass), opened 2026-12-21 on maintainer instruction. Reasoning on text only; nothing simulated; no one who works with children, no educator and no disability-rights reader has read it. No canon or annex text changed, and **no wording for the master is proposed here** until D-48.1 to D-48.7 are decided.  
+* **Scope:** reopens **only** the entry into the draw. The protection of every person under eighteen (Arts. 1.7.3, 5.4.4, 8.4.4, 8.4.7; OL-24, OL-29) stays as it is.  
+* **Originating Context:** decision of 2026-11-20 (a person is an adult at eighteen; same age for the draw), in the master in Arts. 1.7.3 and 1.8.3. Maintainer's objection: **age measures maturity badly.** The same objection was raised on 2026-11-20 about Art. 8.4.4 and answered with a fixed floor plus a test above it (SIM-QA-25).  
+* **Articles:** Arts. 1.7.2, 1.7.3, 1.8.2, 1.8.3, 1.8.4, 4.2.1, 4.2.2, 4.3.1, 4.3.2, 4.3.3, 4.5.5, 5.2.2, 5.3.1, 5.3.2, 5.3.3, 5.4.2, 5.6.2, 7.1.2, 7.4.5, 8.4.3; OL-9, OL-10, OL-13, OL-22, OL-29, OL-35, OL-43, OL-48.  
+* **Cross-references:** SIM-QA-18 (refusal of a summons), 19 (representativeness), 21 (small nodes), 25 (children), 29 (civic register, Advocates), 40 (law of the place), 47 (schools).
+
+### **1. The Friction**
+* A person of seventeen who understands how an assembly works is outside the draw; a person of eighteen who does not is inside. The line is an age, and age says little about the person.
+* Any other line needs someone or something to draw it. A judge of maturity, a test or a parent's word can each be captured, and each can shut people out.
+
+### **2. Hypothesis** *(decided in chat by the maintainer 2026-12-21; not canon)*
+1. **One course, the same in every node, open from fourteen.** Drafted with AI, approved by a drawn assembly, never by a standing group. It explains how an assembly works, never what to think.
+2. **One test, on the course only, repeatable without limit.** Two results: passed / not yet. No ranking.
+3. **Three steps that apply by themselves:**
+
+| Step | Condition |
+| :--- | :--- |
+| Not yet | course not finished |
+| Local draw | course and test passed, from fourteen |
+| Full draw | after one local mandate served, or at eighteen, whichever comes first |
+
+4. **At eighteen everyone enters, course or not.** The test never applies to adults.
+5. **No jury judges a candidate.** A drawn jury hears only complaints: a young person pushed in, or kept out.
+6. **The middle step is set by level, not by subject.**
+
+### **3. Alternatives Rejected** *(rejected by the maintainer; the reasons below were written by Claude from the canon, because the instruction named the alternatives without them; to be corrected if they differ from the maintainer's)*
+
+| Alternative | Reason |
+| :--- | :--- |
+| A test for everyone, adults included | Makes a political right depend on an exam. Art. 4.3.2 calls service by lot a "universal prerogative". Whoever writes the test chooses the voters, and it falls hardest on those with little schooling or a disability (Art. 1.8.4). |
+| A jury that judges every candidate | Puts the young person on trial. Maturity leaves no countable fact, so the jury would judge manners, family and opinions (Art. 1.8.2). Two juries would decide the same case differently. |
+| A draw limited to "youth subjects" | No subject concerns only the young. Someone must sort the subjects, and that person holds the gate. It gives a seat with little weight. |
+| Entry on request alone, or on confirmation by parents and mentors | Request alone does not show that the person knows what they accept, and is easily prompted by others. Confirmation gives families and mentors a veto or a push, against "no person and no body owns a child" (Art. 1.7.3). |
+
+### **4. Comparison With the Current Text**
+
+| Provision | What it says | Effect on the hypothesis |
+| :--- | :--- | :--- |
+| Art. 1.7.3 | A child is a person under eighteen; carers exercise the child's rights with the child's voice, the child increasingly as capacity grows | Compatible with gradual entry. **Silent on who decides to enter the draw:** the young person or the carers (D-48.8). |
+| Art. 1.8.2 | No different treatment on grounds of age, language, disability and others | A course and test that some cannot reach is open to challenge (RED-4). |
+| Art. 1.8.3 | "adulthood for civic service" is listed among the conditions that make a difference lawful | **Two readings.** (a) A condition: entry before eighteen contradicts it. (b) An example of what may be required: earlier entry is allowed. No other article states adulthood as a general condition of service. |
+| Art. 4.2.1 | Panels of three for disputes, domestic safety, housing; below the council threshold, the assembly of all adult residents decides internal matters | "Local draw" is not one thing (D-48.2, D-48.3). The residents of a small node are **already in the draw of the Council of the nearest larger node**, so a young person there has a local draw without any change to the assembly. A founding node has no larger node, so no local draw. |
+| Art. 4.2, closing paragraph | Panels of three "hold no mandate" | "One local mandate served" can only mean a seat on a Council of fifteen. |
+| Art. 4.3.1 | Draw from the universal civic register; strata by age, gender, geography | A new stratum of those under eighteen, holding only those who passed (RED-5). |
+| Art. 4.3.2 | Duty to answer; orientation at a first mandate, then withdrawal without penalty; one deferral without reason; up to half a working week; release from routine labour | An adult can already leave after the orientation, so "a right only" (D-48.4) is a smaller difference than it looks. Release from labour gives a young person nothing, since they owe no shifts. |
+| Art. 5.2.2 | Shift duty and its sanctions bind "an able-bodied adult" | Unchanged. Entering the draw must not make a young person liable for shifts (D-48.1). |
+| Art. 5.3.1 | Bars "ideological indoctrination, and standardized testing cartels" | One test, the same everywhere, is a standardised test. Friction declared (D-48.5, RED-3). |
+| Art. 5.3.2 | From thirteen, competence is shown "through peer-reviewed real-world contribution" | The canon's own way of showing competence at this age is practice, not a test. |
+| Art. 5.4.2 | Young adults complete the care practicum as "a universal civic prerequisite" | It does not say a prerequisite of what. It must not be read as a condition of the draw at eighteen (point 4). |
+| Art. 7.4.5 | One row per person from birth, never read row by row | The row exists, but nothing says where "passed" or "mandate served" is kept (RED-10). |
+| OL-22 points 1 and 7 | Age bands of five years; the young person creates their own secret at fourteen | Fourteen matches the start of the course. **Bands of five years cannot tell when a person turns fourteen or eighteen**, and OL-22 states no age for the draw, although the decision of 2026-11-20 says the register takes the same age. This gap exists today. |
+| OL-29 point 4 | Autonomy from fourteen (sexual-health care) and sixteen (own medical decisions, teacher), as presumptions that a young person who shows understanding may pass earlier | A precedent for the maintainer's objection: an age as a presumption. Also a contrast: at fourteen a person could sit in a public body and not yet decide their own treatment. |
+| "Adult residents": Arts. 4.2.1, 4.2.2; OL-9 point 1, OL-10 points 8 to 10, OL-13 points 6 and 7 | Council threshold, quorum, endorsement tokens, challenges, roll of the transitional body | Each count must say whether a person drawn before eighteen is inside (D-48.1). |
+
+### **5. Red Team** *(2026-12-21; first pass; reasoning on text only)*
+
+**What holds**
+* **RED-1, the test spreads to adults. `BLUE_HOLDS`.** Point 4 is a plain rule and needs no judgment. It also answers the objection that the test is a literacy test: no one loses for good, and everyone is in at eighteen. *Condition:* Art. 5.4.2 is not read as a prerequisite of the draw.
+* **RED-2, a gatekeeper judges the person. `BLUE_HOLDS` on points 5 and 6; `NARROWED` on complaints.** Nobody rates a candidate. The complaint jury could become that judge if it asks "is this one ready?". *Guard:* it rules only on facts of pressure or obstruction, never on readiness.
+
+**What holds only with guards**
+* **RED-3, one course, one author of every young juror. `NARROWED`.** One text shapes everyone who enters before eighteen. "How, never what" is a line no one can check from the words alone: an account of how an assembly works already says what a good member does (Art. 1.4.2 bars mandated belief). The approving assembly also sets the door for its own successors. AI drafting is close to Art. 7.1.2, which voids handing legislative drafting to a model; a course is not a law, but this one opens a political right. *Possible guards:* approval that expires, a dissenting text of equal length as in Art. 4.4.3, a public list of changes. *Unassigned:* which assembly approves; Art. 5.6.2 gives changes to educational standards to each Bioregional Assembly at 75%, which sits badly with one course for all nodes. *On Art. 5.3.1:* the text bars testing "cartels", not every test, and there is no ranking and no school career at stake. The friction is real and is **`RED_WINS` if hidden**.
+* **RED-4, who cannot reach the course. `RED_WINS` as it stands; `NARROWED` with D-48.6.** The hypothesis provides nothing for language, disability or a node without connection. A young person who can never pass is out until eighteen because of a disability, which Art. 1.8.2 names. Art. 5.3.3 is stricter still: fluency in the common language never conditions sortition, so a course in that language alone is void.
+* **RED-5, pressure from home. `NARROWED`.** A parent wants a seat in the family, or forbids one. The secret vote (Art. 4.3.1) protects the vote, not the evening at home. Kin are barred from serving together only in founding nodes (Art. 4.2.1), so elsewhere a parent and child may sit on one Council. OL-35 point 2 makes an instruction "backed by a sanction" a tribunal act: a parent who grounds a child over a vote would fall under it. Either result needs a decision.
+* **RED-6, load. `NARROWED`.** Up to half a working week, on top of school and up to fifteen or twenty-five hours of apprenticeship (OL-29 point 6), with no release that helps. *Possible guard:* a lower share for this stratum.
+
+**What does not hold**
+* **RED-7, the claim that this measures maturity. `RED_WINS`.** The test measures knowledge of a course, and with unlimited attempts it also measures patience. Fourteen is an age, chosen like eighteen. The hypothesis does not replace a bad measure with a good one; it opens an earlier door to those who prepare. It can be defended as that, and should be described as that.
+* **RED-8, the full draw depends on luck. `RED_WINS` (D-48.7).** Two people pass the same test on the same day. One is drawn for a Council, the other never is, and only the first enters the full draw before eighteen. The chance falls as the node grows, because the Council stays at fifteen; in a founding node it is zero. The cause is where one lives, not what one did. No figure is given (`NOT_RUN`). *Also undefined:* whether a mandate left early counts as "served". If it does, one can accept, leave and be promoted; if it does not, the free exit of D-48.4 has a price.
+* **RED-9, violence and custody. `RED_WINS`.** Closing the panels of three (D-48.3) is not enough. Tribunals of fifteen judge assault and somatic violation (Art. 8.4.3) and other juries decide custody (Arts. 1.2.5, 8.5.3). They are not panels of three, so the proposal leaves them open at the local step. After one mandate, a person of fifteen would also be open to the panels on domestic safety, to custody juries and to votes on amending the Constitution.
+* **RED-10, the record. `RED_WINS`; technical, repairable.** Bands of five years do not show the birthday. No register holds "passed" or "mandate served". OL-48 point 10 erases the record of service when the hiatus ends, while the full draw must last until eighteen. *Repair:* a signed proof held by the person, as in OL-48 point 4, and entry dates computed under seal.
+* **RED-11, the young stratum is not a sample. `RED_WINS` from one hundred and one seats up.** Art. 4.2 claims representativeness from 101 seats. The stratum under eighteen would hold only those who finished the course and then served locally: the motivated, the well supported and the lucky. If its seats follow the whole population of that age, those few are drawn again and again; if they follow only the eligible, the stratum nearly vanishes. Councils of fifteen claim no representativeness and are not touched.
+* **RED-12, adults and minors in one body. `RED_WINS`: no guard exists.** Sessions in person, travel for higher tiers, unpublished names and adults with more standing beside a person of fourteen. Art. 8.4.4 punishes exploitation afterwards; nothing prevents it. Needs a child-protection reader before any text.
+
+**Cross-docket and procedural**
+* **RED-13, counts that move with a test. Open (D-48.1).** If those who passed count as adult residents, exam results can push a node over the council threshold or raise its quorum. If they do not, the person votes in a body whose size ignores them.
+* **RED-14, where the rule would live. Open; before the lock.** Under reading (b) of Art. 1.8.3, Organic Law could open the draw, and could also close it again at 60%. Under reading (a), Chapter I changes; it could not be narrowed afterwards (Art. 1.7.2), and the transitional body can never change Chapter I (Art. 4.5.5). To be settled before the Genesis Lock, after the open points.
+* **RED-15, state law. Cross-docket (SIM-QA-40).** Compulsory schooling, limits on the hours of minors and parental authority under state law apply during the transition.
+
+### **6. Verdict**
+**Direction `NARROWED`; the hypothesis as written does not pass.** The frame holds: no judge of persons, no test for adults, everyone in at eighteen, steps by level. Six things fail as written: the maturity claim (RED-7), access (RED-4), luck (RED-8), violence and custody (RED-9), representativeness at the higher tiers (RED-11) and safeguarding (RED-12). The record (RED-10) fails too, and has a technical repair. RED-8, RED-9 and RED-11 come from the same place: **the step from the local draw to the full draw before eighteen.** The local step on Councils of fifteen survives the attack far better than the full one.
+
+### **7. Decisions Owed by the Maintainer** *(project decisions; put one at a time)*
+* **D-48.1 (a):** whether a person drawn before eighteen counts as an "adult resident" for the council threshold, the quorum and shifts, or only for the draw.
+* **D-48.2 (b):** in a node without a Council, whether the young person sits and votes in the assembly of all adults.
+* **D-48.3 (c):** panels of three (disputes, domestic safety): proposed closed until the full draw. Found by RED-9: whether the same holds for tribunals and custody juries, and until the full draw or until eighteen.
+* **D-48.4 (d):** before eighteen, answering the summons as a duty or only a right. Proposed: a right, with exit on simple request.
+* **D-48.5 (e):** the friction with Art. 5.3.1, declared: how it is resolved.
+* **D-48.6 (f):** access to the course: languages, disability, nodes without connection.
+* **D-48.7 (g):** the step to the full draw depends on being drawn locally, that is, on chance.
+* **D-48.8 (found by the red team):** who decides to enter: the young person alone, or with the carers (Art. 1.7.3; RED-5).
+* **D-48.9 (found by the red team):** which assembly approves the course, for how long, and how dissent is shown (RED-3).
+* **D-48.10 (found by the red team):** protection of a minor who sits with adults (RED-12); after a child-protection reading.
+
+**Next action:** D-48.1 to D-48.10, one at a time; readings by a child-protection specialist, an educator and a disability-rights reader; then a revised hypothesis and a second red-team pass. No text for the master before that.
+
+---
+
 ## **Cross-Docket Check 2026-11-13: SIM-QA-18, 19, 20, 21, 22** *(after the maintainer decisions of 2026-11-13; inconsistencies listed, none resolved here)*
 
 **Resolved today and verified across dockets:** X-1 (panels of three per dispute: SIM-QA-19 Art. 4.2 and H6 clause, SIM-QA-21 Art. 4.2.1 and OL-10 point 8, OL-11 point 6); X-2 (notice, SIM-QA-19); X-3 (one outside-panel rule: Art. 4.2 closing paragraph, Art. 4.3.6, OL-10 point 8, OL-11 point 6); X-4 (OL-9.3, SIM-QA-18); X-5 and X-10 (Art. 4.3.2 and OL-9.11, SIM-QA-18; SIM-QA-20 section 9); X-7, X-8, X-9 (SIM-QA-21); X-11 (Art. 4.4.2, SIM-QA-20); I-3 (OL-11 point 5a, referenced from SIM-QA-20). Hiatus counted on length of service is the same rule for panels of three (SIM-QA-19) and Evidence Panels (SIM-QA-20).

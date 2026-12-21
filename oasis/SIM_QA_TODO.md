@@ -54,6 +54,7 @@ This pipeline tracks the lifecycle of every empirical friction and systemic prop
 | **`SIM-QA-45`** | Two Readings Made Single (Arts. 1.2.5 and 5.1.4) | **Pillar 1** (Rights, Labour) | Arts. 1.2.5, 1.7.2, 1.8.3, 5.1.4, 5.6.1, 8.4.4; OL-40 point 10 | `[STAGE 2: RED_STRESS_TEST]` — opened 2026-12-19 on maintainer instruction. (A) Art. 1.2.5: "such acts" read as case (f) only or as every case; maintainer intends every case; H-A1 "never ground a holding under this point" (+3), H-A2 adds "or evidence" (+7, closes RED-2, speech used as a sign of incapacity). (B) Art. 5.1.4: the four uses of freed time become examples with "such as" (H-B1, +6). First red-team pass the same day. No canon change. | Maintainer decisions D-45.1 to D-45.4 (section H below) |
 | **`SIM-QA-46`** | More for Those Who Give More | **Pillar 1/3** (Labour, Allocation) | Arts. 1.3.4, 1.8.4, 3.3.3, 3.6.2, 5.1.2, 5.1.3, 5.2.3, 5.6.1; OL-42, OL-48 point 4, OL-49; SIM-QA-04, 29, 32, 34 | `[STAGE 2: RED_STRESS_TEST]` — opened 2026-12-19 on maintainer instruction: extras for those who serve more, not transferable, not accumulable, expiring. Hypotheses H0 (time only) to H3 (recognition only); H1 extra lot weight in Tier 3. First red-team pass: any measure needing a judgment of commitment **RED_WINS** (favouritism, RED-1); certified hours **NARROWED**; extras in the signal **RED_WINS** (RED-4). No canon or annex change. | Maintainer decisions D-46.1 to D-46.5 (section H below); mechanism-design reading |
 | **`SIM-QA-47`** | Schools and Universities | **Pillar 1** (Education) | Arts. 1.3.2, 1.4, 1.7.3, 1.8.3, 4.4, 4.4.6, 5.3, 9.1.5; OL-9 point 14, OL-29, OL-30, OL-40, OL-45; SIM-QA-20, 22, 32, 36, 40 | `[STAGE 2: RED_STRESS_TEST]` — opened 2026-12-19 on maintainer instruction: no article says schools exist or how advanced study is organised; "university" appears nowhere. H1, new Art. 5.3.4 "Schools and universities, open at every age, are commons run under Organic Law" (+14); draft OL-51 in the docket, not in the annex. First red-team pass: **NARROWED**; RED_WINS on curriculum control if a drawn body sets content (RED-2). No canon or annex change. | Maintainer decisions D-47.1 to D-47.4 (section H below); educator's reading |
+| **`SIM-QA-48`** | Entering the Draw Before Eighteen | **Pillar 1/2** (Rights, Governance) | Arts. 1.7.3, 1.8.2, 1.8.3, 4.2.1, 4.3.1, 4.3.2, 5.2.2, 5.3.1, 5.3.2, 5.4.2, 7.4.5; OL-22, OL-29, "adult resident" thresholds in OL-9, OL-10, OL-13; SIM-QA-18, 19, 21, 25, 29, 40, 47 | `[STAGE 2: RED_STRESS_TEST]` — opened 2026-12-21 on maintainer instruction; reopens only the entry into the draw, protection until eighteen unchanged. Hypothesis: one course and a repeatable pass / not-yet test from fourteen; local draw, then full draw after one local mandate or at eighteen; no test for adults, no jury on candidates. First red-team pass: direction **NARROWED**; the frame holds; **RED_WINS** on the maturity claim, access, luck, violence and custody juries, the record, representativeness from 101 seats and safeguarding. No canon or annex change, no wording proposed. | Maintainer decisions D-48.1 to D-48.10 (section I below), one at a time; child-protection, education and disability-rights readings |
 
 ---
 
@@ -305,6 +306,21 @@ This pipeline tracks the lifecycle of every empirical friction and systemic prop
 - [ ] D-47.4: schools run by associations with their own doctrine: allowed, allowed within Art. 5.3.1, or not allowed.
 - **Readings:** an educator (OL-51); a mechanism designer (SIM-QA-46).
 - **Housekeeping (done 2026-12-19):** `CONTRIBUTING.md` said "15 languages" while listing 14; corrected to 14.
+
+### **I. Opened 2026-12-21** *(maintainer instruction; nothing in the master changes without an explicit yes; no wording before these are decided)*
+**SIM-QA-48, entering the draw before eighteen** ([log](sim_resolutions_qa.md))
+- [ ] D-48.1: a person drawn before eighteen counts as an "adult resident" (council threshold, quorum, shifts), or only for the draw.
+- [ ] D-48.2: nodes without a Council: whether the young person sits and votes in the assembly of all adults.
+- [ ] D-48.3: panels of three closed until the full draw (proposed); whether tribunals and custody juries are closed too, and until when (RED-9).
+- [ ] D-48.4: before eighteen, answering the summons as a duty or only a right (proposed: a right, with exit on simple request).
+- [ ] D-48.5: the declared friction with Art. 5.3.1 (standardised testing): how it is resolved.
+- [ ] D-48.6: access to the course: languages, disability, nodes without connection.
+- [ ] D-48.7: the step to the full draw depends on being drawn locally, that is, on chance (RED-8).
+- [ ] D-48.8: who decides to enter: the young person alone, or with the carers.
+- [ ] D-48.9: which assembly approves the course, for how long, and how dissent is shown (RED-3).
+- [ ] D-48.10: protection of a minor who sits with adults (RED-12).
+- **Readings:** a child-protection specialist; an educator; a disability-rights reader.
+- **Found on the way, independent of this docket:** OL-22 states no age for the draw and its age bands of five years cannot show when a person turns eighteen.
 
 ---
 
