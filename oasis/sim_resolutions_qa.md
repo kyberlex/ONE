@@ -4821,7 +4821,7 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 
 **What holds**
 * **RED-3, manipulation without evidence, under sixteen. `BLUE_HOLDS`.** Beyond three years the tribunal no longer asks whether the young person was manipulated. It asks two facts: the act and the ages. This answers the objection that opened the docket.
-* **RED-4, a lawful couple becomes unlawful with a birthday. `BLUE_HOLDS`.** The distance between two persons never changes, so a couple within three years stays within it. Only a new role can change their position (D-49.5).
+* **RED-4, a lawful couple becomes unlawful with a birthday. `BLUE_HOLDS`.** The distance between two persons never changes, so a couple within three years stays within it. Only a new role can change their position (D-49.5). *Corrected after D-49.2: this holds for couples within three years; see RED-17 in section 8.*
 * **RED-5, the rule used against the young. `BLUE_HOLDS`, if stated.** It binds the older person only. It must never be a ground to question, record or sanction the protected person.
 
 **What holds only with guards**
@@ -4847,7 +4847,7 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 
 ### **6. Decisions Owed by the Maintainer** *(project decisions; put one at a time)*
 * **D-49.1 (a):** *decided 2026-12-21, option B: sixteen in the Constitution (section 7).* The floor in Art. 8.4.4 stays at fourteen, with sixteen in Organic Law, or rises too. *Found:* with the floor at fourteen the exception can live in Organic Law; with sixteen it must be written in the Constitution. With the floor at fourteen, a 60% majority could bring the age back to fourteen.
-* **D-49.2 (b):** two persons both under sixteen and more than three years apart. *Found:* the same question arises for a person of sixteen or seventeen with a much younger child, because Art. 8.4.4 binds only adults.
+* **D-49.2 (b):** *decided 2026-12-21, option B: the rule binds from sixteen (section 8).* Two persons both under sixteen and more than three years apart. *Found:* the same question arises for a person of sixteen or seventeen with a much younger child, because Art. 8.4.4 binds only adults.
 * **D-49.3 (c):** how the difference is measured. *Placed in Organic Law 2026-12-21; the method is open.* *Premise corrected:* the index holds a band of five years, which cannot measure three years; the full date is in the sealed record. A drawn jury could open it and answer only "over" or "not over" three years, but OL-22 point 6 would need a new ground.
 * **D-49.4 (d):** a mistake about the other person's age. *Placed in Organic Law 2026-12-21; the rule is open.* *Found:* Art. 8.4.4 already says "whatever that person said", and no one can check an age in the register.
 * **D-49.5 (e):** a relationship that began lawfully before the role of point 4 arose.
@@ -4855,7 +4855,7 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 * **D-49.7 (found):** *decided 2026-12-21: the role rule prevails ("never, up to eighteen"), and the list of roles is closed and in Organic Law; its content is open.* Which point prevails when a role exists within three years, and the closed list of roles (RED-11, RED-12).
 * **D-49.8 (found):** confidence in care against reporting (RED-8); after the specialist reading.
 * **D-49.9 (found):** *decided in part 2026-12-21: defined in Organic Law, online acts included; the definition waits for the reading.* What counts as a sexual act, images and online acts included (RED-14); after the specialist reading.
-* **D-49.10 (found after D-49.1):** a minimum that the list of roles and the definition of the act cannot go below (RED-16).
+* **D-49.10 (found after D-49.1):** *agreed 2026-12-21 for the roles: a minimum of roles is written in the Constitution; which roles, at drafting. A minimum for the definition of the act is still open.* A minimum that the list of roles and the definition of the act cannot go below (RED-16).
 
 ### **7. Maintainer Decision 2026-12-21 (D-49.1, option B)** *(direction only; no wording; not canon and not in the Annex)*
 **In the Constitution (Art. 8.4.4), only the core, in plain words:**
@@ -4876,7 +4876,32 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 * **Not mentioned in this decision, so kept:** the clause on exploiting immaturity or dependence at sixteen and seventeen (section 1, point 5), which is in Art. 8.4.4 today. It is not dropped without an explicit decision (instruction 8).
 * **RED-6, RED-8, RED-13 and RED-14's definition:** unchanged.
 
-**Next action:** the reading named at the head of this docket (child protection; youth health; a lawyer for Art. 8.4.4); D-49.2 and the open parts of section 6, one at a time; then a revised hypothesis and a second red-team pass. No text for the master or the Annex before that, and none without the maintainer's explicit yes.
+### **8. Maintainer Decision 2026-12-21 (D-49.2, option B; D-49.10)** *(direction only; no wording; not canon and not in the Annex)*
+1. The three-year rule binds persons of **sixteen and over**.
+2. Under sixteen a person is **protected, never accused** under it. Between two persons both under sixteen there is only care and protection, for both.
+3. Acts by force are always a violation.
+4. Two readings of section 7 confirmed: the role rule prevails over the three-year exception; the clause on exploitation at sixteen and seventeen stays.
+5. D-49.10: a minimum of roles is written in the Constitution.
+
+**Declared difference: fourteen and sixteen.** Two ages of answering now stand side by side, on purpose:
+
+| Age of the older person | Acts by force, and the other acts of Art. 8.4.4 | The distance-in-age rule |
+| :--- | :--- | :--- |
+| Under fourteen | never tried; care and mediation (Art. 8.4.7; OL-29 point 4) | never accused; care and protection |
+| Fourteen and fifteen | **answers before a tribunal** (OL-29 point 4) | **never accused; care and protection** |
+| Sixteen and seventeen | answers | answers |
+| Eighteen and over | answers | answers |
+
+*Why they differ:* OL-29 point 4 sets when a person answers for harm they do to another. The distance rule protects everyone under sixteen because they are presumed unable to consent freely to an older person; it would contradict itself if it accused someone it presumes unable. *Cost:* a person of fifteen with one of eleven, without force, faces no tribunal. *What this does not do:* it does not raise the age of responsibility, and it is no defence for an act by force.
+
+**Effect on the red team** *(reasoning on text only)*
+* **RED-17 (new), the sixteenth birthday. Open; for the reading.** Two persons of fifteen and eleven receive care and protection. The day the older turns sixteen, the same conduct becomes a violation. That is what the rule intends, but the change must be told to both beforehand, as part of the care.
+* **RED-18 (new), force that is not seen as force. `NARROWED`.** At fourteen and fifteen everything turns on whether there was force. A frightened child of ten may not resist, and "no force" would then mean "no violation". The definition in Organic Law must say what counts as force and coercion when the other is a small child. For the specialist.
+* **RED-19 (new), sixteen and seventeen on both sides. `NARROWED`.** A person of seventeen is protected from a mentor and answers towards a child of twelve. The measures of Art. 8.4.4 (distance, relocation) were written with adults in mind; what they mean for a person still under the care of others is for the reading.
+* **RED-16: `NARROWED`.** The minimum of roles closes the attack on the list. The attack on the definition of the act stays open.
+* *Art. 8.4.4 says "an adult":* binding from sixteen needs constitutional text, with the core of section 7. The clause on exploitation still binds adults only.
+
+**Next action:** the reading named at the head of this docket (child protection; youth health; a lawyer for Art. 8.4.4); D-49.3 and the open parts of section 6, one at a time; then a revised hypothesis and a second red-team pass. No text for the master or the Annex before that, and none without the maintainer's explicit yes.
 
 ---
 
