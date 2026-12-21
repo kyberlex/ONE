@@ -4705,7 +4705,7 @@ H1 with the common bounds and the measure by certified hours: **`NARROWED`**. H2
 **OL-49 point 1, addition:** "unless the person chooses extra weight for that hour (OL-42 point 8)".
 
 ### **10. New Decision Owed**
-* **D-46.6:** the cap "at most double" written in Art. 3.3.3 (recommended, RED-12), or only the word "capped" with the figure in Organic Law. *(Decided 2026-12-21: "at most double" written in Art. 3.3.3. Patch P-3 awaits a yes.)*
+* **D-46.6:** the cap "at most double" written in Art. 3.3.3 (recommended, RED-12), or only the word "capped" with the figure in Organic Law. *(Decided 2026-12-21: "at most double" written in Art. 3.3.3. Patch P-3 merged into the master 2026-12-21.)*
 
 ---
 
@@ -5078,7 +5078,7 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 
 ---
 
-## **Master Patches Awaiting the Maintainer's Yes (2026-12-21)** *(SIM-QA-44 to 47; shown one at a time; nothing is applied before an explicit yes to each; P-1 and P-2 applied 2026-12-21)*
+## **Master Patches Awaiting the Maintainer's Yes (2026-12-21)** *(SIM-QA-44 to 47; shown one at a time; nothing is applied before an explicit yes to each; P-1 to P-3 applied 2026-12-21)*
 
 *Counts by script from the master, 2026-12-21 (instruction 10a method): Chapter I 1,833; III 1,003; V 1,025; VIII 1,293; whole 13,560.*
 
@@ -5086,7 +5086,7 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | P-1 | 1.2.5 | "are never such acts" → "are never a ground or evidence for holding under this point" (D-45.1) | +7 | I: 1,840 of 1,850 | **applied 2026-12-21** on explicit maintainer yes |
 | P-2 | 5.1.4 | "for caregiving, empirical science, craftsmanship, and ecological stewardship" → "for whatever each person chooses, such as caregiving, empirical science, craftsmanship or ecological stewardship" (D-45.2, D-45.3) | +6 | V: 1,031 of 1,050 | **applied 2026-12-21** on explicit maintainer yes |
-| P-3 | 3.3.3 | added: "Hours served beyond the roster may earn a personal, expiring advantage in the lots of Tier 3, at most double a person's chance, never in the signal, in Tiers 1 and 2, in care or in any civic right." (D-46.5) | +39 | III: 1,042 of 1,050 | yes (D-46.6 decided 2026-12-21) |
+| P-3 | 3.3.3 | added: "Hours served beyond the roster may earn a personal, expiring advantage in the lots of Tier 3, at most double a person's chance, never in the signal, in Tiers 1 and 2, in care or in any civic right." (D-46.5) | +39 | III: 1,042 of 1,050 | **applied 2026-12-21** on explicit maintainer yes |
 | P-4 | 5.3.4 (new) | "Schools and universities, open at every age, are commons run under Organic Law." (D-47.1) | +14 | V: 1,045 of 1,050 | yes |
 | P-5 | 8.4.4 | added to the list: "false attribution of authorship" (+4), or "false attribution of a work" (+5) (D-44.2) | +4 or +5 | VIII: 1,297 or 1,298 of 1,350 | yes, with "authorship", +4, VIII 1,297 (D-44.13 decided 2026-12-21) |
 
