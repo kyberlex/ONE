@@ -122,7 +122,7 @@ Anyone working on this codebase (the current team or future network nomothetes) 
 
 ### **Step 1: The Mathematical Core (`sim/core/`)**
 * `agent.py`: Agent class with the psycho-dynamic vector (greed, bias, physiological needs in joules/calories).
-* `constitution_fsm.py`: Finite state machine of the 46 articles (biometric floor, anti-eviction lock, sortition rotation).
+* `constitution_fsm.py`: Finite state machine of the constitution's articles (biometric floor, anti-eviction lock, sortition rotation).
 * `thermodynamics.py`: Energy balance matrices (solar input, battery degradation, logistical efficiency).
 
 ### **Step 2: The Transition Model (`sim/transition/`)**

@@ -4984,7 +4984,48 @@ H1 with the common bounds and the measure by certified hours: **`NARROWED`**. H2
 
 *Under the working rule on Organic Law (board, 2026-12-22) the outline of section 14 is not drafted further; when needed, a short entry holds the firm lines (what a prize never gives, never a standing body, the fund small and fixed) and a list "to be defined".*
 
-**Next action:** D-46.7 to D-46.10, one at a time; a mechanism-design reading before any figure. No text for the master or the Annex without the maintainer's explicit yes.
+### **17. Maintainer Decisions 2026-12-22 and Merge** *(taken in chat)*
+* **D-46.7: P2.** The second candidate, with the small fixed fund. **Merged into Art. 3.3.3 of the master 2026-12-22 on explicit maintainer yes,** in place of the sentence of P-3: "Prizes for contributions to the commons, from a small fixed fund, decided by a measure that drawn experts check or else by a jury drawn anew, give a name, means and a personal Tier 3 extra, never a seat, vote, signal, civic title or anything exchangeable." *Counts by script:* 46 words; Chapter III 1,049 of 1,050; whole 13,735. English master only.
+* **D-46.8: no** to service prizes drawn by lot. *Reason:* a doctor alone in a remote region would have the same chance as someone who saw one person outside their shift. **Principle:** hours are repaid in hours (time back on later shifts); a prize is for something else, for how a person served and what they gave.
+* **D-46.9: no.** The thanks of the assembly in small nodes falls. Small nodes give prizes like every other level.
+* **D-46.10: yes,** only as a right to be considered.
+* RED-26 and RED-27 are answered differently from section 15: hours never count for a prize, so there is no race for hours.
+
+### **18. Short Organic Law Entry** *(2026-12-22; under the working rule on Organic Law; `PROPOSED (needs 60%)`; replaces OL-42 point 8 and the addition to OL-49 point 1, never entered; **not in the Annex until an explicit yes**; not read by a mechanism designer)*
+
+**OL-52 — Prizes** *(would implement Art. 3.3.3)*
+1. Hours served are repaid in time on later shifts (OL-49) and never count for any prize.
+2. The criteria for service prizes are the same everywhere.
+3. Where no measure exists, a jury drawn by lot from outside the place of the prize decides, new each time; never a standing body.
+4. For service prizes, candidates are put forward by the persons served or by those who worked beside them, never by the candidate.
+5. No level is obliged to give a prize every time.
+6. A civic mandate is never a category (Art. 4.1.3).
+7. The fund is small and fixed: [a figure].
+8. A winner's name is published only with their consent.
+9. A prize won at one level is never a weight in the judgment at the level above.
+
+*To be defined:*
+* the categories of each level; the direction could be service, invention and culture, as examples;
+* the criteria for service prizes; the direction could be: how the person served, in what conditions, what the persons served say; in words, never a score;
+* where the jury for a small node is drawn; the direction could be: from neighbouring nodes;
+* the winner considered at the level above; the direction could be: a right to be considered, with direct candidacy always open;
+* names and records beyond point 8.
+
+**OL-49, addition to be defined** *(same yes):* a person who serves alone cannot take back hours, because no one replaces them; the direction could be: the community sends a substitute.
+
+**Costs declared:** a jury without a measure favours those who are known; whoever writes the criteria decides what serving well means everywhere; in a small node the same people often win; the small, certain gain for everyone (P-3) is gone.
+
+### **19. Red Team on the Short Entry** *(2026-12-22; one question: does a "to be defined" leave a power without written limits?)*
+* **RED-33, names and records. `RED_WINS` as first set out; repaired.** In the maintainer's list "names only with consent" sat under "to be defined". Publishing a person's name is a power over that person; under the caution of the working rule its limit is a firm line (point 8). What stays to be defined (how long records are kept, what is published beyond the name) gives no new power.
+* **RED-34, the level above. `RED_WINS` as first set out; repaired.** "Never a weight in the judgment" limits the power of the jury above over every other candidate. It moved into the firm lines (point 9). Direct candidacy always open stays as direction.
+* **RED-35, the criteria. `NARROWED`.** Whoever writes the service criteria has a power over what counts everywhere (declared cost). The jury applies them; point 3 and point 4 bound the jury. "In words, never a score" stays as direction: it shapes the criteria, not a power over a person. *Cost declared:* until defined, a score is not excluded in law.
+* **RED-36, the categories. `BLUE_HOLDS`.** Point 6 and Art. 1.8.4 bound them.
+* **RED-37, the jury of a small node. `BLUE_HOLDS`.** Point 3 already says from outside and new each time; the direction only names where.
+* **RED-38, the substitute. `BLUE_HOLDS`.** A duty of the community, not a power over a person.
+
+**Verdict: `BLUE_HOLDS` after two repairs that follow the working rule itself** (points 8 and 9 moved from "to be defined" into the firm lines). No new decision opened.
+
+**Next action:** an explicit yes on OL-52 and the OL-49 addition before either enters the Annex; a mechanism-design reading before any figure.
 
 ---
 
@@ -5632,7 +5673,11 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 * **H1:** the act may be interrupted, and the protest itself is never a ground to hold the person afterwards.
 * **H2:** a protest is never interrupted, whatever the act.
 
-**Next action:** none until the maintainer opens it; then a red team with a reader from crisis care.
+### **4. Maintainer Decision and Closure** *(2026-12-22)*
+* **Decided:** the act may be interrupted; the protest is never a ground to hold the person. No new words in the Constitution (H1).
+* **Entered in the Annex 2026-12-22 on explicit maintainer yes,** as OL-27 point 9: "An act in progress that endangers the person's own life may be interrupted even when it is done as a protest. The protest is never a ground to continue the hold or to hold the person afterwards; the person stays free to protest in every other way." Marked: not read by anyone who works in crisis care.
+* **Costs declared:** a person who chooses that act as a lucid protest is stopped anyway; the ambiguity stays in Art. 1.2.5 (f) and is resolved in Organic Law.
+* **Closed 2026-12-22.** The reading by someone who works in crisis care goes to the list of readings advised before the notarial lock.
 
 ---
 

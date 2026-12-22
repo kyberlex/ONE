@@ -399,6 +399,7 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 6. After release, nothing is compulsory. Offered: contact within seventy-two (72) hours and in the following weeks, a voluntary stay, a safety plan, and an invitation to write an advance statement and name a person. The record belongs to the person and is never used against them.
 7. Every hold is logged without names and reviewed as a restraint (SIM-QA-37 point 5). The person keeps their dwelling.
 8. The procedure of exit referred to in Art. 1.2.5 (f) is OL-17. It checks only for pressure and is used by the person alone, never by another deciding for them under Art. 1.2.6 or Art. 1.7.3.
+9. An act in progress that endangers the person's own life may be interrupted even when it is done as a protest. The protest is never a ground to continue the hold or to hold the person afterwards; the person stays free to protest in every other way. *(Added 2026-12-22 on explicit maintainer yes; source: SIM-QA-50; not read by anyone who works in crisis care.)*
 
 ---
 
