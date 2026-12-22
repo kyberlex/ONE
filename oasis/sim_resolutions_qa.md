@@ -4462,7 +4462,60 @@ A lawyer reads it before any text in the Statutes.
   3. the first project invariant (non-commercial purity) against selling licences and support (RED-43).
 * The three firm lines added by the red team (the end certified by a panel from outside; only what the author assigned; never a patent enforced against a node or a member) are accepted **as direction**.
 
-**Next action:** the maintainer's direction on the three points; then one sentence for Art. 1.5.2, written once. A lawyer reads before any text in the Statutes. Nothing applied.
+### **13. The Three Points Decided** *(maintainer, 2026-12-22)*
+* **D-42.12, essential goods: out of the exception.** Essential medicines, energy and basic tools are not patented and not sold under this rule. Arts. 1.5.1 and 9.2.3 stay whole.
+* **What is sold:** products made by nodes are sold; patents and copyrights are **only licensed**, the trust stays their owner, so no buyer can enforce them against O.N.E.; land, buildings and installations never (Art. 9.2.1).
+* **First project invariant:** stays word for word. A line is added on its reach: everything O.N.E. gives to the public is free to read, use and copy, for everyone, always; the exception covers only what the trust sells to outside companies, that is products and licences. **Paid support or consultancy stays excluded.**
+
+### **14. The Sentence for Art. 1.5.2, Written Once** *(`[STATUS: SIMULATION_HYPOTHESIS]`; counts by script on the master: Chapter I 1,870 of 1,900, whole 13,735; placed before the last sentence of Art. 1.5.2; replaces T1 and T2)*
+Required, in order of weight: the expiry; never essential goods; use inside stays free; no private share; licence and never sale for patents and copyrights; "sell" only with its object (products).
+
+| | Sentence | Words | Chapter I |
+|---|---|---|---|
+| **U0** *(everything)* | "Until money is no longer needed, an asset-locked trust of the commons may sell products outside O.N.E. and license, never sell, patents and works, except on essential medicines, energy or tools, with no private share; inside, use stays free." | 39 | 1,909: **9 over** |
+| **V1** *(proposed)* | "Until money is no longer needed, an asset-locked trust may license patents and works outside O.N.E., never on essential medicines, energy or basic tools; inside, use stays free." | 28 | 1,898 of 1,900 |
+
+* **V1 carries** the expiry, the exclusion of essential goods, free use inside, and licence only ("may license": nothing allows a sale of patents or works).
+* **V1 leaves to Organic Law as firm lines:** no private share; products sold, with their object, through the External Trade Interface (Art. 9.3); land, buildings and installations never sold (already Art. 9.2.1).
+* **Why products need no words in Chapter I:** Art. 1.5.2 concerns knowledge and works; selling products outside is already governed by Art. 9.3 (External Trade Interface).
+* *"An asset-locked trust"* is the canon's term (Art. 9.2.1); "of the commons" is dropped to fit "basic" before "tools".
+
+### **15. Red Team on V1** *(2026-12-22; one pass; one question: does a power remain without written limits?)*
+* **RED-49, the end. `NARROWED`.** Firm line in OL-53: certified by a panel drawn from outside, never by those who receive the income; anyone may ask under Art. 4.6.
+* **RED-50, no private share outside the Constitution. `NARROWED`.** A 60% majority could amend the Organic Law line. *Guards:* the twenty-four-hour conversion of Art. 9.3.3 binds external revenue; Statutes Art. 2 para. 2 lit. f already says "no person and no node receives a private share". *Cost declared:* the bound against private gain is not in Chapter I.
+* **RED-51, "basic tools" and "energy". `NARROWED`.** Who says what is basic holds a power to widen what the trust may license. *Guard, firm line:* in doubt a good counts as essential. *Cost declared:* the line between basic and other tools is drawn in Organic Law.
+* **RED-52, whose work. `NARROWED`.** Firm line: only work whose author assigned that right.
+* **RED-53, enforcement inside. `BLUE_HOLDS`.** "Inside, use stays free" is in the sentence; the firm line adds that no patent is enforced against a node or a member.
+* **RED-54, paid consultancy. `NARROWED`; contrary text found.** The firm line excludes paid support or consultancy under this entry. **Art. 9.3.3 of the master** names "specialized engineering consultations" among the outward commercial interactions of the External Trade Interface, and the roadmap relies on members' paid consulting. An Organic Law line cannot remove what the Constitution names; it binds the trust only. Listed to align (section 16); not created by this change.
+* **RED-55, products. `BLUE_HOLDS`.** Sold through Art. 9.3; essential goods not sold under this entry; land and installations never (Art. 9.2.1).
+* **RED-56, after the Genesis Lock.** The derogation can be added only before the lock.
+
+**Verdict: `NARROWED`; no power left without written limits once OL-53 holds its firm lines.** One contrary text in the master (Art. 9.3.3, consultations), listed to align; no new decision opened.
+
+**OL-53 — Patents and Licences in the Transition** *(short entry; replaces section 9; `PROPOSED (needs 60%)`; enters the Annex only with the same yes as the sentence; no lawyer has read it)*
+1. Inside O.N.E. use is free; a patent is never enforced against a node, a member or anyone using the work inside O.N.E.
+2. No person and no node receives a private share.
+3. Patents and copyrights are only licensed; the trust stays their owner and never sells them.
+4. Only work whose author assigned that right to the trust is patented or licensed.
+5. Essential medicines, energy and basic tools are never patented, licensed or sold under this entry; in doubt a good counts as essential.
+6. Products made by nodes may be sold outside through the External Trade Interface (Art. 9.3). Land, buildings and installations are never sold (Art. 9.2.1).
+7. No paid support or consultancy is sold under this entry.
+8. The end of the derogation is certified by a panel drawn from outside, never by those who receive the income; anyone may ask for it under Art. 4.6.
+
+*To be defined (feasibility still to be validated; no direction decided):* filing first and publishing after; the costs of filing and of defence; the Foundation's tax exemption with licences as income; works already under an open licence. A lawyer reads before any text in the Statutes.
+
+**Costs declared:** Chapter I is no longer without exceptions; filing and defending patents costs money; the bound against private gain sits in Organic Law.
+
+### **16. To Align After Validation** *(listed; nothing changed)*
+* `roadmap/roadmap.md` line 75: "exclusive legal monopoly to patent, package, and commercialize enterprise dual-licenses, support SLAs".
+* `roadmap/roadmap.md` line 80: "new battery chemistries" commercialized by dual licensing: energy is excluded.
+* `roadmap/roadmap.md` line 289: "sell commercial dual-licenses, enterprise certifications, and support SLAs".
+* `roadmap/roadmap.md` lines 68, 263, 268, 269 and 411: members' paid consulting contracts through the External Trade Interface, against the first project invariant.
+* Statutes Part C: "licenses IP to legacy commercial corporations".
+* Master Art. 9.3.3: "specialized engineering consultations" (a master change; only with an explicit yes).
+* **Project rules, first invariant (private file; not changed).** Proposed line, after the invariant as it stands: *"Reach: everything O.N.E. gives to the public is free to read, use and copy, for everyone, always. The only exception, during the transition and under Art. 1.5.2, is what the commons trust sells to outside companies: products and licences, never on essential medicines, energy or basic tools, and never paid support or consultancy."*
+
+**Next action:** an explicit yes on V1 (and with it OL-53). Nothing applied.
 
 ---
 
