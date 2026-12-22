@@ -568,6 +568,8 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 12. **Plans and continuity.** A plan adopted at sixty percent (60%) stands until amended at the same threshold. The guild logs every deviation; a dispute over what the plan means goes to the drawn body. A plan is a complex proposal under Art. 4.4.2, and the plain-language duty of Art. 7.5.2 applies to it. Trained people count as capacity in the audit of Art. 3.1.6.
 13. **Public-safety guilds.** The Peace and Rescue & Fire Guilds of Art. 8.1.2 keep the further bounds of that article; nothing here widens it.
 
+*To be defined:* how a new facility or service begins. The direction could be: anyone, alone or in a group, may propose one; the assembly at the scale of the facility decides on the mandate and the resources; whoever proposes may join the guild but gains no right over the facility. *(Added 2026-12-22 on explicit maintainer yes.)*
+
 ---
 
 ### **OL-41 — Dwellings: Allocation, Succession and Separation** *(implements Arts. 2.2.2, 2.3.1, 2.3.3, 2.3.4, 5.2.2; `PROPOSED (needs 60%)`; decided by Claude on maintainer delegation 2026-12-15; source `SIM-QA-34`, `SIM-QA-36`; no specialist review)*
