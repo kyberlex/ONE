@@ -5819,7 +5819,62 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 * **RED-16: `NARROWED`.** The minimum of roles closes the attack on the list. The attack on the definition of the act stays open.
 * *Art. 8.4.4 says "an adult":* binding from sixteen needs constitutional text, with the core of section 7. The clause on exploitation still binds adults only.
 
-**Next action:** the reading named at the head of this docket (child protection; youth health; a lawyer for Art. 8.4.4); D-49.3 and the open parts of section 6, one at a time; then a revised hypothesis and a second red-team pass. No text for the master or the Annex before that, and none without the maintainer's explicit yes.
+### **9. Maintainer Decision 2026-12-22: the Core Is Written Now** *(the maintainer overrides the rule of 2026-12-21, "no text before the reading"; every text carries the label "not read by anyone who works with children")*
+**Core for the Constitution (Art. 8.4.4, in place of the sentence on an adult's sexual act):**
+1. Protection up to sixteen.
+2. Under fourteen: always a violation.
+3. From fourteen to sixteen: a violation, except between two persons at most three years apart; never where force is used.
+4. The rule binds those aged sixteen or more; under sixteen a person is protected, never accused.
+5. A person with a role over the young person: never, up to eighteen; this prevails over the exception. Minimum roles named: who teaches, mentors, raises or cares for the young person, or leads a group they belong to. Organic Law may add roles, never remove one.
+6. At sixteen and seventeen the clause on exploiting immaturity or dependence stays.
+7. Lowering the age needs the two votes at 75% (Art. 4.5.5; decided 2026-12-21).
+
+### **10. The Sentence for Art. 8.4.4** *(`[STATUS: SIMULATION_HYPOTHESIS]`; not read by anyone who works with children; counts by script on the master: Chapter VIII 1,297 of 1,350, the old sentence 44 words, whole 13,763)*
+
+| | Sentence | Words | Chapter VIII |
+|---|---|---|---|
+| E1 *(first draft, every point at length)* | longer wording of the seven points | 123 | 1,376: **26 over** |
+| E2 *(first cut)* | shorter wording | 106 | 1,359: **9 over** |
+| **F3** *(proposed)* | "A sexual act with a person under sixteen (16) is somatic violation whatever they said: always under fourteen (14); from fourteen, unless the two are at most three years apart and no force is used. Without force, only those aged sixteen or more answer. Until eighteen (18), it always is for whoever teaches, mentors, raises or cares for the young person or leads their group, roles Organic Law may add to, never cut. So is an adult's act exploiting the immaturity or dependence of one aged sixteen or seventeen. Lowering these ages needs Article 4.5.5's two votes." | 97 (+53) | **1,350 of 1,350** |
+
+* **All seven points are in F3.** "Without force" keeps the decided table of section 8: with force, a person of fourteen or fifteen answers (OL-29 point 4), under fourteen no one is tried (Art. 8.4.7). "From fourteen" also sets the lower limit of the exception (D-49.6) at fourteen, pending the specialist.
+* *Words that could be freed if needed:* "Lowering these ages needs Article 4.5.5's two votes" (8) repeats what any change to the Constitution already needs; it stays because the maintainer decided it.
+
+### **11. Red Team on F3** *(2026-12-22; one pass; reasoning on text only; not read by anyone who works with children)*
+* **RED-20, the role rule against the exception. `BLUE_HOLDS`.** "It always is" for a role holder, whatever the gap; a mentor of seventeen and an apprentice of fifteen fall under it (RED-11).
+* **RED-21, roles in the same point that says "never widen". `NARROWED`.** Art. 8.4.4 lets Organic Law narrow a definition and never widen it; F3 says roles may be added, never cut. The specific rule governs the roles. *Cost declared:* two rules on Organic Law in one point.
+* **RED-22, the act emptied from below (RED-16). `NARROWED`; still open under D-49.10.** Organic Law may still narrow the definition of a sexual act; a 60% majority could leave out images or online acts and lower the protection without touching sixteen. A minimum for the definition would need words in Chapter VIII, which has none left. *Cost declared.*
+* **RED-23, force with a small child (RED-18). `NARROWED`.** Under fourteen there is no exception, so force does not matter there. Between fourteen and sixteen "no force" must cover coercion and fear; Organic Law defines it.
+* **RED-24, "leads their group". `NARROWED`.** The edge is less sharp than the other roles (declared cost).
+* **RED-25, the exploitation clause binds adults only. Declared.** A person of seventeen who exploits one of sixteen falls under the three-year rule only.
+* **RED-26, the jury that opens the sealed record. `RED_WINS` as first set out; repaired.** Measuring the gap needs the full date of birth, held only in the sealed record (D-49.3). A jury that opens it has a power over two persons' data; its limit ("answers only over or not over") was under "to be defined". It moves into the firm lines of OL-24, and opening for this purpose becomes a ground of OL-22 point 6 with the same yes.
+* **RED-27, the face-to-face meeting. `RED_WINS` as first set out; repaired.** Art. 8.4 begins with a direct sitting. Putting a young person face to face with the older one is a power over the young person; "these cases begin at the tribunal" moves into the firm lines.
+* **RED-28, care and reporting (D-49.8). `RED_WINS` as first set out; repaired in part.** "Care is never refused or conditioned, and the young person is told beforehand what stays confidential" limits the power of carers and clinicians; it moves into the firm lines. What is reported, and to whom, stays to be defined.
+* **RED-29, the sixteenth birthday (RED-17). Declared.** The same conduct becomes a violation the day the older person turns sixteen; telling both beforehand is part of care.
+
+**Verdict: `NARROWED`; F3 holds within the ceiling, with three repairs that follow the working rule** (RED-26 to RED-28: three limits moved into the firm lines). The attack on the definition of the act (RED-22) stays open under D-49.10, because no words are left in Chapter VIII. No new decision opened.
+
+### **12. Short Organic Law Entry** *(replaces OL-24 in the Annex; `PROPOSED (needs 60%)`; enters only with the same yes as F3; not read by anyone who works with children)*
+
+**OL-24 — Age of Consent** *(would implement Art. 8.4.4 as changed by F3)*
+1. The rule is never a ground to question, record or sanction the protected person.
+2. Maturity "shown earlier" (OL-29 point 4) never applies to this age.
+3. Under sixteen, between two persons, there is only care and protection, for both.
+4. Where the gap in age must be measured, a jury drawn by lot opens the sealed record (OL-22 point 6, which gains this ground) and answers only "over" or "not over" three years.
+5. These cases begin at the tribunal, never with a face-to-face meeting with the older person.
+6. Care is never refused or conditioned; the young person is told beforehand what stays confidential.
+
+*To be defined:*
+* what counts as a sexual act; the direction could be: images, acts online without contact, and making a minor act with others, included;
+* what counts as force or coercion, with a young person;
+* a mistake about the age; the direction could be: it is no excuse;
+* a relationship that began lawfully before a role; the direction could be: the person does not take that role over that young person;
+* the closed list of roles beyond the five;
+* what is reported in care, and to whom (D-49.8, after the reading).
+
+**Costs declared:** at sixteen and seventeen, with a much older person and no role, each case is still judged on its facts; three years and one day is a violation, three years is not; "leads their group" has a less sharp edge.
+
+**Next action:** an explicit yes on F3, and with it OL-24 (short entry) and the new ground in OL-22 point 6. The reading by someone who works with children stays owed.
 
 ---
 
