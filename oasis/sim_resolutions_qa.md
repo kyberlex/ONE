@@ -5684,7 +5684,43 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 * **D-48.16** (RED-28): service before eighteen: the ordinary hiatus, a hiatus on the time really served, or none. *Proposed: on the time really served.* *(Decided 2026-12-21: the hiatus is counted on the time really served. A person who turns eighteen during a mandate keeps the seat and counts as an adult from that day.)*
 * **D-48.17:** what enters Art. 4.3.2 (about +40 or +63), the ceiling of Chapter IV, and whether Art. 1.8.3 is touched. Last, after the reading.
 
-**Next action:** D-48.10 waits for the reading of a child-protection specialist, with those of an educator and a disability-rights reader. No text for the master or the Annex without the maintainer's explicit yes.
+**Next action:** superseded by section 12.
+
+### **12. Maintainer Decision 2026-12-22: Written Now** *(the maintainer overrides the wait for the specialist reading; every text carries "not read by anyone who works with children")*
+* **Constitution, Art. 4.3.2: the short version, core only:** from fourteen, after the course, by own choice, only the local Council, free exit. The maintainer's sentence is a hypothesis to count and attack, not a decided text.
+* **Organic Law, short entry:** five firm lines on protecting the minor among adults, decided by the maintainer (D-48.10 answered). *The maintainer's message stopped at "firm lines, guarantees that do not enter the Constitution"; that list is awaited.*
+
+### **13. The Sentence for Art. 4.3.2** *(`[STATUS: SIMULATION_HYPOTHESIS]`; not read by anyone who works with children; counts by script on the master: Chapter IV 2,425 of 2,450; placed after the first sentence of point 2)*
+
+| | Sentence | Words | Chapter IV |
+|---|---|---|---|
+| H0 *(maintainer)* | "From fourteen, a person who has followed the course may choose to enter the draw for their local Council, and leave it freely." | 23 | 2,448 of 2,450 |
+| **H1** *(proposed, after RED-34)* | "From fourteen, a person who has followed the course may choose to enter the draw for their local Council, and leave draw or seat freely." | 25 | **2,450 of 2,450** |
+
+### **14. Red Team on H0** *(2026-12-22; one pass; one question: does a power remain without written limits? Not read by anyone who works with children)*
+* **RED-34, "leave it". `RED_WINS` as first set out; repaired.** "It" reads as the draw. A young person already seated could be told that the free exit was only from the draw, and kept in the seat. H1 names both, "draw or seat" (+2).
+* **RED-35, the course as a gate. `NARROWED`; limits for Organic Law.** Whoever writes or gives the course holds a power over who enters (RED-17 to RED-20). The limits decided on 2026-12-21 (no examination, mark or ranking; entry without the course if the node does not offer it in a usable form in time) are not in H1, so they must be firm lines of the Organic Law entry. *Cost declared:* a 60% majority could change them.
+* **RED-36, the duty beside it. `BLUE_HOLDS`.** Point 2 opens with "a civic duty to answer the summons". "May choose" and "leave freely" make it a right for the young person; no duty attaches.
+* **RED-37, the minor among adults (RED-12, RED-33). `NARROWED`.** The five firm lines limit the adults' power. The fifth makes those who sit or work with the minor role holders under Art. 8.4.4 up to eighteen; it rests on "roles Organic Law may add to, never cut" (F4, SIM-QA-49). *If F4 is not merged,* the fifth line has no constitutional anchor.
+* **RED-38, "local Council". `NARROWED`.** A node without a Council and a founding node are for Organic Law (section 8, point 3).
+* **RED-39, Art. 1.8.3 ("adulthood for civic service"). `BLUE_HOLDS`.** With the condition stated in Art. 4.3.2, reading (b) of section 10 holds: Art. 1.8.3 limits differences, it does not forbid an earlier door. Chapter I has 2 words free; none is used.
+* **RED-40, no word left in Chapter IV. Declared.** H1 fills the ceiling.
+
+**Verdict: `NARROWED`; one repair (RED-34).** What keeps the course from becoming a gate lives in Organic Law (RED-35). No new decision opened.
+
+### **15. Short Organic Law Entry** *(`PROPOSED (needs 60%)`; not in the Annex; not read by anyone who works with children)*
+
+**OL-54 — Entering the Draw Before Eighteen** *(would implement Art. 4.3.2 as changed by H1)*
+*Firm lines: protection of the minor among adults (maintainer, 2026-12-22):*
+1. Never alone with an adult of the Council or of the staff: not in a room, not travelling, not in private messages.
+2. The young person may bring a person of their own choice to sessions and on journeys.
+3. The young person has a person of reference outside the Council.
+4. No sessions at night, no overnight stays.
+5. The adults who sit or work with the young person count as role holders under Art. 8.4.4, up to eighteen.
+
+*Firm lines: guarantees kept out of the Constitution:* **awaited from the maintainer** (the message stopped here). *Candidates from section 8 and RED-35, not decided:* no examination, mark or ranking; entry without the course if the node does not offer it in a usable form within the term; a member, not an adult resident, owing no shifts; the young person alone decides, carers can neither impose nor forbid.
+
+**Next action:** the rest of the maintainer's list for OL-54; then a yes on H1 with OL-54. Nothing applied.
 
 ---
 
@@ -5866,7 +5902,7 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 
 *To be defined:*
 * what counts as a sexual act; the direction could be: images, acts online without contact, and making a minor act with others, included;
-* what counts as force or coercion, with a young person;
+* what counts as force or coercion, with a young person; the direction could be: threat, pressure, and taking advantage of one who cannot resist, included *(maintainer 2026-12-22)*;
 * a mistake about the age; the direction could be: it is no excuse;
 * a relationship that began lawfully before a role; the direction could be: the person does not take that role over that young person;
 * the closed list of roles beyond the five;
@@ -5874,7 +5910,31 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 
 **Costs declared:** at sixteen and seventeen, with a much older person and no role, each case is still judged on its facts; three years and one day is a violation, three years is not; "leads their group" has a less sharp edge.
 
-**Next action:** an explicit yes on F3, and with it OL-24 (short entry) and the new ground in OL-22 point 6. The reading by someone who works with children stays owed.
+**Next action:** superseded by section 13.
+
+### **13. Corrections and the Sentence Rewritten Once (F4)** *(maintainer 2026-12-22: "do not merge F3 as it is"; not read by anyone who works with children)*
+**Corrections asked:**
+* (a) the clinician was missing: "raises or cares for" named the one who raises twice; the role decided is the one who treats the young person.
+* (b) gap: the exploitation clause covered only sixteen and seventeen, leaving a person of fifteen with an adult of eighteen, within three years, uncovered; the text in force covers it. Now "a person under eighteen".
+* (c) "Without force, only those aged sixteen or more answer" moves after the role rule, so it plainly governs both.
+* (d) **new decision:** a minimum in the Constitution for what counts as a sexual act, images and acts online included. **The ceiling of Chapter VIII rises from 1,350 to 1,400, by maintainer decision 2026-12-22.**
+* The three firm lines moved into OL-24 by the red team stand, the new ground in OL-22 point 6 included. OL-24 gains the direction on force (section 12).
+
+**F4** *(`[STATUS: SIMULATION_HYPOTHESIS]`; counts by script on the master: 100 words in place of 44; Chapter VIII 1,353 of 1,400; whole 13,819)*
+"A sexual act, images and acts online included, with a person under sixteen (16) is somatic violation whatever they said: always under fourteen (14); from fourteen, unless the two are at most three years apart and no force is used. Until eighteen (18), it always is for whoever teaches, mentors, raises or treats the young person or leads their group, roles Organic Law may add to, never cut. Without force, only those aged sixteen or more answer. So is an adult's act exploiting the immaturity or dependence of a person under eighteen. Lowering these ages needs Article 4.5.5's two votes."
+
+### **14. Red Team on F4** *(2026-12-22; one pass; reasoning on text only; not read by anyone who works with children)*
+* **RED-22, the act emptied from below. Closed.** Images and acts online are in the Constitution; Organic Law may define more, never less. D-49.10 answered for the act.
+* **RED-30, the protected person's own images. `BLUE_HOLDS`.** "Only those aged sixteen or more answer", and OL-24 point 1: the rule is never a ground to question, record or sanction the protected person.
+* **RED-31, a role holder under sixteen. `BLUE_HOLDS` by design.** A group leader of fifteen with a member of thirteen, without force, receives care, not a tribunal (section 8). With force, the act answers (OL-29 point 4).
+* **RED-32, the exploitation clause. `BLUE_HOLDS`.** An adult of eighteen with a person of fifteen within three years is covered again when the act exploits immaturity or dependence. *Still declared (RED-25):* a person of seventeen who exploits one of sixteen falls only under the three-year rule.
+* **RED-33, who "raises" the young person. `NARROWED`.** Without "cares for", a care worker in a residence, a childminder or a nurse may sit outside the five words. Organic Law may add them and never cut one; the closed list (OL-24, to be defined) must name them.
+* **RED-34, "images". `NARROWED`.** The minimum does not say whether making, keeping or sending counts; Organic Law defines it above the minimum.
+* **RED-35, two rules on Organic Law in one point (RED-21). Unchanged; declared.**
+
+**Verdict: `BLUE_HOLDS` on the four corrections; `NARROWED` on two edges left to the closed list and the definition.** No power left without written limits. No new decision opened.
+
+**Next action:** an explicit yes on F4, and with it OL-24 (short entry, with the direction on force) and the new ground in OL-22 point 6. The reading by someone who works with children stays owed.
 
 ---
 
