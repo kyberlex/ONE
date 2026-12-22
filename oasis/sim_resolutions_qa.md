@@ -4386,6 +4386,77 @@ The Statutes are outside the Constitution's ceilings. Two sentences would enter 
 
 **Closed 2026-12-15** by Claude on maintainer delegation; decisions in oasis/decisions_2026-12-15/E_frame_foundation.md; text merged into the master.
 
+### **6. Change of Direction: Patents and Licences in the Transition** *(maintainer, 2026-12-22; replaces D-42.8 of 2026-11-20 and takes the alternative set aside then, a stated derogation for the transition; master, Annex, Statutes and roadmap unchanged)*
+* **Inside O.N.E.:** no patents, ever; use stays free for everyone.
+* **Outside, while the transition lasts and money is needed to pay and buy:** the Foundation may patent, license and sell patents, copyrights and goods.
+* **End:** when money is no longer needed.
+* **Rule applied (board, rule 12 on cases of the transition, 2026-12-21):** a limit that O.N.E. itself puts on a right of Chapter I for the transition is written in the Constitution with an expiry.
+* **Not applied:** the sentence proposed for roadmap line 75 and Statutes Part C ("never a patent, never exclusively"). Both stay as they are, marked "to align after validation and the lawyer's reading".
+
+### **7. Candidates** *(`[STATUS: SIMULATION_HYPOTHESIS]`; principle only; counts by script on the master: Chapter I 1,870 of 1,900, Chapter IX 1,072, whole 13,735)*
+The canon never names the Foundation; it speaks of "asset-locked trusts" (Art. 9.2.1). The candidates use that term.
+
+| | Where | Sentence | Words | Chapter |
+|---|---|---|---|---|
+| **T1** *(proposed)* | Art. 1.5.2, before the last sentence | "Until money is no longer needed, an asset-locked trust of the commons may patent, license and sell outside O.N.E., with no private share; inside, use stays free." | 27 | I: 1,897 of 1,900 |
+| **T2** | Art. 9.3, new point 4 | "While money is still needed outside O.N.E., an asset-locked trust of the commons may patent, license and sell works, designs and goods to outsiders, with no private share; use inside stays free. This prevails over Article 1.5.2 and lapses at the end of the transition." | 46 | IX: 1,118 (its ceiling of 1,000 is already passed: 1,072) |
+
+* *Not kept:* T1 with "and never beyond the end of the transition" (35 words, Chapter I 1,905, over the ceiling).
+* *T1 against T2.* T1 sits beside the right it limits, in Chapter I, which prevails over every other chapter (Art. 1.7); a limit written in Chapter IX would have to claim to prevail over Chapter I, which Art. 1.7 does not allow. T2 also needs words that Chapter IX does not have. **Proposed: T1.**
+
+### **8. Red Team** *(2026-12-22; one pass; reasoning on text only; no lawyer has read it)*
+* **RED-40, the end that never comes. `NARROWED`.** "Until money is no longer needed" has no one who says when. Whoever holds the revenue has a reason never to say it. *Guard, in Organic Law as a firm line (a limit on a power):* the end is certified by a panel drawn from outside, never by the trust; anyone may ask for it under Art. 4.6. *Cost declared:* the trigger is a judgment, not a date.
+* **RED-41, whose work is patented. `RED_WINS` without a rule; repaired in Organic Law.** T1 lets the trust patent, but says nothing of the author. A trust that patents what a member made, without the member, has a power over that person's work (Art. 1.5.2: in life only the author releases a work). *Guard, firm line:* only work whose author assigned that right to the trust.
+* **RED-42, essential goods. `RED_WINS` on coherence; opens a decision.** Art. 9.2.3 declares corporate patents on essential medicines, renewable-energy schematics and mechanical tools "public usufruct", and Art. 1.5.1 voids devices that "extract monopoly rents from human necessity". A trust of the commons that patents a medicine and charges outsiders does what the canon forbids to corporations. This breaks a principle already in the canon, so it is put to the maintainer (D-42.12). If excluded, the exclusion can sit in Organic Law: it narrows a derogation and widens a liberty.
+* **RED-43, the project invariant. Declared.** The first Class-0 invariant of the project rules out paywalls and consultancies. Licensing and selling outside is a stated exception for the transition; the operating rules of the project should say so when the Constitution does.
+* **RED-44, private gain by the back door. `NARROWED`.** "No private share" is in the sentence; the External Trade Interface rules (Art. 9.3.3, twenty-four-hour conversion) already bind revenue. *Cost declared:* salaries paid by the Foundation to outside staff are not a "share" but are private income.
+* **RED-45, patents reach inside. `NARROWED`.** A patent is territorial: one granted in a state covers nodes in that state too. *Guard:* the trust never enforces a patent against a node, a member or anyone using it inside O.N.E.; firm line in Organic Law.
+* **RED-46, prior publication. Open, feasibility.** Art. 3.3.3 publishes toolpaths at once, and published work cannot be patented. Filing first and publishing after is one route; it delays publication. Left to the feasibility check, no direction.
+* **RED-47, after the Genesis Lock.** Adding the limit now is possible; after the lock it could be removed (an expansion of a right) but never added. Before the lock or never.
+* **RED-48, a 60% majority widens the derogation. `BLUE_HOLDS`.** The derogation is in Chapter I; Organic Law can narrow it, never widen it.
+
+**Verdict: `NARROWED`; T1 holds with three firm lines in Organic Law** (the end certified from outside, only assigned work, never enforced inside) and one decision opened by RED-42 (essential goods).
+
+### **9. Short Organic Law Entry** *(under the working rule on Organic Law; `PROPOSED (needs 60%)`; **not in the Annex until an explicit yes**; no lawyer has read it)*
+
+**OL-53 — Patents and Licences in the Transition** *(would implement Art. 1.5.2 as changed by T1)*
+1. Inside O.N.E. use is free.
+2. No person and no node receives a private share.
+3. Only work whose author assigned that right to the trust is patented or licensed. *(RED-41)*
+4. A patent is never enforced against a node, a member or anyone using the work inside O.N.E. *(RED-45)*
+5. The end of the derogation is certified by a panel drawn from outside, never by the trust; anyone may ask for it under Art. 4.6. *(RED-40)*
+
+*To be defined (the feasibility is still to be validated; no direction decided):*
+* how to patent what nodes publish at once; filing first and publishing after is one hypothesis; an internal network is another hypothesis to examine, not a direction;
+* the costs of filing and of defence;
+* the Foundation's tax exemption with licences as income;
+* what can still be sold of works already under an open licence;
+* whether essential goods (Art. 9.2.3) are excluded (D-42.12).
+
+A lawyer reads it before any text in the Statutes.
+
+**Costs declared:** Chapter I is no longer without exceptions; filing and defending patents costs money.
+
+### **10. Where the Repo Says the Opposite Today** *(listed, nothing changed)*
+* **Master, Art. 3.3.3:** "Execution-Equals-Publication": every toolpath run on communal machinery is published at once, which destroys the novelty a patent needs (RED-46).
+* **Master, Art. 1.5.2** (until T1): discoveries and designs are "exempt from patents, intellectual property claims and proprietary restrictions", without exception.
+* **Master, Arts. 9.2.3 and 1.5.1:** patents on essential goods are public usufruct; monopoly rents on necessity are void (RED-42).
+* **Statutes Art. 2 para. 2, letters f and g:** the Foundation may grant other licence terms only beside the free licence, which stays available to all and is never restricted, and only for works whose author assigned that right; nothing about patents. A patent excludes others, so it restricts what the free licence allows.
+* **Statutes Part C, section 5:** all works and designs of affiliated nodes are released under free licences (CC0, CC BY-SA, AGPL-3.0, CERN-OHL, Open Usufruct); other terms "never restrict the open licence". Works already under them cannot be closed again.
+* **Statutes Part C** ("licenses IP to legacy commercial corporations") and **roadmap line 75** ("exclusive legal monopoly to patent ..."): these agree with the new direction in substance; they stay as they are until validation.
+* **OL-45 (the law of the place) and the draft OL-50 point 7 (transition):** members publish their works under a free licence that requires the same licence for adapted versions.
+* **SIM-QA-44 (copyright docket):** RED-54 and section 26 describe works as never published for gain; D-44.21's reason ("works cannot be published for gain") no longer holds without qualification outside O.N.E.
+* **Portal card "Copyright & patents?"** (English source, applied 2026-12-22): "None, once O.N.E. exists ... today the law where you live still applies"; it says nothing of patents held by the Foundation outside.
+* **Project rules (CLAUDE.md, private):** Class-0 invariant 1, "No tokens, crypto, donations, paywalls, consultancies, ads" (RED-43).
+* **SIM-QA-42 itself:** RED-13 and D-42.8 (section 5) describe the opposite decision.
+
+### **11. Decisions Owed**
+* **D-42.12** *(project)*: essential medicines, renewable-energy schematics and mechanical tools (Art. 9.2.3): never patented by the trust, or not excluded (RED-42).
+* **T1:** an explicit yes to the exact text.
+* **OL-53:** a yes before the Annex.
+
+**Next action:** a yes on T1; then D-42.12; then OL-53. A lawyer reads before any text in the Statutes. Nothing applied.
+
 ---
 
 ## **SIM-QA-43: Adults Who Cannot Decide**
