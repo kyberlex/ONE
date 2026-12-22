@@ -417,9 +417,22 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 2. A decision under Art. 5.4.4 against the carers' wish rests only on harm to the child's body or grave neglect of the child's Tier 1 needs. Beliefs, way of life and a lawful choice of education are never grounds. An Advocate drawn by lot stands for the child, the aim is return, and the panel reviews every thirty (30) days (`PROVISIONAL`).
 3. The panel may authorise a treatment needed to save a child's life or prevent grave irreversible harm when carers refuse it. Vaccination is never such a case. A young person able to understand the decision who refuses it is treated as an adult under Art. 1.2.6.
 4. Ages of autonomy, as presumptions that a young person who shows understanding may pass earlier: confidential sexual-health care and contraception from fourteen (14); own medical decisions, choice of teacher and leaving a fellowship from sixteen (16). Age of responsibility under Art. 8.4.7: fourteen (14). All `PROVISIONAL`.
-5. No child is assigned to a teacher and no enrolment is compelled. Carers choose with the child, and the young person chooses from the age of point 4. No one blocks a child's own access to the commons' education.
+5. **Children and school** *(replaced 2026-12-22 on explicit maintainer yes; source: SIM-QA-47, docket section 19; not read by a specialist)*
+   1. No child is assigned to a teacher. No enrolment is compelled, save under Art. 5.3.5.
+   2. Where a child and their carers disagree about the common school, the child prevails; mediation is offered to the family. No one blocks a child's own access to the commons' education. *(To be confirmed after the child-protection reading.)*
+   3. **Limits:** nothing under this point takes place inside the dwelling; a child is never asked about beliefs or family; disability and illness are never a ground; no force and no removal from home (Art. 5.3.5).
+   4. What a child discloses is heard and never questioned, and goes only to the panel of Art. 5.4.4.
+
+   *To be defined:*
+   * the meeting; the direction could be at seven, ten and thirteen, on the day of the yearly course, with the same two persons, within sight of a person the child trusts *(one yearly contact and one pair of persons: to be confirmed after the child-protection reading)*;
+   * who the two persons are; the direction (decided 2026-12-22): drawn by lot among those who work with children by trade (teachers and paediatricians, as examples) and have completed a preparation course; from another node, outside the child's family and association; changed every year;
+   * teaching offered where the child lives before any obligation; the direction could be one year;
+   * what follows a disclosure; the direction could be: the practice is taught in the preparation course, not written in law, and the panel of Art. 5.4.4 decides when the carers are told;
+   * whether refusing school can ever count as neglect; the direction could be: on its own, never (proposed, not discussed; point 2 already allows a measure only for harm to the body or grave neglect of Tier 1 needs).
 6. No measure against a carer lowers a child's conditions. Apprenticeship under Art. 5.3.2: at most fifteen (15) hours a week under sixteen and twenty-five (25) from sixteen to seventeen, no hazardous task under eighteen (`PROVISIONAL`), never counted as a shift.
 7. "Medical need" in Art. 1.7.3 is certified by two clinicians not involved in the care and confirmed by a panel drawn from outside the node. Appearance, social conformity and the carers' tradition are never medical need. This applies to the surgery of infants born with intersex traits.
+
+*To be defined:* keeping from roles with children a person found responsible by a tribunal for harm to a child. The direction could be: children are protected from such a person in every role with children. Open: for ever, or until a panel from outside lifts it.
 
 ---
 
@@ -642,3 +655,17 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 2. A balance holds at most [forty (40) hours]; hours above it are not credited.
 3. Each hour is certified by the roster and countersigned by a fellow worker on the same shift (OL-48 point 4).
 4. Each node debits the absence of its own member when travelling. Scarce places cannot be transferred and return to the lot when unused.
+
+---
+
+### **OL-51 — Schools and Universities** *(implements Arts. 5.3.4 and 5.3.5; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes; source: SIM-QA-47, docket section 19; bracketed figures `PROVISIONAL — UNVERIFIED`; not read by a specialist)*
+1. A school is run by its node or a group of nodes; a university by any group of nodes. Every bioregion guarantees that at least one university exists, its own or shared with a neighbour.
+2. Schools and universities are free of charge at every age. Where applicants exceed places, places go by public lot; never by a ranking test.
+3. The core subjects take at most [half] of school time. Beyond them, no body sets what a teacher teaches or what a researcher studies, within Arts. 5.3.1 and 1.4.3.
+4. A diploma is never required for any function (Art. 4.4.6).
+5. No child is examined in the yearly course of Art. 5.3.5.
+
+*To be defined:*
+* the core subjects; the direction could be the thirteen titles of SIM-QA-47, docket section 16, sub-point 2;
+* the rotational shifts of a full-time student; the direction could be half the obligation, for up to five years;
+* the yearly course of Art. 5.3.5; the direction could be from seven to seventeen, six hours a year, given by the two persons of OL-29 point 5. *(Figures to be confirmed after the child-protection reading.)*

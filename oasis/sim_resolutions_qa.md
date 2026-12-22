@@ -5263,7 +5263,9 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 
 **Verdict: `BLUE_HOLDS` after three repairs that follow the working rule itself** (RED-33 to RED-35: three limits of power moved from "to be defined" into the firm lines). No new decision opened. *Cost declared:* the Annex looks less complete.
 
-**Next action:** an explicit yes for each short entry before it enters the Annex; the readings by an educator, a child-protection specialist and a disability-rights reader, which may change the figures, the single contact and the child who prevails.
+**Entered in the Annex 2026-12-22 on explicit maintainer yes**, as written above, with the three lines of RED-33 to RED-35 among the firm lines. The same day a line was added at the end of OL-29 on the maintainer's instruction: "To be defined: keeping from roles with children a person found responsible by a tribunal for harm to a child. The direction could be: children are protected from such a person in every role with children. Open: for ever, or until a panel from outside lifts it." (Found responsible by a tribunal: never for a suspicion or a rumour.)
+
+**Next action:** the readings by an educator, a child-protection specialist and a disability-rights reader, which may change the figures, the single contact and the child who prevails.
 
 ---
 
