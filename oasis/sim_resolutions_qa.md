@@ -5756,7 +5756,12 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 
 **Verdict: `NARROWED`; two repairs under the working rule** (points 3 and 12). One decided item not carried (kin, RED-46). No new decision opened.
 
-**Next action:** an explicit yes on OL-54 before the Annex. Nothing pushed.
+### **19. OL-54 Entered** *(2026-12-22)*
+* **Entered in the Annex on explicit maintainer yes,** as in section 17, with points 3, 11 and 12 changed by the red team and two additions by the maintainer:
+  * firm line 13 (decision of 2026-12-21, D-48.14): a person who raises the young person and the young person drawn for the same Council: whoever is drawn second does not sit, waits and keeps the place, which opens when the other's mandate ends (RED-46 closed);
+  * direction for the person of reference: chosen by the young person among those who work with children by trade and have completed the preparation course, as in OL-29 point 5 (RED-41 closed in direction).
+
+**Next action:** the reading by someone who works with children, an educator and a disability-rights reader; then the "to be defined" list. Nothing pushed, nothing regenerated.
 
 ---
 

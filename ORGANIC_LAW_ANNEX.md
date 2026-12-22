@@ -742,3 +742,33 @@ The mark "private" may be shown beside a work; it blocks nothing.
 8. The end of the derogation is certified by a panel drawn from outside, never by those who receive the income; anyone may ask for it under Art. 4.6.
 
 *To be defined (feasibility still to be validated; no direction decided):* filing first and publishing after; the costs of filing and of defence; the Foundation's tax exemption with licences as income; works already under an open licence. A lawyer reads before any text in the Statutes.
+
+---
+
+### **OL-54 — Entering the Draw Before Eighteen** *(implements Art. 4.3.2; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes; source: SIM-QA-48, docket sections 12 to 19; **not read by anyone who works with children**; no lawyer has read it)*
+*Protection of the minor among adults:*
+1. Never alone with an adult of the Council or of the staff: not in a room, not travelling, not in private messages.
+2. The young person may bring a person of their own choice to sessions and on journeys.
+3. The young person has a person of reference outside the Council, who counts as a role holder under Art. 8.4.4 up to eighteen.
+4. No sessions at night, no overnight stays.
+5. The adults who sit or work with the young person count as role holders under Art. 8.4.4, up to eighteen.
+
+*Guarantees:*
+6. Whoever asked for the course and does not receive it in a usable form within the term enters the local draw anyway, unless they withdraw.
+7. The young person is not counted as an adult resident and owes no shifts.
+8. It is only a right: refusal and exit without a reason and without consequence.
+9. Only Councils of fifteen.
+10. The young person alone decides. Whoever raises them is told of the seat, its hours and places, never of a refusal nor of the reason for an exit, and can neither impose nor forbid.
+11. The course is finished by presence: no examination, mark or ranking; nothing is asked or noted, except that it was finished.
+12. A complaint of pressure or obstruction goes first to a drawn jury, which speaks with both and judges facts only, never the young person's readiness; the tribunal only for repetition or violence.
+13. If a person who raises the young person and the young person are drawn for the same Council, whoever is drawn second does not sit; they wait and keep the place, which opens when the other's mandate ends.
+
+*To be defined:*
+* the outline of the course; the direction could be: one outline in Organic Law, one text per bioregion approved at 75%, which expires, with a dissenting text beside it; a short module of its own, offered on request;
+* the term to offer it; the direction could be: counted from the request; the failure counts against the node;
+* nodes without a Council; the direction could be: the Council of the nearest larger node; in a founding node, none;
+* pressure from whoever raises the young person, beyond point 12;
+* the hiatus after service; the direction could be: counted on the time really served; a person who turns eighteen in a mandate keeps the seat and counts as an adult from that day;
+* who the person of reference is; the direction could be: chosen by the young person among those who work with children by trade and have completed the preparation course (as in OL-29 point 5).
+
+*Costs declared:* a Council with a minor works under more constraints; a 60% majority could remove the guarantee on the missing course.
