@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:27:01.483160",
+  "generated_at": "2026-12-22T03:03:11.186824",
   "total_ui_keys": 480,
   "languages": [
     {
@@ -473,12 +473,12 @@
   },
   "novel_stats": {
     "en": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -488,12 +488,12 @@
       }
     },
     "it": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -503,12 +503,12 @@
       }
     },
     "fr": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -518,12 +518,12 @@
       }
     },
     "de": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -533,12 +533,12 @@
       }
     },
     "es": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -548,12 +548,12 @@
       }
     },
     "pt": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -563,12 +563,12 @@
       }
     },
     "zh": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -578,12 +578,12 @@
       }
     },
     "ja": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -593,12 +593,12 @@
       }
     },
     "ko": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -608,12 +608,12 @@
       }
     },
     "hi": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -623,12 +623,12 @@
       }
     },
     "ar": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -638,12 +638,12 @@
       }
     },
     "ru": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -653,12 +653,12 @@
       }
     },
     "id": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -668,12 +668,12 @@
       }
     },
     "tr": {
-      "completed": 284,
+      "completed": 285,
       "target": 284,
-      "remaining": 0,
-      "pct": 100.0,
+      "remaining": -1,
+      "pct": 100.4,
       "volumes": {
-        "const": 10,
+        "const": 11,
         "vol0": 24,
         "vol1": 50,
         "vol2": 50,
@@ -4777,7 +4777,7 @@
     {
       "key": "front.q4_a",
       "section": "front",
-      "en_val": "None. Discoveries, genetics, software, designs, books, music and films belong to everyone: free to copy and adapt, always crediting the author. Unpublished work is published only with its author's consent.",
+      "en_val": "None, once O.N.E. exists. Discoveries, genetics, software, designs, books, music and films will belong to everyone: free to copy and adapt, always crediting the author. While authors live, only they decide when an unpublished work comes out; after their death anyone may publish it. A person's image, voice and personal data are never included. This is where we want to arrive, not a permission: today the law where you live still applies.",
       "statuses": {
         "en": "CANONICAL",
         "it": "TRANSLATED",

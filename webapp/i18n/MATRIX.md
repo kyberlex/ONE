@@ -1,6 +1,6 @@
 # 🌐 O.N.E. Master Internationalization (i18n) & Translation Matrix
 
-> **Last Audit Generated:** `2026-12-18 17:27:01`  
+> **Last Audit Generated:** `2026-12-22 03:03:11`  
 > **Canon:** English (`en`) is the immutable master source of truth.  
 > **Coverage Model:** Reflects the **100% REAL current state** across UI Shell, Content Datasets, E-Books, and Novel Chapters.
 
@@ -43,18 +43,18 @@
 
 ## 3. Novel Volumes & Chapters Translation Breakdown (274 Chapters + Constitution)
 
-> **Canon Architecture:** 1 Master Constitution (10 statutory parts) + 6 Volumes (Vol 0 has 24 chapters; Vols 1–5 have 50 chapters each) = **284 chapters per language** (3,976 total across 14 languages).
+> **Canon Architecture:** 1 Master Constitution (11 chapters) + 6 Volumes (Vol 0 has 24 chapters; Vols 1–5 have 50 chapters each) = **285 chapters per language** (3,990 total across 14 languages).
 
 | Volume / Section | Target | 🇬🇧 `en` | 🇮🇹 `it` | 🇫🇷 `fr` | 🇩🇪 `de` | 🇪🇸 `es` | 🇵🇹 `pt` | 🇨🇳 `zh` | 🇯🇵 `ja` | 🇰🇷 `ko` | 🇮🇳 `hi` | 🇸🇦 `ar` | 🇷🇺 `ru` | 🇮🇩 `id` | 🇹🇷 `tr` |
 |:---|:---:| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Constitution (10 Parts)** | 10 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Constitution (11 Chapters)** | 11 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Volume 0: Genesis (24 Ch)** | 24 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Volume 1: Ground Zero (50 Ch)** | 50 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Volume 2: Transalpine Corridor (50 Ch)** | 50 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Volume 3: Forest of Shadows (50 Ch)** | 50 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Volume 4: Maritime Trench (50 Ch)** | 50 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | **Volume 5: Geneva Conclave (50 Ch)** | 50 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **TOTAL CHAPTERS COMPLETED** | **284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** | **284/284** |
+| **TOTAL CHAPTERS COMPLETED** | **285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** | **285/285** |
 
 ---
 
@@ -65,21 +65,21 @@
 
 | Flag | Code | Language | Completed | Remaining | Estimated Cost | Est. Duration | Schedule Window | Status |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|:---|:---|
-| 🇬🇧 | `en` | **English** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇮🇹 | `it` | **Italiano** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇫🇷 | `fr` | **Français** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇩🇪 | `de` | **Deutsch** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇪🇸 | `es` | **Español** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇵🇹 | `pt` | **Português** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇨🇳 | `zh` | **中文** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇯🇵 | `ja` | **日本語** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇰🇷 | `ko` | **한국어** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇮🇳 | `hi` | **हिन्दी** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇸🇦 | `ar` | **العربية** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇷🇺 | `ru` | **Русский** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇮🇩 | `id` | **Bahasa Indonesia** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🇹🇷 | `tr` | **Türkçe** | 284/284 | 0 cap | 0.00 CHF | 0h | Archived | 🟢 Completed |
-| 🌐 | `ALL` | **TOTAL REMAINING CATALOG** | **3976/3976** | **0 cap** | **0.00 CHF** | **0.0h (0.0 nights)** | **01:00 – 07:00 Window** | **28.67 CHF Prepay Covers 100%** |
+| 🇬🇧 | `en` | **English** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇮🇹 | `it` | **Italiano** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇫🇷 | `fr` | **Français** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇩🇪 | `de` | **Deutsch** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued (Priority 2) |
+| 🇪🇸 | `es` | **Español** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇵🇹 | `pt` | **Português** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇨🇳 | `zh` | **中文** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇯🇵 | `ja` | **日本語** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇰🇷 | `ko` | **한국어** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇮🇳 | `hi` | **हिन्दी** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇸🇦 | `ar` | **العربية** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇷🇺 | `ru` | **Русский** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00 AM | ⚡ In Progress (Priority 1) |
+| 🇮🇩 | `id` | **Bahasa Indonesia** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🇹🇷 | `tr` | **Türkçe** | 285/284 | -1 cap | -0.00 CHF | -0.0h | Tonight 01:00–07:00 | ⏳ Queued |
+| 🌐 | `ALL` | **TOTAL REMAINING CATALOG** | **3990/3976** | **-14 cap** | **-0.02 CHF** | **-0.0h (-0.0 nights)** | **01:00 – 07:00 Window** | **28.67 CHF Prepay Covers 100%** |
 
 ---
 
@@ -87,7 +87,7 @@
 
 | Dataset | Target Units | Fully Translated Languages | Fallback to English Languages | Notes |
 |:---|:---:|:---|:---|:---|
-| **Constitution Articles** (`constitution_<lang>.json`) | 60 Articles | `en`, `it`, `fr`, `de`, `es`, `pt`, `zh`, `ja`, `ko`, `hi`, `ar`, `ru`, `id`, `tr` |  | High-stakes legal text, fully synchronized for 6 languages |
+| **Constitution Articles** (`constitution_<lang>.json`) | 70 Articles | `en`, `it`, `fr`, `de`, `es`, `pt`, `zh`, `ja`, `ko`, `hi`, `ar`, `ru`, `id`, `tr` |  | High-stakes legal text, fully synchronized for 6 languages |
 | **Challenge Q&A Scenarios** (`epistemic_qa_<lang>.json`) | 315 Scenarios | `en`, `it`, `fr`, `de`, `es`, `pt`, `zh`, `ja`, `ko`, `hi`, `ar`, `ru`, `id`, `tr` |  | Adversarial simulation scenarios & proofs |
 
 ---
