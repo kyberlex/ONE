@@ -4455,7 +4455,14 @@ A lawyer reads it before any text in the Statutes.
 * **T1:** an explicit yes to the exact text.
 * **OL-53:** a yes before the Annex.
 
-**Next action:** a yes on T1; then D-42.12; then OL-53. A lawyer reads before any text in the Statutes. Nothing applied.
+### **12. Maintainer Answer 2026-12-22** *(T1 not merged; OL-53 not in the Annex)*
+* T1 is **not merged** and OL-53 does **not** enter the Annex. Three points are decided in chat first; then the maintainer returns with the direction and the sentence is written once:
+  1. essential goods: Arts. 9.2.3 and 1.5.1 against a trust that patents an essential medicine or tool (D-42.12);
+  2. "sell" with no object, against Art. 9.2.1 (commons assets in asset-locked trusts, insulated from sale);
+  3. the first project invariant (non-commercial purity) against selling licences and support (RED-43).
+* The three firm lines added by the red team (the end certified by a panel from outside; only what the author assigned; never a patent enforced against a node or a member) are accepted **as direction**.
+
+**Next action:** the maintainer's direction on the three points; then one sentence for Art. 1.5.2, written once. A lawyer reads before any text in the Statutes. Nothing applied.
 
 ---
 
@@ -4854,7 +4861,41 @@ A lawyer reads it before any text in the Statutes.
 * *Now:* "None. Discoveries, genetics, software, designs, books, music and films belong to everyone: free to copy and adapt, always crediting the author. Unpublished work is published only with its author's consent."
 * *Proposed:* "None, once O.N.E. exists. Discoveries, genetics, software, designs, books, music and films will belong to everyone: free to copy and adapt, always crediting the author. While authors live, only they decide when an unpublished work comes out; after their death anyone may publish it. A person's image, voice and personal data are never included. This is where we want to arrive, not a permission: today the law where you live still applies."
 
-**Next action:** a yes on the portal card; a yes per Organic Law draft. No push, no new editions and no upload until the maintainer says so.
+### **27. Short Entries After the Closure** *(2026-12-22; under the working rule on Organic Law)*
+* **OL-35 point 12 and OL-36 point 11** (false attribution), as written in section 10: **entered in the Annex 2026-12-22 on explicit maintainer yes.** They limit a power of the tribunal (what the act is; correction the only remedy).
+* **Portal card:** applied to the English source 2026-12-22 on explicit yes.
+
+**OL-50 — Works** *(short entry; replaces the draft of section 10, which stays as material; `PROPOSED (needs 60%)`; **not in the Annex until an explicit yes**; no lawyer has read it)*
+1. A work is published when its author, or another with the author's consent, makes it available to all. Showing it to chosen persons is not publication; nor is a leak.
+2. The author's name is the one the author chose: a name, a pseudonym or no name.
+3. No technical lock prevents copying a published work.
+4. The "no" of a person named in a work covers only their personal data, image and voice; never public acts, nor an account of what was done to the author.
+5. What comes out after the author's death is marked "not released by its author".
+6. For a minor or an adult who could not decide, whoever already decides for them (Arts. 1.2.6, 1.7.3) decides as the person would have wished, and never against a child's own wish. *(RED-60)*
+7. Consent given at a booking of common means counts as release only with notice in plain words at each booking, recorded, and only for means booked for that project, never for Tier 1, Tier 2 or a dwelling. *(RED-61)*
+8. Each renewal of the time for which a dangerous method is withheld needs new public reasons. *(RED-62)*
+
+*To be defined:*
+* who decides for minors and adults who could not decide; the direction could be: whoever already decides for them (point 6 holds the limits);
+* consent given at a booking of common means as publication; the direction could be: it counts as release (point 7 holds the limits);
+* how long the data of a dead person remain personal data;
+* credits for many authors, and what counts as a changed version;
+* the dangerous method: the length of the term (point 8 holds renewal);
+* the transition (archive, licences, disputed works): together with the feasibility check on patents (SIM-QA-42).
+
+*Fallen, superseded by the sentence now in Art. 1.5.2:* the twenty-five years after death and the author's written wish. The mark "private" may be shown beside the work; it blocks nothing.
+
+### **28. Red Team on OL-50** *(2026-12-22; one question: does a "to be defined" leave a power without written limits?)*
+* **RED-60, deciding for others. `RED_WINS` as first set out; repaired.** "Whoever already decides for them" gives a person a power over another's work with no limit written. Under the caution of the working rule the limits move into the firm lines: as the person would have wished, never against a child's own wish (D-44.18, RED-51). Point 6.
+* **RED-61, the booking. `RED_WINS` as first set out; repaired.** Consent as the price of access is a power of the commons over an author (RED-21, RED-31, RED-32). The limits found then (notice at each booking, recorded; only means booked for the project; never the baseline) move into the firm lines. Point 7.
+* **RED-62, renewal of the withholding. Repaired.** "New public reasons at each renewal" limits the power to withhold (decided by the maintainer 2026-12-22). Firm line, point 8; the length of the term stays to be defined.
+* **RED-63, data of the dead. `NARROWED`.** No power is created; until it is defined, no one can invoke Art. 7.4.6 for a dead person (cost declared, RED-55).
+* **RED-64, credits and changed versions. `BLUE_HOLDS`.** No power over a person.
+* **RED-65, the transition. `NARROWED`.** Waits for the patents check; until then OL-45 and the law of the place govern (Art. 9.1.5).
+
+**Verdict: `BLUE_HOLDS` after three repairs that follow the working rule itself** (points 6 to 8 moved from "to be defined" into the firm lines). No new decision opened.
+
+**Next action:** a yes on OL-50 before the Annex. No push, no new editions and no upload until the maintainer says so.
 
 ---
 

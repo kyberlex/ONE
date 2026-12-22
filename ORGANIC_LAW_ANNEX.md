@@ -487,6 +487,7 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 9. **Theft:** taking a personal possession of another without consent and keeping it after being asked to return it.
 10. **Following or contacting after a request to stop:** following, watching or contacting a person after that person, or a panel for them, has recorded a request to stop. Contact required by a ruling or by shared care of a child under a panel's arrangement is not the act.
 11. **Threat:** a stated intent to commit physical violence against a person, addressed to that person or to others about them.
+12. **False attribution of authorship:** knowingly presenting as one's own, or as a third person's, what another made or found, and refusing to correct it when asked. An idea, a style, a subject or a method in common is never the act. *(Added 2026-12-22 on explicit maintainer yes; source: SIM-QA-44; no lawyer has read it.)*
 
 ---
 
@@ -501,6 +502,7 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 8. **Weapons:** a ruling orders the weapon given up and dismantled (Art. 9.4.4); refusal leads to the exclusion of Art. 5.2.2 until it is given up. Holding the person is allowed only under Art. 1.2.5.
 9. **Coercive control:** not an act. Protection is offered without a finding of fault, under the rules for protection where there is no offence (SIM-QA-39) and for the dwelling (SIM-QA-36).
 10. **Exclusion from the lot** is never a consequence (Art. 5.2.3).
+11. **False attribution:** the ladder of Art. 8.4. The only remedy is correction: of the name and the notice of change on the copies the person controls, with a public note. No exclusion, removal or distance follows. *(Added 2026-12-22 on explicit maintainer yes; source: SIM-QA-44; no lawyer has read it.)*
 
 ---
 
@@ -657,6 +659,8 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 3. Each hour is certified by the roster and countersigned by a fellow worker on the same shift (OL-48 point 4).
 4. Each node debits the absence of its own member when travelling. Scarce places cannot be transferred and return to the lot when unused.
 
+*To be defined:* a person who serves alone cannot take back hours, because no one replaces them; the direction could be: the community sends a substitute. *(Added 2026-12-22 on explicit maintainer yes; source: SIM-QA-46.)*
+
 ---
 
 ### **OL-51 — Schools and Universities** *(implements Arts. 5.3.4 and 5.3.5; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes; source: SIM-QA-47, docket section 19; bracketed figures `PROVISIONAL — UNVERIFIED`; not read by a specialist)*
@@ -670,3 +674,23 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 * the core subjects; the direction could be the thirteen titles of SIM-QA-47, docket section 16, sub-point 2;
 * the rotational shifts of a full-time student; the direction could be half the obligation, for up to five years;
 * the yearly course of Art. 5.3.5; the direction could be from seven to seventeen, six hours a year, given by the two persons of OL-29 point 5. *(Figures to be confirmed after the child-protection reading.)*
+
+---
+
+### **OL-52 — Prizes** *(implements Art. 3.3.3; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes; source: SIM-QA-46, docket sections 18 and 19; bracketed figures `PROVISIONAL — UNVERIFIED`; not read by a mechanism designer)*
+1. Hours served are repaid in time on later shifts (OL-49) and never count for any prize.
+2. The criteria for service prizes are the same everywhere.
+3. Where no measure exists, a jury drawn by lot from outside the place of the prize decides, new each time; never a standing body.
+4. For service prizes, candidates are put forward by the persons served or by those who worked beside them, never by the candidate.
+5. No level is obliged to give a prize every time.
+6. A civic mandate is never a category (Art. 4.1.3).
+7. The fund is small and fixed: [a figure].
+8. A winner's name is published only with their consent.
+9. A prize won at one level is never a weight in the judgment at the level above.
+
+*To be defined:*
+* the categories of each level; the direction could be service, invention and culture, as examples;
+* the criteria for service prizes; the direction could be: how the person served, in what conditions, what the persons served say; in words, never a score;
+* where the jury for a small node is drawn; the direction could be: from neighbouring nodes;
+* the winner considered at the level above; the direction could be: a right to be considered, with direct candidacy always open;
+* names and records beyond point 8.
