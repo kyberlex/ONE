@@ -326,7 +326,7 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 3. **Entry at birth.** Certified by the person who attended the birth and one witness from outside the household. The row is created without a key.
 4. **Entry by jury.** A panel of [three (3)] drawn from outside the node; the person is present in person; documents are seen in closed session and not kept; only the decision and the fingerprint input are recorded. Admissions are counted per node and published under point 1. Open to everyone (version B, D-29.5).
 5. **Sealed record.** Holds the name as known locally, the date and place of birth, the row, any legal representative, and the reserve copy used to re-link accounts. Encrypted; shares held by [three (3)] custodians drawn from [three (3)] different nodes, threshold [two (2)], plus a share held by the deciding jury. Every opening is logged in public with its date and ground, never its content.
-6. **Grounds to open (closed list).** Death; lost or stolen secret; a challenge of a row (duplicate or invented person); the sample audit of point 10. Never for policing, allocation or research.
+6. **Grounds to open (closed list).** Death; lost or stolen secret; a challenge of a row (duplicate or invented person); the sample audit of point 10; a jury drawn under OL-24 point 4, which learns only "over" or "not over" three years *(added 2026-12-22 on explicit maintainer yes; source: SIM-QA-49)*. Never for policing, allocation or research.
 7. **The young person's secret.** Created at age [fourteen (14)] by the young person alone in a civic booth. Those who raised the child confirm identity before a drawn verifier and never see or hold the secret. The person may re-key at any time on their own request.
 8. **Death.** Certified by a doctor and a witness; a panel of three drawn by lot closes the row.
 9. **Sign of life.** Any civic act in person counts (a vote in a booth, a session, an orientation, a check at a civic point). After [five (5) years] without one, the row is suspended for draws and petitions only, never for anything under Arts. 1.3 or 10.4.3, and restored at the next appearance. A person who cannot travel asks for a home visit by a drawn verifier. A suspended row is closed only under point 8.
@@ -364,11 +364,23 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 
 ---
 
-### **OL-24 — Age of Consent** *(implements Art. 8.4.4; `PROPOSED (needs 60%)`; maintainer decision 2026-11-20; no specialist review)*
-1. The age named in Art. 8.4.4 is fourteen (14).
-2. It may be raised by amendment of this Annex. Art. 8.4.4 bars setting it lower than fourteen.
-3. Above that age, Art. 8.4.4 still treats as somatic violation a sexual act of an adult that exploits the immaturity or dependence of a young person. An adult is a person of eighteen or more.
+### **OL-24 — Age of Consent** *(implements Art. 8.4.4; `PROPOSED (needs 60%)`; replaced 2026-12-22 on explicit maintainer yes, with the sentence of Art. 8.4.4; source: SIM-QA-49, docket sections 9 to 14; **not read by anyone who works with children**; no lawyer has read it)*
+1. The rule is never a ground to question, record or sanction the protected person.
+2. Maturity "shown earlier" (OL-29 point 4) never applies to this age.
+3. Under sixteen, between two persons, there is only care and protection, for both.
+4. Where the gap in age must be measured, a jury drawn by lot opens the sealed record (OL-22 point 6) and answers only "over" or "not over" three years.
+5. These cases begin at the tribunal, never with a face-to-face meeting with the older person.
+6. Care is never refused or conditioned; the young person is told beforehand what stays confidential.
 
+*To be defined:*
+* what counts as a sexual act, above the minimum of Art. 8.4.4; the direction could be: making a minor act with others included, and whether making, keeping or sending images counts;
+* what counts as force or coercion, with a young person; the direction could be: threat, pressure, and taking advantage of one who cannot resist, included;
+* a mistake about the age; the direction could be: it is no excuse;
+* a relationship that began lawfully before a role; the direction could be: the person does not take that role over that young person;
+* the closed list of roles beyond the five of Art. 8.4.4; the direction could be: whoever has the young person in their charge without raising or treating them (staff of a residence, a childminder, a nurse) included;
+* what is reported in care, and to whom (after the reading).
+
+*Costs declared:* at sixteen and seventeen, with a much older person and no role, each case is still judged on its facts; three years and one day is a violation, three years is not; "leads their group" has a less sharp edge.
 ---
 
 ### **OL-25 — Longest Duration of a Restorative Measure** *(implements Art. 1.8.6, not yet merged; `PROPOSED (needs 60%)`; maintainer decision 2026-11-20; no specialist review)*

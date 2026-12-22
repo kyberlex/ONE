@@ -5708,19 +5708,55 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 
 **Verdict: `NARROWED`; one repair (RED-34).** What keeps the course from becoming a gate lives in Organic Law (RED-35). No new decision opened.
 
-### **15. Short Organic Law Entry** *(`PROPOSED (needs 60%)`; not in the Annex; not read by anyone who works with children)*
+### **15. Short Organic Law Entry** *(superseded by section 17; the candidates "not decided" are removed)*
 
-**OL-54 — Entering the Draw Before Eighteen** *(would implement Art. 4.3.2 as changed by H1)*
-*Firm lines: protection of the minor among adults (maintainer, 2026-12-22):*
+### **16. Merge of H1** *(2026-12-22)*
+* **Merged into Art. 4.3.2 of the master on explicit maintainer yes,** after the first sentence of point 2: "From fourteen, a person who has followed the course may choose to enter the draw for their local Council, and leave draw or seat freely." *Counts by script:* 25 words; Chapter IV 2,450 of 2,450; whole 13,847 (with Art. 8.4.4).
+* The fifth protection line now has its anchor: Art. 8.4.4 lets Organic Law add roles (RED-37 closed).
+
+### **17. OL-54, the Full Short Entry** *(`PROPOSED (needs 60%)`; **not in the Annex until an explicit yes**; not read by anyone who works with children; no lawyer has read it)*
+
+**OL-54 — Entering the Draw Before Eighteen** *(implements Art. 4.3.2)*
+*Protection of the minor among adults (maintainer, 2026-12-22):*
 1. Never alone with an adult of the Council or of the staff: not in a room, not travelling, not in private messages.
 2. The young person may bring a person of their own choice to sessions and on journeys.
-3. The young person has a person of reference outside the Council.
+3. The young person has a person of reference outside the Council, who counts as a role holder under Art. 8.4.4 up to eighteen. *(the last clause from RED-41)*
 4. No sessions at night, no overnight stays.
 5. The adults who sit or work with the young person count as role holders under Art. 8.4.4, up to eighteen.
 
-*Firm lines: guarantees kept out of the Constitution:* **awaited from the maintainer** (the message stopped here). *Candidates from section 8 and RED-35, not decided:* no examination, mark or ranking; entry without the course if the node does not offer it in a usable form within the term; a member, not an adult resident, owing no shifts; the young person alone decides, carers can neither impose nor forbid.
+*Guarantees kept out of the Constitution (maintainer, 2026-12-22):*
+6. Whoever asked for the course and does not receive it in a usable form within the term enters the local draw anyway, unless they withdraw.
+7. The young person is not counted as an adult resident and owes no shifts.
 
-**Next action:** the rest of the maintainer's list for OL-54; then a yes on H1 with OL-54. Nothing applied.
+*From the decisions of 2026-12-21:*
+8. It is only a right: refusal and exit without a reason and without consequence.
+9. Only Councils of fifteen.
+10. The young person alone decides. Whoever raises them is told of the seat, its hours and places, never of a refusal nor of the reason for an exit, and can neither impose nor forbid.
+11. The course is finished by presence: no examination, mark or ranking; nothing is asked or noted, except that it was finished.
+12. A complaint of pressure or obstruction goes first to a drawn jury, which speaks with both and judges facts only, never the young person's readiness; the tribunal only for repetition or violence. *(from RED-42)*
+
+*To be defined, with the directions of 2026-12-21:*
+* the outline of the course; the direction could be: one outline in Organic Law, one text per bioregion approved at 75%, which expires, with a dissenting text beside it; a short module of its own, offered on request (D-48.9, D-48.13);
+* the term to offer it; the direction could be: counted from the request; the failure counts against the node (D-48.6, D-48.12);
+* nodes without a Council; the direction could be: the Council of the nearest larger node; in a founding node, none (section 8, point 3);
+* pressure from whoever raises the young person; the direction could be: what is not in point 12 (D-48.15);
+* the hiatus after service; the direction could be: counted on the time really served; who turns eighteen in a mandate keeps the seat and counts as an adult from that day (D-48.16);
+* who the person of reference is (no direction decided).
+
+*Costs declared:* a Council with a minor works under more constraints; a 60% majority could remove the guarantee on the missing course.
+
+### **18. Red Team on OL-54** *(2026-12-22; one pass; one question: does a power remain without written limits? Not read by anyone who works with children)*
+* **RED-41, the person of reference. `RED_WINS` as first set out; repaired.** The person outside the Council hears what the young person does not say elsewhere, and point 5 covers only those who sit or work in the Council. Point 3 now makes them a role holder. *Who chooses them* stays to be defined; the young person's own choice would be the natural direction, but it was not decided.
+* **RED-42, the jury on pressure. `RED_WINS` as first set out; repaired.** A jury that hears a complaint against a parent holds a power over two persons; its limits (speaks with both, facts only, never readiness, tribunal only for repetition or violence; D-48.15) were under "to be defined". They move into the firm lines, point 12, under the working rule.
+* **RED-43, "nothing is noted". `NARROWED`.** Someone must know the course was finished. Point 11 now keeps only that fact.
+* **RED-44, private messages. `NARROWED`.** "Never alone in private messages" means a third person in every thread; for a node of a few dozen it is a burden. Declared cost, inside "more constraints".
+* **RED-45, night and emergency. `NARROWED`.** A Council that must meet at night meets without the young person; an alternate takes the seat for that session. To be written with the term rules; declared.
+* **RED-46, kin on one Council (D-48.14, decided 2026-12-21: whoever is drawn second waits and keeps the place). Not in the entry.** The maintainer's list does not carry it. Left out; recorded for the maintainer's attention, not added.
+* **RED-47, the guarantee at 60%. Declared** (the maintainer's own cost).
+
+**Verdict: `NARROWED`; two repairs under the working rule** (points 3 and 12). One decided item not carried (kin, RED-46). No new decision opened.
+
+**Next action:** an explicit yes on OL-54 before the Annex. Nothing pushed.
 
 ---
 
@@ -5934,7 +5970,15 @@ Swiss Criminal Code (SR 311.0), Arts. 187 and 188, English text on [Fedlex](http
 
 **Verdict: `BLUE_HOLDS` on the four corrections; `NARROWED` on two edges left to the closed list and the definition.** No power left without written limits. No new decision opened.
 
-**Next action:** an explicit yes on F4, and with it OL-24 (short entry, with the direction on force) and the new ground in OL-22 point 6. The reading by someone who works with children stays owed.
+**Next action:** superseded by section 15.
+
+### **15. Merge** *(2026-12-22; not read by anyone who works with children)*
+* **Merged into Art. 8.4.4 of the master on explicit maintainer yes,** F4 with two additions by the maintainer, "for it" and "sexual": "A sexual act, images and acts online included, with a person under sixteen (16) is somatic violation whatever they said: always under fourteen (14); from fourteen, unless the two are at most three years apart and no force is used. Until eighteen (18), it always is for whoever teaches, mentors, raises or treats the young person or leads their group, roles Organic Law may add to, never cut. Without force, only those aged sixteen or more answer for it. So is an adult's sexual act exploiting the immaturity or dependence of a person under eighteen. Lowering these ages needs Article 4.5.5's two votes." *Counts by script:* 103 words; Chapter VIII 1,356 of 1,400.
+* **OL-24 replaced in the Annex** with the short entry of section 12, the direction on force, and a direction for the closed list of roles: whoever has the young person in their charge without raising or treating them (staff of a residence, a childminder, a nurse) (RED-33).
+* **OL-22 point 6 gains the ground** of OL-24 point 4.
+* Translations, web JSON, EPUB and PDF wait for the maintainer's go.
+
+**Next action:** the reading by someone who works with children; then the "to be defined" list of OL-24. Nothing pushed.
 
 ---
 
