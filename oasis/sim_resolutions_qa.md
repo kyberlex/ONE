@@ -4982,6 +4982,8 @@ H1 with the common bounds and the measure by certified hours: **`NARROWED`**. H2
 * **D-46.9:** proposal (b), thanks of the assembly in a small node, with no material extra, beside entry to the bioregion's prizes. *Proposed: yes, only without extras.*
 * **D-46.10:** proposal (c), winners as candidates by right at the level above, as a right to be considered, with open entry beside it. *Proposed: yes, in that form.*
 
+*Under the working rule on Organic Law (board, 2026-12-22) the outline of section 14 is not drafted further; when needed, a short entry holds the firm lines (what a prize never gives, never a standing body, the fund small and fixed) and a list "to be defined".*
+
 **Next action:** D-46.7 to D-46.10, one at a time; a mechanism-design reading before any figure. No text for the master or the Annex without the maintainer's explicit yes.
 
 ---
@@ -5214,7 +5216,54 @@ A 60% majority that removed point a or b could give one doctrine the schools, so
 
 **Correction P-6b** *(applied 2026-12-21 on explicit maintainer yes)*: in Art. 5.3.5 "one never taught it" becomes "a child never taught it". "One" could be read as anyone, adults included; five translations read it so. +1 word: Chapter V 1,113 of 1,150, whole 13,698.
 
-**Next action:** the readings by an educator, a child-protection specialist and a disability-rights reader, which may change D-47.9, D-47.12 and D-47.13 (decided as direction).
+### **19. Short Entries** *(2026-12-22; under the working rule on Organic Law recorded on the board the same day; `PROPOSED (needs 60%)`; **not read by a specialist**: the chat session of 2026-12-21 to 22 was not a specialist reading; not in the Annex until an explicit yes; they replace sections 10 and 16, which stay as material)*
+
+**OL-51 — Schools and Universities** *(would implement Arts. 5.3.4 and 5.3.5; not read by a specialist)*
+1. A school is run by its node or a group of nodes; a university by any group of nodes. Every bioregion guarantees that at least one university exists, its own or shared with a neighbour.
+2. Schools and universities are free of charge at every age. Where applicants exceed places, places go by public lot; never by a ranking test.
+3. The core subjects take at most [half] of school time. Beyond them, no body sets what a teacher teaches or what a researcher studies, within Arts. 5.3.1 and 1.4.3.
+4. A diploma is never required for any function (Art. 4.4.6).
+5. No child is examined in the yearly course of Art. 5.3.5.
+
+*To be defined:*
+* the core subjects; the direction could be the thirteen titles of section 16, sub-point 2;
+* the rotational shifts of a full-time student; the direction could be half the obligation, for up to five years;
+* the yearly course of Art. 5.3.5; the direction could be from seven to seventeen, six hours a year, given by the two persons of OL-29 point 5. *(Figures to be confirmed after the child-protection reading.)*
+
+**OL-29, point 5 — Children and school** *(replaces point 5 now in the Annex; not read by a specialist)*
+1. No child is assigned to a teacher. No enrolment is compelled, save under Art. 5.3.5.
+2. Where a child and their carers disagree about the common school, the child prevails; mediation is offered to the family. No one blocks a child's own access to the commons' education. *(To be confirmed after the child-protection reading.)*
+3. **Limits:** nothing under this point takes place inside the dwelling; a child is never asked about beliefs or family; disability and illness are never a ground; no force and no removal from home (Art. 5.3.5).
+4. What a child discloses is heard and never questioned, and goes only to the panel of Art. 5.4.4.
+
+*To be defined:*
+* the meeting; the direction could be at seven, ten and thirteen, on the day of the yearly course, with the same two persons, within sight of a person the child trusts *(one yearly contact and one pair of persons: to be confirmed after the child-protection reading)*;
+* who the two persons are; the direction (decided 2026-12-22): drawn by lot among those who work with children by trade (teachers and paediatricians, as examples) and have completed a preparation course; from another node, outside the child's family and association; changed every year;
+* teaching offered where the child lives before any obligation; the direction could be one year;
+* what follows a disclosure; the direction could be: the practice is taught in the preparation course, not written in law, and the panel of Art. 5.4.4 decides when the carers are told;
+* whether refusing school can ever count as neglect; the direction could be: on its own, never (proposed, not discussed; point 2 of OL-29 already allows a measure only for harm to the body or grave neglect of Tier 1 needs).
+
+**Corrections made in the same pass** *(against the Annex and the drafts of sections 10 and 16)*
+* "No enrolment is compelled" in the Annex contradicted Art. 5.3.5: now "save under Art. 5.3.5".
+* "Carers choose with the child, and the young person chooses from the age of point 4" is gone where it clashed with "the child prevails".
+* One yearly contact and one pair of persons, for the course and the meeting.
+* The reference to the extra weight in lots (OL-42 point 8, superseded 2026-12-22) and the note "to be reconciled with H3 point f" in the point on freedom of teaching are gone.
+* *Dropped from the drafts, kept as material in sections 10 and 16:* the mandate of schools under OL-40, teachers as a guild counted hour for hour, prerequisites by practical demonstration, distance study, transition under OL-45 point 5, the three kinds of sentence, living together, disputes to rival panels, the closed list of the meeting and its single record, the second meeting within sixty days, mediation every three months, the common room, the sleeping obligation before the common language (already in Art. 5.3.5: "Once the common language is chosen"). None of these is lost as a decision; each comes back when needed.
+
+**Decision recorded 2026-12-22 (maintainer):** the two persons are no longer drawn from everyone: they are drawn among those who work with children by trade and completed a preparation course, from another node, outside family and association, changed every year. *Cost declared:* a trade enters the life of families.
+
+### **20. Red Team on the Short Entries** *(2026-12-22; one question: does a "to be defined" leave a power without written limits?)*
+* **RED-33, the core takes all school time. `RED_WINS` as first set out; repaired.** In the maintainer's text the share of the core ("at most half") was under "to be defined". Whoever sets the core has a power over every teacher, and without a written share "beyond the core, no body decides" could be emptied. Under the caution of the working rule the share is a limit of a power over persons, so it moved into the firm lines (OL-51 point 3), with the figure in brackets.
+* **RED-34, what a disclosure becomes. `RED_WINS` as first set out; repaired.** "Heard, never questioned, passed only to the panel" limits what the two persons may do with what a child says. Left under "to be defined" it could be changed into questioning or reporting to others. It moved into the firm lines (OL-29 point 5, sub-point 4). What stays to be defined is practice and timing, which give no new power.
+* **RED-35, the examination. Repaired.** "No examination" limits the duty of Art. 5.3.5 and moved into the firm lines (OL-51 point 5). The length of the course is bounded by "short" in Art. 5.3.5; the figure stays to be defined.
+* **RED-36, neglect. `BLUE_HOLDS`.** The power of the panel of Art. 5.4.4 is already bounded by OL-29 point 2 (only harm to the body or grave neglect of Tier 1 needs; a lawful choice of education never a ground). The open question only narrows it further.
+* **RED-37, the two persons. `NARROWED`.** Their power over the child is bounded by sub-points 3 and 4, firm; who they are is to be defined with a decided direction. *Cost declared:* until Organic Law defines the preparation course, its content is open.
+* **RED-38, the obligation before teaching is offered. `NARROWED`.** The year of teaching offered is to be defined; the limits of the obligation (no force, no removal) are in Art. 5.3.5. *Cost declared:* without the figure, how long the offer lasts is open.
+* **RED-39, shifts of students. `BLUE_HOLDS`.** A reduction of a duty, not a power over anyone.
+
+**Verdict: `BLUE_HOLDS` after three repairs that follow the working rule itself** (RED-33 to RED-35: three limits of power moved from "to be defined" into the firm lines). No new decision opened. *Cost declared:* the Annex looks less complete.
+
+**Next action:** an explicit yes for each short entry before it enters the Annex; the readings by an educator, a child-protection specialist and a disability-rights reader, which may change the figures, the single contact and the child who prevails.
 
 ---
 
