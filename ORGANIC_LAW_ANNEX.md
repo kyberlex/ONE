@@ -716,3 +716,17 @@ The mark "private" may be shown beside a work; it blocks nothing.
 * where the jury for a small node is drawn; the direction could be: from neighbouring nodes;
 * the winner considered at the level above; the direction could be: a right to be considered, with direct candidacy always open;
 * names and records beyond point 8.
+
+---
+
+### **OL-53 — Patents and Licences in the Transition** *(implements Art. 1.5.2; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes, with the sentence of Art. 1.5.2; source: SIM-QA-42, docket sections 13 to 16; no lawyer has read it)*
+1. Inside O.N.E. use is free; a patent is never enforced against a node, a member or anyone using the work inside O.N.E.
+2. No person and no node receives a private share.
+3. Patents and copyrights are only licensed; the trust stays their owner and never sells them.
+4. Only work whose author assigned that right to the trust is patented or licensed.
+5. Essential medicines, energy and basic tools are never patented, licensed or sold under this entry; in doubt a good counts as essential.
+6. Products made by nodes may be sold outside through the External Trade Interface (Art. 9.3). Land, buildings and installations are never sold (Art. 9.2.1).
+7. No paid support or consultancy is sold under this entry.
+8. The end of the derogation is certified by a panel drawn from outside, never by those who receive the income; anyone may ask for it under Art. 4.6.
+
+*To be defined (feasibility still to be validated; no direction decided):* filing first and publishing after; the costs of filing and of defence; the Foundation's tax exemption with licences as income; works already under an open licence. A lawyer reads before any text in the Statutes.

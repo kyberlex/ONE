@@ -4515,7 +4515,12 @@ Required, in order of weight: the expiry; never essential goods; use inside stay
 * Master Art. 9.3.3: "specialized engineering consultations" (a master change; only with an explicit yes).
 * **Project rules, first invariant (private file; not changed).** Proposed line, after the invariant as it stands: *"Reach: everything O.N.E. gives to the public is free to read, use and copy, for everyone, always. The only exception, during the transition and under Art. 1.5.2, is what the commons trust sells to outside companies: products and licences, never on essential medicines, energy or basic tools, and never paid support or consultancy."*
 
-**Next action:** an explicit yes on V1 (and with it OL-53). Nothing applied.
+### **17. Merge** *(2026-12-22)*
+* **V1 merged into Art. 1.5.2 of the master on explicit maintainer yes,** before the last sentence: "Until money is no longer needed, an asset-locked trust may license patents and works outside O.N.E., never on essential medicines, energy or basic tools; inside, use stays free." *Counts by script:* 28 words; Chapter I 1,898 of 1,900; whole 13,763.
+* **OL-53 entered in the Annex the same day, with the same yes,** as written in section 15.
+* Translations, web JSON, EPUB and PDF wait for the maintainer's go to republish.
+
+**Next action:** the lawyer's reading on feasibility; then the list of section 16, to align. Nothing pushed.
 
 ---
 
