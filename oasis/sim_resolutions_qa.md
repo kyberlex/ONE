@@ -4895,7 +4895,9 @@ A lawyer reads it before any text in the Statutes.
 
 **Verdict: `BLUE_HOLDS` after three repairs that follow the working rule itself** (points 6 to 8 moved from "to be defined" into the firm lines). No new decision opened.
 
-**Next action:** a yes on OL-50 before the Annex. No push, no new editions and no upload until the maintainer says so.
+**Entered in the Annex 2026-12-22 on explicit maintainer yes**, as written above, with points 6 to 8 among the firm lines.
+
+**Next action:** none for this docket; the transition part waits for the patents check (SIM-QA-42). No push, no new editions and no upload until the maintainer says so.
 
 ---
 

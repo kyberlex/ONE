@@ -663,6 +663,28 @@ Non-trauma acoustic buffers are purged at intervals of **≤ 500 ms**. Edge devi
 
 ---
 
+### **OL-50 — Works** *(implements Art. 1.5.2; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes; source: SIM-QA-44, docket sections 27 and 28; no lawyer has read it)*
+1. A work is published when its author, or another with the author's consent, makes it available to all. Showing it to chosen persons is not publication; nor is a leak.
+2. The author's name is the one the author chose: a name, a pseudonym or no name.
+3. No technical lock prevents copying a published work.
+4. The "no" of a person named in a work covers only their personal data, image and voice; never public acts, nor an account of what was done to the author.
+5. What comes out after the author's death is marked "not released by its author".
+6. For a minor or an adult who could not decide, whoever already decides for them (Arts. 1.2.6, 1.7.3) decides as the person would have wished, and never against a child's own wish.
+7. Consent given at a booking of common means counts as release only with notice in plain words at each booking, recorded, and only for means booked for that project, never for Tier 1, Tier 2 or a dwelling.
+8. Each renewal of the time for which a dangerous method is withheld needs new public reasons.
+
+*To be defined:*
+* who decides for minors and adults who could not decide; the direction could be: whoever already decides for them (point 6 holds the limits);
+* consent given at a booking of common means as publication; the direction could be: it counts as release (point 7 holds the limits);
+* how long the data of a dead person remain personal data;
+* credits for many authors, and what counts as a changed version;
+* the dangerous method: the length of the term (point 8 holds renewal);
+* the transition (archive, licences, disputed works): together with the feasibility check on patents (SIM-QA-42).
+
+The mark "private" may be shown beside a work; it blocks nothing.
+
+---
+
 ### **OL-51 — Schools and Universities** *(implements Arts. 5.3.4 and 5.3.5; `PROPOSED (needs 60%)`; entered 2026-12-22 on explicit maintainer yes; source: SIM-QA-47, docket section 19; bracketed figures `PROVISIONAL — UNVERIFIED`; not read by a specialist)*
 1. A school is run by its node or a group of nodes; a university by any group of nodes. Every bioregion guarantees that at least one university exists, its own or shared with a neighbour.
 2. Schools and universities are free of charge at every age. Where applicants exceed places, places go by public lot; never by a ranking test.
