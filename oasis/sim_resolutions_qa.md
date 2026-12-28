@@ -6020,7 +6020,7 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 ## **SIM-QA-51: A Reference to the Law of the Place in Suspended Sentences**
 
 * **Date Recorded:** 2026-12-28  
-* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST), opened 2026-12-28 on maintainer instruction. First red-team pass the same day (section 6): **`NARROWED`**. Reasoning on text only; no lawyer has read it. No canon, annex or translation text changed.  
+* **Epistemic Status:** `[STAGE 4: CANONICAL_MERGE]`: form (b) merged into the master 2026-12-28 on explicit maintainer yes to the exact text (section 10). *Before:* `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST), opened the same day on maintainer instruction; first red-team pass (section 6): **`NARROWED`**. Reasoning on text only; no lawyer has read it. No annex text changed.  
 * **Originating Context:** Art. 9.5.2 says that debts and mortgages "are abolished"; Art. 9.1.5 says that an Article the law of a state forbids stays suspended there. A reader of Art. 9.5.2 alone does not learn it. SIM-QA-40 saw the conflict on 2026-11-20 and answered with Art. 9.1.5 and a table outside the canon, without touching the sentences.  
 * **Articles:** Arts. 8.1.4, 8.3.2, 8.4.3, 8.5.2, 9.1.5, 9.2.2, 9.2.3, 9.4.1, 9.4.3, 9.4.5, 9.5.1, 9.5.2; read and left alone: 1.7.2, 2.2.2, 2.3.1, 3.2.1, 8.4.4, 8.4.5, 8.5.1, 8.5.3, 8.5.4, 9.6.2.  
 * **Cross-references:** SIM-QA-40 (sections 5.4 and 5.7), OL-45, Statutes Art. 13.1, the table "Status of Each Article During the Transition" in `roadmap/roadmap.md`.
@@ -6100,7 +6100,13 @@ Both fill Chapter IX to its ceiling exactly: no word is left. Form (a) with the 
 * **D-51.1:** form (a), form (b), or no change; then an explicit yes to the exact text. A yes also records the exception to instruction 12 and accepts Chapter IX at 1,100 of 1,100.
 * **D-51.2:** Art. 2.2.2 and old mortgages, together with the parked rewriting of Art. 9.5.2. No urgency.
 
-**Next action:** D-51.1. After a yes: merge, then the translation pipeline, the editions, and a new approval of the answer cards that quote the changed sentences.
+### **10. Maintainer Decision and Merge** *(2026-12-28)*
+* **D-51.1 decided: form (b),** with the exact words of section 5. Merged into the master on explicit maintainer yes: ", save under Article 9.1.5" at the end of the sentences in Arts. 9.2.2, 9.2.3, 9.4.3, 9.5.1 and 9.5.2, and "This applies even where an Article is silent." at the end of Art. 9.1.5. Nothing else changed: "abolished", the jubilee, Art. 9.6.2, Chapters III and VIII, Organic Law and the Statutes stay as they were.
+* **Declared exception to board instruction 12** (2026-12-21, cases of the transition stay out of the Constitution): no new case enters; what enters is a reference to a rule already there.
+* **Cost declared:** Chapter IX is at its ceiling, 1,100 of 1,100. Whole 13,875. Articles 70 and chapters 11, as before.
+* **Parked, no text to be written:** the rewriting of Art. 9.5.2 ("O.N.E. does not cancel a debt, it takes no account of it"); Art. 3.2.1 (contracts with compound interest declared void); Art. 2.2.2 (mortgages signed before joining) (D-51.2).
+
+**Next action:** none on the text. The answer cards that quote the changed sentences need a new approval.
 
 ---
 
