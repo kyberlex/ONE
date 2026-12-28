@@ -26,16 +26,32 @@ GAME_DIST = GAME_DIR / "dist"
 SIM_APP_DIR = REPO_ROOT / "sim" / "app"
 SIM_DIST = SIM_APP_DIR / "dist"
 
-_P1 = "".join([chr(114), chr(117), chr(100), chr(121)])
-_P2 = "".join([chr(102), chr(101), chr(100), chr(101), chr(114), chr(105), chr(99), chr(105)])
-
 FORBIDDEN_PATTERNS = [
-    (re.compile(rf"\b{_P1}\b", re.IGNORECASE), "Personal name"),
-    (re.compile(rf"\b{_P2}\b", re.IGNORECASE), "Personal surname"),
     (re.compile(r"/Users/[a-zA-Z0-9_-]+/", re.IGNORECASE), "Workstation directory path '/Users/...'"),
     (re.compile(r"192\.168\.\d{1,3}\.\d{1,3}"), "Private LAN IP telemetry '192.168.x.x'"),
     (re.compile(r"[a-zA-Z0-9._%+-]+@(?!proton\.me|one-earth|surge)[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}", re.IGNORECASE), "Non-pseudonymous personal email address"),
 ]
+
+
+def load_private_patterns():
+    """Private terms are never written in this public file. They come from the file named in
+    ONE_LEAK_TERMS_FILE or, by default, from the untracked <git dir>/leak-terms (one per line)."""
+    try:
+        path = os.environ.get("ONE_LEAK_TERMS_FILE")
+        if not path:
+            git_dir = subprocess.run(["git", "rev-parse", "--git-common-dir"], cwd=REPO_ROOT,
+                                     capture_output=True, text=True, check=True).stdout.strip()
+            path = REPO_ROOT / git_dir / "leak-terms"
+        lines = Path(path).read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeDecodeError, subprocess.CalledProcessError) as e:
+        print(f"[!] WARNING: private leak terms not available ({type(e).__name__}).")
+        lines = []
+    patterns = [(re.compile(re.escape(line.strip()), re.IGNORECASE), f"Private term {n}")
+                for n, line in enumerate(lines, 1) if line.strip()]
+    if not patterns:
+        print("[!] WARNING: no private terms loaded; running only the generic checks (paths, LAN IPs, emails).")
+    return patterns
+
 
 BINARY_EXTENSIONS = {
     ".png", ".jpg", ".jpeg", ".webp", ".ico", ".bin", ".woff", ".woff2",
@@ -3126,6 +3142,7 @@ def run_command(cmd, cwd=None):
 
 def audit_for_leaks(target_dir):
     print(f"[*] Auditing {target_dir} for Class-0 Zero-Leak violations...")
+    private_patterns = load_private_patterns()
     violations = []
     scanned_count = 0
     for root, dirs, files in os.walk(target_dir):
@@ -3141,7 +3158,11 @@ def audit_for_leaks(target_dir):
                 for pat, desc in FORBIDDEN_PATTERNS:
                     m = pat.search(content)
                     if m:
-                        violations.append((fpath.relative_to(target_dir), desc, m.group(0)))
+                        private = any(p.search(m.group(0)) for p, _ in private_patterns)
+                        violations.append((fpath.relative_to(target_dir), desc, "<hidden>" if private else m.group(0)))
+                for pat, desc in private_patterns:
+                    if pat.search(content):
+                        violations.append((fpath.relative_to(target_dir), desc, "<hidden>"))
             except Exception as e:
                 print(f"[!] Warning reading {fpath}: {e}")
 
