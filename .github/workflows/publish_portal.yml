@@ -1,0 +1,112 @@
+name: Publish Portal to one-commons
+
+# webapp/ is the only source of the portal. The repository
+# one-commons/one-commons.github.io is generated output: never edit it by hand.
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'webapp/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-portal
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'kyberlex/ONE'
+    name: Copy webapp/ to one-commons.github.io
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check that the deploy key is configured
+        env:
+          DEPLOY_KEY: ${{ secrets.ONE_COMMONS_DEPLOY_KEY }}
+        run: |
+          if [ -z "$DEPLOY_KEY" ]; then
+            echo "::error::Secret ONE_COMMONS_DEPLOY_KEY is missing."
+            exit 1
+          fi
+
+      # Always the tip of main, so re-running an old job never publishes an old portal.
+      - name: Check out the source
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: source
+          persist-credentials: false
+
+      - name: Generic zero-leak checks
+        working-directory: source
+        run: |
+          python3 - <<'PY'
+          import os, re, sys, zipfile
+
+          # Matches are never printed: the logs of this repository are public.
+          ANY_FILE = [(re.compile(rb"/Users/[A-Za-z0-9_-]"), "workstation path"),
+                      (re.compile(rb"192\.168\.\d"), "private LAN address")]
+          EMAIL = re.compile(rb"[A-Za-z0-9._%+-]+@([A-Za-z0-9.-]+\.[A-Za-z]{2,})")
+          found, scanned = [], 0
+
+          def scan(data, where):
+              global scanned
+              scanned += 1
+              found.extend((where, what) for rx, what in ANY_FILE if rx.search(data))
+              # Emails only in text: compressed bytes match by chance.
+              if b"\0" not in data[:8000] and not data.startswith(b"%PDF-"):
+                  if any(m[1].lower() != b"proton.me" for m in EMAIL.finditer(data)):
+                      found.append((where, "email outside proton.me"))
+
+          for root, _, names in os.walk("webapp"):
+              for name in names:
+                  path = os.path.join(root, name)
+                  with open(path, "rb") as f:
+                      scan(f.read(), path)
+                  if name.lower().endswith(".epub"):
+                      with zipfile.ZipFile(path) as z:
+                          for inner in z.namelist():
+                              scan(z.read(inner), f"{path}!{inner}")
+
+          for where, what in found:
+              print(f"::error::{what} in {where}")
+          if found or not os.path.isfile("webapp/index.html"):
+              sys.exit("Nothing published.")
+          print(f"{scanned} files and ebook parts checked: clean.")
+          PY
+
+      - name: Check out the published copy
+        uses: actions/checkout@v4
+        with:
+          repository: one-commons/one-commons.github.io
+          ref: main
+          path: portal
+          ssh-key: ${{ secrets.ONE_COMMONS_DEPLOY_KEY }}
+
+      - name: Copy webapp/ and publish
+        env:
+          GIT_AUTHOR_NAME: Kyberlex
+          GIT_AUTHOR_EMAIL: kyberlex@proton.me
+          GIT_COMMITTER_NAME: Kyberlex
+          GIT_COMMITTER_EMAIL: kyberlex@proton.me
+        run: |
+          sha="$(git -C source rev-parse HEAD)"
+          rsync -a --delete --exclude=/.git --exclude=/.nojekyll \
+            --exclude=/CNAME --exclude=/.surgeignore source/webapp/ portal/
+          cd portal
+          rm -f CNAME .surgeignore
+          touch .nojekyll
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Portal already up to date with ${sha}: nothing to publish."
+            exit 0
+          fi
+          git diff --cached --shortstat
+          git commit -q -m "chore(portal): sync webapp/ from kyberlex/ONE@${sha:0:7}" \
+            -m "Source: https://github.com/kyberlex/ONE/commit/${sha}"
+          git push origin main

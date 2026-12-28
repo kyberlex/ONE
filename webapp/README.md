@@ -2,6 +2,9 @@
 
 Welcome to the public web portal of **Open Networked Earth (O.N.E.)**. This application serves as the primary gateway for citizens, researchers, engineers, and activists exploring the post-labor civil architecture.
 
+**Single source:** this folder is the only source of the portal. The repository `one-commons/one-commons.github.io` is a generated copy, published by `.github/workflows/publish_portal.yml`: never edit it by hand.  
+**Mirror:** the Surge mirror (`open-networked-earth.surge.sh`) is published separately and may lag behind.
+
 ---
 
 ## **I. ARCHITECTURE & TECH STACK**

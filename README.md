@@ -112,7 +112,7 @@ This public repository contains the complete canonical constitutional charter, c
 │   ├── diagrams/                     # Standalone SVG schematics and visual specs
 │   ├── preview/                      # Animated gameplay showcases & previews
 │   └── screenshots/                  # High-resolution simulation screenshots
-├── docs/                             # WEB APPLICATION MIRROR (GITHUB PAGES)
+├── docs/                             # INTERACTIVE HUB (GITHUB PAGES): watershed explorer, game, O-ASIS sandbox
 ├── scripts/                          # PUBLIC AUTOMATION & RELAY SCRIPTS
 │   ├── anchor_world_snapshot.py      # On-chain / immutable snapshot anchor
 │   ├── feedback_relay_apps_script.js # Public feedback relay bridge
