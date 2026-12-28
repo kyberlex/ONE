@@ -6017,6 +6017,93 @@ Art. 1.2.5 (f) lets a person be held to interrupt an act in progress that endang
 
 ---
 
+## **SIM-QA-51: A Reference to the Law of the Place in Suspended Sentences**
+
+* **Date Recorded:** 2026-12-28  
+* **Epistemic Status:** `[STATUS: SIMULATION_HYPOTHESIS]` (Stage 2: RED_STRESS_TEST), opened 2026-12-28 on maintainer instruction. First red-team pass the same day (section 6): **`NARROWED`**. Reasoning on text only; no lawyer has read it. No canon, annex or translation text changed.  
+* **Originating Context:** Art. 9.5.2 says that debts and mortgages "are abolished"; Art. 9.1.5 says that an Article the law of a state forbids stays suspended there. A reader of Art. 9.5.2 alone does not learn it. SIM-QA-40 saw the conflict on 2026-11-20 and answered with Art. 9.1.5 and a table outside the canon, without touching the sentences.  
+* **Articles:** Arts. 8.1.4, 8.3.2, 8.4.3, 8.5.2, 9.1.5, 9.2.2, 9.2.3, 9.4.1, 9.4.3, 9.4.5, 9.5.1, 9.5.2; read and left alone: 1.7.2, 2.2.2, 2.3.1, 3.2.1, 8.4.4, 8.4.5, 8.5.1, 8.5.3, 8.5.4, 9.6.2.  
+* **Cross-references:** SIM-QA-40 (sections 5.4 and 5.7), OL-45, Statutes Art. 13.1, the table "Status of Each Article During the Transition" in `roadmap/roadmap.md`.
+
+### **1. Maintainer Decision 2026-12-28** *(direction; no text approved)*
+* The small road: each sentence that Art. 9.1.5 suspends carries a short reference to it. No change of substance. "Abolished", the jubilee, the thresholds and the titles stay.
+* **Parked:** rewriting Art. 9.5.2 ("O.N.E. does not cancel a debt, it takes no account of it"). Not drafted here.
+* If more than six sentences are concerned, two forms are put side by side and the maintainer chooses. Nothing is merged before an explicit yes, nor before the translation work in progress on the answer cards is finished.
+
+### **2. What the Table Says** *(roadmap table, the same as SIM-QA-40 section 5.4)*
+Sixteen points carry status **S** (suspended until a gate): 8.1.4; 8.3.2 for relocation by force; 8.4.3, 8.4.4, 8.4.5; 8.5.1 to 8.5.4; 9.2.2, 9.2.3; 9.4.1, 9.4.3, 9.4.5; 9.5.1, 9.5.2. Against the starting list of six:
+* **Confirmed, five:** 9.2.2, 9.2.3, 9.4.3, 9.5.1, 9.5.2.
+* **Not confirmed, one:** 9.6.2. The table gives Art. 9.6 status **N** (in force now). What is suspended is the jubilee, not the majority it needs (RED-3).
+* **Others the table names:** defence (8.1.4, 9.4.1, 9.4.5), tribunals (8.4.3 to 8.4.5), custody (8.5), relocation by force (8.3.2).
+
+Of the sixteen, eleven hold a sentence that makes or claims the suspended act: twelve sentences, because Art. 8.4.3 has two. The other five (8.4.4, 8.4.5, 8.5.1, 8.5.3, 8.5.4) hold limits and guarantees; they get no reference in either form (RED-4).
+
+### **3. The Words**
+**"save under Article 9.1.5"**, four words, always the same, at the end of the sentence (in Art. 8.1.4 before the list of limits). Models in the canon: Art. 10.4.3 "save the transitional rule of Article 9.1.4"; Art. 8.2.1 "save as Article 6.7.3 allows".
+
+*Longer candidates, rejected for the ceiling of Chapter IX (1,100; 28 words free):* "save as Article 9.1.5 provides" (five words: 1,107 in form a) and "save where Article 9.1.5 suspends this" (six words, the clearest to a lay reader: 1,114 in form a).
+
+### **4. The Two Forms** *(count by script on the master, instruction 10a method; today VIII 1,356 of 1,400, IX 1,072 of 1,100, whole 13,847)*
+| Form | What it adds | Words | Chapter VIII | Chapter IX | Whole |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **(a)** | the reference in all twelve sentences | +48 | 1,376 | 1,100 | 13,895 |
+| **(b)** | the reference in the five sentences on debts and property, and one sentence at the end of Art. 9.1.5 | +28 | 1,356 | 1,100 | 13,875 |
+
+Both fill Chapter IX to its ceiling exactly: no word is left. Form (a) with the general sentence as well would bring it to 1,108, over the ceiling.
+
+### **5. The Sentences** *(today; the proposed words are in bold; nothing else changes)*
+
+**In both forms:**
+1. **Art. 9.2.2:** "Abandoned industrial brownfields, neglected farmland, and vacant residential properties within declining jurisdictions are reclaimed into public usufruct via adverse possession, common heritage easements, and emergency public health declarations**, save under Article 9.1.5**."
+2. **Art. 9.2.3:** "Corporate patents, trade secrets, and monopolistic Intellectual Property (IP) claims over essential medicines, renewable energy schematics, and mechanical tools are declared public usufruct and immediately published to open-source hardware repositories**, save under Article 9.1.5**."
+3. **Art. 9.4.3:** "Any soldier, officer, or contractor who lays down functional arms, refuses offensive orders, or sabotages hostile operations is guaranteed immediate political asylum, lifelong Tier 1 biological security, unencumbered dwelling tenure, and total legal cancellation of external debt obligations for themselves and their family**, save under Article 9.1.5**."
+4. **Art. 9.5.1:** "Defaulted industrial production centers, bankrupt distribution hubs, and abandoned utility grids are systematically expropriated into municipal commons trusts**, save under Article 9.1.5**."
+5. **Art. 9.5.2:** "All compound-interest debts, predatory residential mortgages, and financial liens held by legacy institutions against personal dwellings and life-support infrastructure are abolished through comprehensive, unencumbered Debt Jubilees**, save under Article 9.1.5**."
+
+**Only in form (b), at the end of Art. 9.1.5:**
+
+6. "An Article that law forbids stays suspended there until a panel drawn from outside the nodes concerned certifies that the law of the place permits it and the Bioregional Assembly of the place confirms by seventy-five percent (75%). **This applies even where an Article is silent.**"
+
+**Only in form (a):**
+
+7. **Art. 8.1.4:** "Until global planetary accession to O.N.E., the federation maintains defensive interdiction platforms (Anti-Access/Area Denial - A2/AD) sealed in subterranean redoubts, **save under Article 9.1.5,** bound by the following limits:"
+8. **Art. 8.3.2:** "The harmed person retains undisturbed tenure of their dwelling; the transgressor is relocated outside the victim's transit radius**, save under Article 9.1.5**."
+9. **Art. 8.4.3, first sentence:** "Binding adjudication by a Citizen Tribunal of fifteen (15) citizens via Fact-Centric Inquiry**, save under Article 9.1.5**."
+10. **Art. 8.4.3, second sentence:** "Adversarial courtroom trials are abolished**, save under Article 9.1.5**."
+11. **Art. 8.5.2:** "Where an individual commits predatory violence resisting stabilization, or keeps following, contacting or threatening one person after a tribunal's ruling and a relocation, restraint takes the form of civil custody, occurring within daylight residential suites with open gardens, nutritious meals, and psychiatric care**, save under Article 9.1.5**."
+12. **Art. 9.4.1:** "Territorial integrity against external armed aggression, corporate syndicates, or warlord predation is maintained through the Doctrine of Total Asymmetric Dissuasion: decentralized civil resistance, passive spatial fortification, logistical denial, and active cognitive subversion**, save under Article 9.1.5**."
+13. **Art. 9.4.5:** "In the event of armed physical occupation breaching outer deterrents, sortition authorities execute a distributed key sever that permanently deactivates high-tier industrial and computational functionality without cutting off basic domestic water and heating, depriving the aggressor of all logistical and financial value**, save under Article 9.1.5**."
+
+### **6. Red Team** *(2026-12-28; first pass; reasoning on text only)*
+* **RED-1, where the reference is missing, nothing is suspended.** *Form (a): `RED_WINS`.* Twelve references make a list, and a reader takes a list as complete. Arts. 8.4.4, 8.4.5 and 8.5 stay without one, and the law of another country may forbid Articles nobody listed. The guard is the general sentence, and form (a) has no room for it. *Form (b): `NARROWED`.* The sentence at the end of Art. 9.1.5 answers, but only to someone who opens Art. 9.1.5. A person who reads only Art. 8.4.3 still learns nothing.
+* **RED-2, the sentence is weaker after the transition. `BLUE_HOLDS`.** Art. 9.1.5 opens with "Under the law of a state" and ends with the gate. Where no such law forbids, or the gate has opened, the reference points to nothing in force and the sentence stands whole. *Cost declared:* the words stay in the text for ever.
+* **RED-3, the reference in Art. 9.6.2. `RED_WINS`; left out.** "75% … Required to enact universal Debt Jubilees …, save under Article 9.1.5" can be read as a jubilee without the 75%. The threshold is never suspended. Arts. 9.5.1 and 9.5.2 already carry the reference for the acts voted on.
+* **RED-4, the reference on a guarantee. `RED_WINS`; left out of 8.4.4, 8.4.5, 8.5.1, 8.5.3 and 8.5.4.** "Incarceration, solitary confinement … are permanently abolished, save under Article 9.1.5", or detention validated within seventy-two hours "save under Article 9.1.5", would read as permission for a node to jail someone or hold them without review. These points limit a power that is itself suspended. *Residual:* Art. 8.5.1 says "abolished" while state prisons exist, the same surprise as Art. 9.5.2; only the general sentence of form (b) covers it.
+* **RED-5, the victim. Form (a) only. `NARROWED`.** In Art. 8.3.2 a harmed person may read that the transgressor need not leave. What is suspended is relocation by force of the node; the state's courts can still order distance (OL-45 point 4). The reference does not say so.
+* **RED-6, Tier 1 for the deserter. `NARROWED`.** In Art. 9.4.3 the reference stands after asylum, Tier 1, dwelling and debts together. Tier 1 is never suspended: under Art. 9.1.5 the node's own bodies stay bound by Chapter I. The table marks the whole point S, so the reference follows the table; the reader has to open Art. 9.1.5 to see the difference.
+* **RED-7, Chapter I through the general sentence. `BLUE_HOLDS`.** Art. 1.7.2 lets nobody suspend Chapter I. "Even where an Article is silent" adds no Article to those Art. 9.1.5 already reaches, and its second sentence keeps the node's bodies bound by Chapter I. *Rejected wording:* "Every Article is subject to this point", which would place Chapter I under Chapter IX.
+* **RED-8, coherence with OL-45 and the Statutes. `BLUE_HOLDS`.** OL-45 point 2: status S is a finding of law made per node, never a choice. "Save under" says that Art. 9.1.5 may apply, not that the sentence is suspended everywhere; "suspended under Article 9.1.5" would have contradicted it. Statutes Art. 13.1 already says that what the law of the place forbids stays suspended under Art. 9.1.5. No change is needed in either.
+* **RED-9, the board's instruction 12. Open, for the maintainer.** Since 2026-12-21: "Single cases of the transition do not enter the Constitution: Art. 9.1.5 is enough." A reference adds no case and no rule, but it is the kind of repetition that instruction avoids. A yes to either form should be recorded there as an exception.
+* **RED-10, the ceiling. Open, for the maintainer.** Both forms leave zero words in Chapter IX. A later change to Art. 9.5.2 would need a new ceiling or a cut.
+* **RED-11, "save under" is legal English. `NARROWED`.** A lay reader may not see that it means "suspended for now". The six-word candidate says it, at the cost of the ceiling.
+
+### **7. Limited in Fact, Not Suspended** *(flagged only, no text)*
+* **Art. 2.2.2, "complete immunity from market foreclosure":** a bank holding a mortgage signed before joining can still foreclose under state law. The table gives status M and says nothing of old mortgages. Something is needed, at least in the note of the table; it belongs with the parked rewriting of Art. 9.5.2.
+* **Art. 2.3.1, no eviction into homelessness:** nothing is needed in the canon. It binds the node; an eviction ordered by the state is recorded as a derogation (Art. 9.1.5, OL-45 point 3).
+* **Art. 3.2.1, found in this pass:** a contract with compound interest is "unconstitutional, void, and unenforceable". The table says "outside debts are not void" (status E). It surprises a reader as Art. 9.5.2 does and is not a suspended sentence, so it gets no reference here.
+* **The table itself, found in this pass:** it has no entry for Arts. 8.4.6, 8.4.7 and 8.6.2, and it marks Art. 1.2 N although Art. 1.2.5 (c) describes custody, which OL-45 point 4 bars to a node. Housekeeping for the roadmap.
+
+### **8. Verdict**
+**`NARROWED`.** The reference holds in the five sentences on debts and property. Form (a) fails RED-1 and cannot be repaired inside the ceiling. **Red team's pick: form (b).** Its cost: a reader who opens only the defence, tribunal or custody sentences still learns nothing there.
+
+### **9. Decisions Owed by the Maintainer**
+* **D-51.1:** form (a), form (b), or no change; then an explicit yes to the exact text. A yes also records the exception to instruction 12 and accepts Chapter IX at 1,100 of 1,100.
+* **D-51.2:** Art. 2.2.2 and old mortgages, together with the parked rewriting of Art. 9.5.2. No urgency.
+
+**Next action:** D-51.1. After a yes: merge, then the translation pipeline, the editions, and a new approval of the answer cards that quote the changed sentences.
+
+---
+
 ## **Master Patches Awaiting the Maintainer's Yes (2026-12-21)** *(SIM-QA-44 to 47; shown one at a time; nothing is applied before an explicit yes to each; all five applied 2026-12-21)*
 
 *Counts by script from the master, 2026-12-21 (instruction 10a method): Chapter I 1,833; III 1,003; V 1,025; VIII 1,293; whole 13,560.*
