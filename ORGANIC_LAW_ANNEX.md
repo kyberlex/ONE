@@ -774,3 +774,15 @@ The mark "private" may be shown beside a work; it blocks nothing.
 * who the person of reference is; the direction could be: chosen by the young person among those who work with children by trade and have completed the preparation course (as in OL-29 point 5).
 
 *Costs declared:* a Council with a minor works under more constraints; a 60% majority could remove the guarantee on the missing course.
+
+---
+
+### **OL-55 — Debts and the Home in the Transition** *(implements Arts. 2.2.2, 3.2 and 9.1.5; `PROPOSED (needs 60%)`; entered 2026-12-29 on explicit maintainer yes; source: SIM-QA-51, docket section 11; no lawyer has read it)*
+1. **Scope and debts of today.** This rule holds during the transition, while a node lives under the law of a state. Joining a node cancels no debt. A debt that the law of the place protects stays owed under that law. The node neither pays it nor collects it, and asks no one to stop paying.
+2. **Inside the node.** A member's debt gives no one a claim on the commons, and no body of the node takes it into account: it changes nothing for a dwelling, a list, a draw or a seat.
+3. **A home that carries a claim.** During the transition a member's home stays theirs under the law of the place until it is handed to the Foundation or to a land trust bound to it. While it carries a mortgage or another creditor's claim, that claim stands under the law of the place, and the node cannot stop its enforcement. The protection of Art. 2.2.2 applies from the day the trust holds the home free of the claim.
+4. **Buying out.** The trust may buy the land and the home, or pay off the claim, from the income of the External Trade Interface. Order and conditions: to be defined. The direction could be need first, then public lot, as for free dwellings.
+5. **No one left without a home.** A member who loses a home to a creditor during the transition keeps the right of Art. 2.3.1: the node gives them a dwelling as it does for any resident who has none.
+6. **Debts between banks and states** belong to the legacy world. The node takes no part in them. After the transition neither exists.
+
+*Costs declared:* point 4 names no order and no limit, that is, who is bought out first and what happens when the income is not enough; point 5 spells out for this case a duty that Art. 2.3.1 implies; whether Arts. 3.2.1 and 3.2.3 are suspended where the law of the place protects a debt is for the legal annex of each node (OL-45), not for this rule.

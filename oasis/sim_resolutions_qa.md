@@ -6108,6 +6108,20 @@ Both fill Chapter IX to its ceiling exactly: no word is left. Form (a) with the 
 
 **Next action:** none on the text. The answer cards that quote the changed sentences need a new approval.
 
+### **11. OL-55 Entered: Debts and the Home in the Transition** *(2026-12-29; D-51.2 answered in part)*
+* **Decided by the maintainer.** 2026-12-28: during the transition O.N.E. respects the law of the place; a debt on a member's home does not count for O.N.E. but does for the legacy world; O.N.E. cannot cancel a debt, only not take it into account, unless the trust buys the land and the house; debts between banks and states are a problem of the legacy world. 2026-12-29: yes to the six points, with "during the transition" written in.
+* **Entered in the Annex on explicit maintainer yes** as OL-55, `PROPOSED (needs 60%)`. The Constitution is unchanged. The rewriting of Arts. 9.5.2, 3.2.1 and 2.2.2 stays parked.
+* **What it settles from section 7:** a mortgage signed before joining stands under the law of the place, and the protection of Art. 2.2.2 applies from the day the trust holds the home free of the claim.
+* **Red team, one short pass on text only. `NARROWED`.** Under the working rule of 2026-12-22 these are declared costs and open no decision:
+  * **RED-12, no order and no limit in point 4.** Who is bought out first, and what happens when the income is not enough, is to be defined.
+  * **RED-13, point 5 adds no new duty.** It spells out for this case what Art. 2.3.1 implies.
+  * **RED-14, Arts. 3.2.1 and 3.2.3.** Whether they are suspended where the law of the place protects a debt is for the legal annex of each node (OL-45).
+  * **RED-15, point 1 beside point 4.** "The node neither pays it" and "the trust may ... pay off the claim" are read together: the node pays no member's debt; the trust may clear a claim only to take the home into the commons.
+  * **RED-16, point 2 beside Art. 4.4.2.** Evidence Panels are drawn from practitioners "free from corporate grants or debt". The Constitution prevails: for that draw alone, a debt to a corporation can count.
+  * **RED-17, the twenty-four-hour rule of Art. 9.3.3.** It does not name the clearing of a mortgage among the permitted uses of external income. Buying the land and the home fits "non-depreciating assets"; paying off a claim alone is to be checked with the order and conditions of point 4.
+
+**Next action:** a lawyer reads OL-55; then the "to be defined" of point 4.
+
 ---
 
 ## **Master Patches Awaiting the Maintainer's Yes (2026-12-21)** *(SIM-QA-44 to 47; shown one at a time; nothing is applied before an explicit yes to each; all five applied 2026-12-21)*
