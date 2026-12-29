@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "network": "O-ASIS Confederated Mesh",
   "genesis": false,
-  "tick": 242176,
-  "day": 10091,
-  "timestamp": "2026-12-28T21:56:07Z",
+  "tick": 242184,
+  "day": 10092,
+  "timestamp": "2026-12-29T05:44:17Z",
   "nodes": {
     "node-detroit": {
       "id": "node-detroit",
@@ -95,7 +95,7 @@
       "fiatTreasury": 14200,
       "thermo": {
         "energy": {
-          "batteryStoredKwh": 11160,
+          "batteryStoredKwh": 9720,
           "batteryCapacityKwh": 12000,
           "solarGenerationKwh": 410,
           "consumptionKwh": 290
@@ -190,7 +190,7 @@
           "consumptionKwh": 310
         },
         "water": {
-          "cisternStoredL": 34792,
+          "cisternStoredL": 34848,
           "cisternCapacityL": 40000,
           "rainInflowL": 350,
           "consumptionL": 280
@@ -273,13 +273,13 @@
       "fiatTreasury": 18000,
       "thermo": {
         "energy": {
-          "batteryStoredKwh": 13160,
+          "batteryStoredKwh": 11720,
           "batteryCapacityKwh": 14000,
           "solarGenerationKwh": 620,
           "consumptionKwh": 360
         },
         "water": {
-          "cisternStoredL": 22440,
+          "cisternStoredL": 22360,
           "cisternCapacityL": 65000,
           "rainInflowL": 380,
           "consumptionL": 480
@@ -362,7 +362,7 @@
       "fiatTreasury": 13000,
       "thermo": {
         "energy": {
-          "batteryStoredKwh": 8290,
+          "batteryStoredKwh": 9330,
           "batteryCapacityKwh": 11000,
           "solarGenerationKwh": 480,
           "consumptionKwh": 310
@@ -451,7 +451,7 @@
       "fiatTreasury": 15500,
       "thermo": {
         "energy": {
-          "batteryStoredKwh": 5800,
+          "batteryStoredKwh": 4360,
           "batteryCapacityKwh": 12000,
           "solarGenerationKwh": 510,
           "consumptionKwh": 340
@@ -532,5 +532,5 @@
     "author": "Kyberlex <kyberlex@proton.me>",
     "license": "AGPL-3.0-or-later"
   },
-  "thermoConsensusHash": "6751cd23a8fa4257dd1cf258fab972908e91e60a0af4a231bcced0ea51a3ada9"
+  "thermoConsensusHash": "4ceefee42e37f597c8262eeb0c3c01bf10897066c09802aee40b72b0d9dd01dd"
 }
