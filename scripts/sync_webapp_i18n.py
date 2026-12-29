@@ -25,7 +25,7 @@ from pathlib import Path
 # Setup paths
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PARENT_DIR = REPO_ROOT.parent
-KYBERLEX_WEBAPP = PARENT_DIR / "one(kyberlex)" / "webapp"
+KYBERLEX_WEBAPP = PARENT_DIR / "one" / "webapp"
 WEBAPP_DIR = KYBERLEX_WEBAPP if KYBERLEX_WEBAPP.exists() else (REPO_ROOT / "webapp")
 I18N_DIR = WEBAPP_DIR / "i18n"
 SCRIPTS_DIR = REPO_ROOT / "scripts"
