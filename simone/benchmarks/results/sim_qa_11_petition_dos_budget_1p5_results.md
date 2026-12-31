@@ -1,5 +1,8 @@
 # SIM-QA-11 Re-Run with the Restated Petition Budget (1.5 h per member per week): Results
 
+> [!IMPORTANT]
+> **One section outdated (2026-12-31).** The "Tier-0 plebiscite-forcing" figures rest on a rule that is no longer in Art. 4.2.1: panels of three now rule on one dispute and are dissolved, and cannot force a plebiscite. "Current text" (S0) means the text before the petition rules of Art. 4.3.5. The rest is unaffected.
+
 **Dockets:** SIM-QA-18 X-4 (OL-9.3 restated), cross-docket Y-11 (2026-11-13). **Script:** [`simone/benchmarks/sim_qa_11_petition_dos.py`](../sim_qa_11_petition_dos.py) `--reps 400 --budget-h 1.5` (seed 20261030). **Synthetic, uncalibrated.** Capacity = 1.5 h / 4 h per docket = 0.375 dockets a week, carried as credit. Every other parameter as in the merged run ([results](sim_qa_11_petition_dos_results.md)); without the flag the script reproduces those figures exactly.
 
 ```

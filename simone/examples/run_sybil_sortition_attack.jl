@@ -2,15 +2,11 @@
 """
     run_sybil_sortition_attack.jl
 
-Pillar 2 (Governance, Demarchy & Swiss Law) Proof-of-Work Benchmark.
-Simulates coordinated factional infiltration and Sybil attacks against
-the odd-parity demarchic sortition assemblies defined in Constitution Article 4:
-  - Mediation / Local Panels: n = 3, 15
-  - Bioregional Councils: n = 101, 301
-  - Planetary Constitutional Conclave: n = 1001
+Probability that a faction holds enough seats of one random draw to carry a vote alone (Constitution Art. 4.2, 4.5).
 
-Evaluates the exact probability of a malicious or self-interested faction
-attaining the 75% qualified supermajority required to pass canonical resolutions.
+Two thresholds are computed: 60%, the default for every ordinary decision, and 75%, needed only for the matters of
+Art. 4.5.1. The calculation is an exact binomial tail for a single draw from a large population. It leaves out refusal
+of the summons, renewal over time, persuasion of other members, and false identities in the register.
 
 Usage:
     julia --project=simone simone/examples/run_sybil_sortition_attack.jl
@@ -35,61 +31,47 @@ function log_binomial(n::Int, k::Int)
     return val
 end
 
-# Exact probability P(X >= ceil(0.75 * n)) under faction proportion p
-function prob_capture_75pct(n::Int, p::Float64)
-    k_thresh = ceil(Int, 0.75 * n)
+# Exact probability P(X >= ceil(threshold * n)) for X ~ Binomial(n, p)
+function prob_capture(n::Int, p::Float64, threshold::Float64)
     prob_total = 0.0
-    for k in k_thresh:n
-        log_p_k = log_binomial(n, k) + k * log(p) + (n - k) * log(1.0 - p)
-        prob_total += exp(log_p_k)
+    for k in ceil(Int, threshold * n):n
+        prob_total += exp(log_binomial(n, k) + k * log(p) + (n - k) * log(1.0 - p))
     end
     return min(1.0, prob_total)
 end
 
+fmt_prob(p) = p < 1e-15 ? "< 1.0e-15" : @sprintf("%.2e", p)
+
 function run_sortition_attack_audit()
-    println("================================================================================")
-    println(" SIMONE.JL — PILLAR 2: SYBIL & FACTIONAL CAPTURE SORTITION MONTE CARLO")
-    println("================================================================================")
-    println("Governance Rule: Random Stratified Sortition + 75% Qualified Supermajority")
-    println("Target Quorum Tiers: n in {3, 15, 101, 301, 1001} (Strict Odd Parity)\n")
-
-    council_tiers = [
+    bodies = [
         (3, "Local Mediation Panel"),
-        (15, "Neighborhood Commons Council"),
-        (101, "Bioregional Watershed Assembly"),
-        (301, "Continental Demarchic Senate"),
-        (1001, "Planetary Constitutional Conclave")
+        (15, "Neighborhood Sortition Council"),
+        (101, "Bioregional Citizen Assembly"),
+        (301, "Continental Governance Chamber"),
+        (1001, "Global Commons Assembly")
     ]
+    fractions = [0.15, 0.25, 0.33, 0.45]
 
-    faction_fractions = [0.05, 0.15, 0.25, 0.33, 0.45]
-
-    @printf("%-6s | %-34s | %-12s | %-12s | %-12s | %-12s\n",
-            "Quorum", "Body Description", "Faction 15%", "Faction 25%", "Faction 33%", "Faction 45%")
-    println("-" ^ 88)
-
-    for (n, label) in council_tiers
-        p15 = prob_capture_75pct(n, 0.15)
-        p25 = prob_capture_75pct(n, 0.25)
-        p33 = prob_capture_75pct(n, 0.33)
-        p45 = prob_capture_75pct(n, 0.45)
-
-        fmt_prob(p) = p < 1e-15 ? "< 1.0e-15" : @sprintf("%.2e", p)
-
-        @printf("%-6d | %-34s | %-12s | %-12s | %-12s | %-12s\n",
-                n, label, fmt_prob(p15), fmt_prob(p25), fmt_prob(p33), fmt_prob(p45))
+    println("=" ^ 92)
+    println(" SIMONE.JL: CHANCE THAT A FACTION CARRIES A VOTE ALONE (exact binomial, one draw, synthetic)")
+    println("=" ^ 92)
+    for (threshold, use) in ((0.60, "default threshold, ordinary decisions"), (0.75, "matters of Art. 4.5.1 only"))
+        @printf("\nThreshold %.0f%% (%s)\n", 100 * threshold, use)
+        @printf("%-6s | %-32s | %-11s | %-11s | %-11s | %-11s\n",
+                "Seats", "Body", "Faction 15%", "Faction 25%", "Faction 33%", "Faction 45%")
+        println("-" ^ 92)
+        for (n, label) in bodies
+            cells = [fmt_prob(prob_capture(n, f, threshold)) for f in fractions]
+            @printf("%-6d | %-32s | %-11s | %-11s | %-11s | %-11s\n", n, label, cells...)
+        end
     end
-
-    println("-" ^ 88)
-    println("\nKey Systemic Findings for Pillar 2 Jurists:")
-    println("  1. Local Juries (n=3 to 15): vulnerable to stochastic capture if a faction controls >25%.")
-    println("     Constitutional Safeguard: n=3/15 juries have zero legislative power; they only mediate")
-    println("     restitution and cannot amend statutes or reallocate common capital assets.")
-    println("  2. Bioregional & Planetary Assemblies (n=101 to 1001): mathematically immune to capture.")
-    println("     Even with an active 33% coordinated faction in the population, the mathematical odds")
-    println("     of reaching 75% supermajority on n=101 is < 1 in 100 trillion.")
-    println("  3. Conclusion: The combination of Odd Parity + 75% Supermajority renders financial")
-    println("     or factional lobbying mathematically futile (Class-0 Civic Invariant).")
-    println("================================================================================")
+    println("\nReading:")
+    @printf("  - A council of 15 decides at 60%%: a 33%% faction holds 9 seats in %.1f%% of draws, a 45%% faction in %.1f%%.\n",
+            100 * prob_capture(15, 0.33, 0.60), 100 * prob_capture(15, 0.45, 0.60))
+    println("    Councils do decide on local commons; the second reading of Art. 4.3.6 exists for this risk.")
+    println("  - From 101 seats the chance is small for factions up to a third, and not negligible for larger ones at 60%.")
+    println("  - One draw only: refusal by others raises a faction's share (see SIM-QA-18). This is not proof of immunity.")
+    println("=" ^ 92)
 end
 
 if abspath(PROGRAM_FILE) == @__FILE__

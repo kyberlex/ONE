@@ -1,5 +1,8 @@
 # SIM-QA-19 (revision) — H5 Second Reading and H6 Drawn Mandate Length: Results
 
+> [!IMPORTANT]
+> **Labels outdated (2026-12-31).** "Fixed 6 months (current)" is the text of November 2026. The rules tested here as H5 (second reading) and H6 (drawn mandate length) are now Art. 4.3.6 and Art. 4.2; the row K = 12 is the one in Annex OL-9. The numbers for the adopted rules still apply, so nothing was run again.
+
 **Docket:** `SIM-QA-19` ([`oasis/sim_resolutions_qa.md`](../../../oasis/sim_resolutions_qa.md))
 **Script:** [`simone/benchmarks/sim_qa_19_h5_h6_second_reading.py`](../sim_qa_19_h5_h6_second_reading.py) (Python 3 standard library only)
 **Author persona:** Kyberlex (`kyberlex@proton.me`) | **License:** AGPL-3.0-or-later

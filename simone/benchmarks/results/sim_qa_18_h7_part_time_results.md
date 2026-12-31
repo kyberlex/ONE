@@ -1,5 +1,8 @@
 # SIM-QA-18 (addendum) — H7 Part-Time Service: Results
 
+> [!IMPORTANT]
+> **Partly superseded on 2026-12-31.** The rows "B0" and "current service" (40 hours a week, fixed mandates up to 24 months) describe the text of November 2026; the constitution now allows at most half a working week and 18 months (Art. 4.2, 4.3.2). Part 3 was run again under the current text: [`sim_qa_18_current_text_results.md`](sim_qa_18_current_text_results.md). Sets A, B and C in Parts 1 and 2 remain what they were, options compared on assumptions; Set A keeps full-time service at 1,001 seats, which the text now rules out.
+
 **Docket:** `SIM-QA-18` ([`oasis/sim_resolutions_qa.md`](../../../oasis/sim_resolutions_qa.md))
 **Script:** [`simone/benchmarks/sim_qa_18_h7_part_time.py`](../sim_qa_18_h7_part_time.py) (Python 3 standard library only; Part 3 reuses [`sim_qa_18_summons_refusal.py`](../sim_qa_18_summons_refusal.py))
 **Author persona:** Kyberlex (`kyberlex@proton.me`) | **License:** AGPL-3.0-or-later

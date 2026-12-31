@@ -1,16 +1,18 @@
 # -*- coding: utf-8 -*-
 """
-O.N.E. SIMONE — INTEGRATED 4-LAYER 365-DAY CO-SIMULATION
+O.N.E. SIMONE — 4-LAYER 365-DAY DEMONSTRATION RUN
 File: simone/examples/run_full_4layer_year.jl
 Author: Kyberlex <kyberlex@proton.me>
 License: AGPL-3.0-or-later (Class-0 Non-Commercial)
 
 Description:
-Coupled 365-day simulation exercising all 4 bio-socio-technical layers:
+365-day loop that calls functions of all 4 layers. The layers are not coupled: the vote is scripted and the
+allocation result is not fed back (see STATUS.md, section 5.2):
   - Layer 0: Abiotic Darcy Aquifer & Soil N-P-K with a 60-day summer drought shock at day 120
   - Layer 1: 12-Sector Leontief Input-Output Demand & Lexicographic Operator (L_min)
   - Layer 2: Heterogeneous Villager Psychometrics, Fatigue Accumulation & Civic Adherence
-  - Layer 3: Odd-Parity Sortition Council (15 citizens) convened on day 150 to debate emergency reserves
+  - Layer 3: Bioregional Assembly (101 citizens) convened on day 150 to mobilize Strategic Physical Reserves by simple majority
+             (Art. 3.6.1, 3.6.2)
 """
 
 using Printf
@@ -20,7 +22,7 @@ using JSON3
 
 function run_integrated_simulation()
     println("=" ^ 70)
-    println("O.N.E. SIMONE — 4-LAYER 365-DAY INTEGRATED CO-SIMULATION RUNNER")
+    println("O.N.E. SIMONE — 4-LAYER 365-DAY DEMONSTRATION (LAYERS NOT COUPLED)")
     println("=" ^ 70)
 
     # Load 12-sector matrix
@@ -40,9 +42,9 @@ function run_integrated_simulation()
     battery_exergy_kwh = 1200.0
     potable_cistern_l = 85000.0
 
-    # Sortition Council State
+    # Bioregional Citizen Assembly (Art. 4.2.3): oversees the Strategic Physical Reserves (Art. 3.6.1)
     sortition_called = false
-    council_quorum = 15 # Odd-parity neighborhood council
+    assembly_size = 101
 
     println("\nSimulating 365 Days across Layers 0, 1, 2, 3...")
     for day in 1:n_days
@@ -67,22 +69,24 @@ function run_integrated_simulation()
         # Layer 3: Odd-parity sortition convened during peak drought (Day 150)
         if day == 150 && !sortition_called
             sortition_called = true
-            println("\n[EVENT: DAY 150] Abiotic Drought Trigger -> Convening Stratified Sortition Council (Size $council_quorum)")
-            @assert verify_odd_parity_quorum(council_quorum) "Quorum must satisfy odd parity"
+            println("\n[EVENT: DAY 150] Abiotic Drought Trigger -> Convening Bioregional Assembly (Size $assembly_size)")
+            @assert verify_odd_parity_quorum(assembly_size) "Quorum must satisfy odd parity"
 
-            # 12 out of 15 jurors vote to release emergency deep-aquifer reserve (80% > 75% threshold)
-            vote_result = evaluate_supermajority_vote(12, council_quorum)
-            @printf("  Juror Vote: %d / %d in favor (%.1f%%) -> Ratification: [%s]\n",
-                    12, council_quorum, 100.0 * vote_result.approval_share,
-                    vote_result.ratified ? "RATIFIED (>=75%)" : "REJECTED")
-            @assert vote_result.ratified "Constitutional 75% supermajority passed"
+            # Scripted vote, not simulated. Immediate mobilization of reserves in a certified ecological crisis needs
+            # more than half of the seated members and is reviewed after 30 days (Art. 3.6.2).
+            yes_votes = 81
+            vote_result = evaluate_supermajority_vote(yes_votes, assembly_size; threshold = 0.5)
+            @printf("  Scripted vote: %d / %d in favor (%.1f%%), %d required -> [%s]\n",
+                    yes_votes, assembly_size, 100.0 * vote_result.approval_share, vote_result.required_votes,
+                    vote_result.ratified ? "APPROVED, 30-day review" : "REJECTED")
+            @assert vote_result.ratified "Reserve mobilization needs more than half of the seated members"
         end
     end
 
     println("\n" * "=" ^ 70)
     @printf("Simulation Completed Successfully across %d Days.\n", n_days)
     @printf("Final Aquifer Reserve: %.2e L | Soil Nitrogen: %.1f ppm\n", aquifer_liters, soil_nitrogen_ppm)
-    println("Constitutional Invariant Verifications: ALL PASSED.")
+    println("Checked: odd assembly size and simple-majority count. Nothing else is verified by this script.")
     println("=" ^ 70)
 end
 

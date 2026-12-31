@@ -17,7 +17,7 @@ The purpose of `Simone.jl` (**S**imulated **I**ntegrated **M**etabolism for **O*
 `Simone.jl` evaluates whether the system simultaneously satisfies three macro-patterns over multi-year horizons ($t \in [0, 3650\text{ days}]$):
 1. **Axtell Docking Equivalence (Homogeneous Limit):** When micro-agent behavioral variance is zeroed ($\sigma_{\text{HEXACO}} = 0$, $\sigma_{\text{fatigue}} = 0$), the discrete `Agents.jl` trajectory $\mathbf{S}_{\text{ABM}}(t)$ matches the continuous `DifferentialEquations.jl` stock-flow trajectory $\mathbf{S}_{\text{ODE}}(t)$ within $\epsilon \le 10^{-3}$.
 2. **Tier 1 Biological Survival Invariance:** Under severe abiotic shocks (e.g., 40% solar/hydrological deficit for 60 days), the non-monetary lexicographic allocation operator ($L_{\min}$, Constitution Art. 3.1.5) preserves 100% of human caloric ($2,500\text{ kcal/day}$), potable water ($150\text{ L/day}$), and domestic exergy ($5.0\text{ kWh/day}$) baselines by throttling Tier 2/3 discretionary sectors.
-3. **Demarchic Anti-Capture Stability:** Under coordinated factional behaviour in the lower tail of the HEXACO Honesty-Humility distribution ($H < 2.0$), stratified odd-parity sortition juries ($Q \in \{3, 15, 101, 301, 1001\}$) with a $75\%$ qualified supermajority prevent oligarchic capture and deadlock.
+3. **Demarchic Anti-Capture Stability:** Under coordinated factional behaviour in the lower tail of the HEXACO Honesty-Humility distribution ($H < 2.0$), stratified odd-parity sortition juries ($Q \in \{3, 15, 101, 301, 1001\}$) deciding at the thresholds of Constitution Art. 4.5 ($60\%$ by default, $75\%$ for the matters of Art. 4.5.1) prevent oligarchic capture and deadlock.
 
 ---
 
@@ -58,7 +58,7 @@ During each daily simulation cycle $t \to t + 1$:
 2. **Leontief Gross Output & Weibull Wear (`layer1_leontief.jl`):** Gross sector requirements $\mathbf{x} = (I - A)^{-1}\mathbf{d}$ and equipment hazard rates $h(t)$ (`weibull_hazard_rate`) are computed.
 3. **Lexicographic Rationing ($L_{\min}$):** Available stocks are allocated strictly in order: Tier 1 (Survival) $\succ$ Tier 2 (FabLab/Maintenance) $\succ$ Tier 3 (Surplus).
 4. **Agent Contribution & Fatigue Update (`agent_abm.jl` & `layer2_psychometrics.jl`):** Each `Villager` executes their guild production scaled by `civic_contribution_propensity` and updates somatic fatigue.
-5. **Sortition Governance Trigger (`layer3_sortition.jl`):** If any stock drops below safety thresholds or a policy dispute arises, an odd-parity jury (`draw_stratified_odd_jury`) votes under the $75\%$ supermajority rule (`evaluate_supermajority_vote`).
+5. **Sortition Governance Trigger (`layer3_sortition.jl`):** If any stock drops below safety thresholds or a policy dispute arises, an odd-parity jury (`draw_stratified_odd_jury`) votes at the threshold Art. 4.5 assigns to the matter (`evaluate_supermajority_vote`): more than half for the immediate mobilization of reserves, by the 101-seat Bioregional Assembly (Art. 3.6); $60\%$ by default; $75\%$ only for the list of Art. 4.5.1. This step is a design target: no run triggers a vote from a stock level yet.
 
 ---
 

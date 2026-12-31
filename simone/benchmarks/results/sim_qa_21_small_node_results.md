@@ -1,5 +1,8 @@
 # SIM-QA-21 — Governance of Nodes Below the Council Threshold: Results
 
+> [!IMPORTANT]
+> **Baseline outdated (2026-12-31).** "B0, current text" is the text of November 2026: a council from 50 adults, six-month mandates, a standing panel below that. The constitution adopted the alternative tested here as H2, with a council from 150 adults (Art. 4.2.1, Annex OL-10). The seat-filling part was run again in [`sim_qa_21_x8_set_b_fill_results.md`](sim_qa_21_x8_set_b_fill_results.md). Kept as the record of why the rule changed.
+
 **Docket:** `SIM-QA-21` ([`oasis/sim_resolutions_qa.md`](../../../oasis/sim_resolutions_qa.md))
 **Script:** [`simone/benchmarks/sim_qa_21_small_node.py`](../sim_qa_21_small_node.py) (Python 3 standard library only)
 **Author persona:** Kyberlex (`kyberlex@proton.me`) | **License:** AGPL-3.0-or-later

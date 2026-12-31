@@ -7,7 +7,8 @@ and Pillar 3 (Scientific Simulation) collaborators and critics.
 
 Loads the 5 orthogonal Seed Node archetypes (`NODE-01` to `NODE-05`), verifies Leontief
 Hawkins-Simon viability, simulates a 40% abiotic drought/solar deficit under the non-monetary
-lexicographic allocation operator (`L_min`), and audits a 101-citizen sortition emergency assembly.
+lexicographic allocation operator (`L_min`), and counts a scripted vote of a 101-citizen assembly
+ratifying an emergency decree at 60% (Art. 4.5.3).
 
 Usage:
     julia --project=simone simone/examples/run_orthogonal_seed_nodes_audit.jl
@@ -70,10 +71,10 @@ function main()
                 solar_shock, alloc.tier1, alloc.tier2, alloc.tier3)
     end
 
-    println("\n[3] Layer 3 Bioregional Sortition Assembly Ratification (Quorum = 101):")
-    vote_res = evaluate_supermajority_vote(78, 101)
+    println("\n[3] Layer 3 Bioregional Assembly (101 seats): ratification of an emergency decree:")
+    vote_res = evaluate_supermajority_vote(78, 101; threshold = 0.60)
     @printf("    - Jurors: 101 (Odd Parity Verified) | Yes Votes: 78 (%.1f%%) | Ratified: %s\n",
-            100.0 * vote_res.approval_share, vote_res.ratified ? "YES (>= 75%)" : "NO")
+            100.0 * vote_res.approval_share, vote_res.ratified ? "YES (>= 60%)" : "NO")
     println("================================================================================")
 end
 

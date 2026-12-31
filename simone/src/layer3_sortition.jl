@@ -4,7 +4,8 @@
 Layer 3: Institutional State Machines & Odd-Parity Demarchic Sortition (`simone-specs.md` §2.4).
 Enforces the Constitutional Drafting Invariants (`foundation/SORTITION_PROTOCOL_SPEC.md`):
   1. Strict Odd-Number Parity for all deliberative assemblies (3, 15, 101, 301, 1001)
-  2. Universal 75% Qualified Supermajority Rule for structural/constitutional ratifications
+  2. Graduated thresholds (Art. 4.5): more than half for procedural and emergency matters, 60% by default, 75% only for
+     the closed list of Art. 4.5.1 (amendments, expansions of rights, survival baseline and the like)
   3. Post-service cooldown exclusion preventing permanent political careerism
   4. Universal sortition eligibility (Art. 5.2.3): eligibility and political rights are NEVER conditioned on
      labor reciprocity; the only exclusion applied here is the post-service cooldown/hiatus
@@ -46,7 +47,9 @@ end
 """
     evaluate_supermajority_vote(yes_votes::Integer, total_jurors::Integer; threshold::Real = CONSTITUTIONAL_SUPERMAJORITY)
 
-Evaluates a deliberative assembly vote under the strict odd-parity and 75% supermajority rule.
+Evaluates a deliberative assembly vote under strict odd parity, counted on all seated members (Art. 4.5.4). The default
+`threshold` of 0.75 is only for the matters listed in Art. 4.5.1: pass `threshold = 0.60` for ordinary decisions and
+`threshold = 0.5` for procedural or emergency ones (with an odd body this means more than half).
 """
 function evaluate_supermajority_vote(yes_votes::Integer, total_jurors::Integer; threshold::Real = CONSTITUTIONAL_SUPERMAJORITY)
     verify_odd_parity_quorum(total_jurors) || throw(ArgumentError("Sortition assembly size ($total_jurors) violates strict odd-number parity."))

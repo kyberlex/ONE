@@ -1,5 +1,8 @@
 # SIM-QA-11 — Demarchic Sortition Jury DoS / Petition Flooding: Results
 
+> [!IMPORTANT]
+> **One section outdated (2026-12-31).** The "Tier-0 plebiscite-forcing" figures rest on a rule that is no longer in Art. 4.2.1: panels of three now rule on one dispute and are dissolved, and cannot force a plebiscite. "Current text" (S0) means the text before the petition rules of Art. 4.3.5. The rest is unaffected.
+
 **Docket:** `SIM-QA-11` (`oasis/external_critics_round2/CRITIC_ADVERSARIAL_DOCKETS_STAGE2.md`)
 **Script:** [`simone/benchmarks/sim_qa_11_petition_dos.py`](../sim_qa_11_petition_dos.py) (Python 3 standard library only)
 **Author persona:** Kyberlex (`kyberlex@proton.me`) | **License:** AGPL-3.0-or-later

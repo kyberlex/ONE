@@ -27,13 +27,17 @@ The example runs both models for 30 days and prints the final stocks of each, th
 - `examples/`: runnable scripts (docking, 90-day drought stress test, and more)
 - `test/`: conservation checks (nothing created or lost) and docking tests
 
+## SIMONE follows the constitution
+
+It always implements the current text. When the constitution changes, SIMONE is adapted and every simulation the change affects is run again. The old result is kept and marked superseded.
+
 ## Where help is useful
 
 Small, self-contained issues are tagged [`simone`](https://github.com/kyberlex/ONE/issues?q=is%3Aissue+label%3Asimone). Questions about solver choice, ABM performance or how to compare the two trajectories statistically are all welcome.
 
 ## Background
 
-Simone.jl is the simulation engine of Open Networked Earth (O.N.E.), an open-source project that models a village economy in physical units instead of money. The sections below describe the full design.
+Simone.jl is the simulation engine of Open Networked Earth (O.N.E.), an open-source project that models a village economy in physical units instead of money. The sections below describe the full design, most of which is not built: the four layers exist as separate baselines that are not connected to each other. [`STATUS.md`](STATUS.md) lists what works and what is missing.
 
 ---
 
@@ -86,6 +90,7 @@ simone/
 ├── README.md                 # Scientific overview, docking discipline, quickstart
 ├── ODD_PROTOCOL.md           # Formal Overview, Design concepts & Details specification
 ├── simone-specs.md           # Formal multi-layer systems engineering specification
+├── STATUS.md                 # What is built, what is missing, what each script really shows
 ├── TODO.md                   # Engineering taskboard & Single-Village roadmap
 ├── benchmarks/
 │   ├── benchmark_solvers.jl  # Stiff ODE benchmark: Tsit5 vs Rodas5P vs Rosenbrock23
@@ -102,9 +107,9 @@ simone/
 ├── examples/
 │   ├── run_single_village_docking.jl      # Quickstart ODE vs ABM Axtell docking runner
 │   ├── run_orthogonal_seed_nodes_audit.jl # 5-biome abiotic shock & Leontief L_min runner
-│   ├── run_full_4layer_year.jl            # Integrated 365-day 4-layer co-simulation runner
+│   ├── run_full_4layer_year.jl            # 365-day demo calling functions of all 4 layers (not coupled)
 │   ├── run_lmin_drought_stress_test.jl    # Pillar 1: 90-day drought & L_min allocation stress-test
-│   ├── run_sybil_sortition_attack.jl      # Pillar 2: Sybil / factional capture Monte Carlo
+│   ├── run_sybil_sortition_attack.jl      # Pillar 2: chance that a faction carries a vote in one draw, at 60% and 75%
 │   ├── run_hexaco_tipping_point.jl        # Pillar 3: HEXACO-H psychometric tipping point sweep
 │   ├── run_autarkic_closure_audit.jl      # Art. 3.1.6 Tier 1 Autarkic Closure audit & Art. 3.5.2 reserve gaps
 │   └── run_free_rider_threshold.jl        # Challenge 1: free-rider share sweep with and without the Art. 5.2.2 ladder (synthetic)
@@ -113,10 +118,10 @@ simone/
 │   ├── aggregate_ode.jl      # Model A: Continuous stock-flow ODE system
 │   ├── agent_abm.jl          # Model B: Discrete-agent model via Agents.jl
 │   ├── docking.jl            # Axtell docking benchmark and error metrics
-│   ├── layer0_abiotic.jl     # Layer 0: Darcy hydrology & abiotic substrate
+│   ├── layer0_abiotic.jl     # Layer 0 baseline: one-box aquifer, soil nitrogen, drought multiplier
 │   ├── layer1_leontief.jl    # Layer 1: Leontief I-O, matrix-aware L_min, Art. 3.1.6 audit & Weibull MTBF (Pillar 1)
-│   ├── layer2_psychometrics.jl # Layer 2: HEXACO-H & bounded rationality (Pillar 3)
-│   ├── layer3_sortition.jl   # Layer 3: Odd-parity sortition, 75% rule, Art. 4.3.5 petition intake (Pillar 2)
+│   ├── layer2_psychometrics.jl # Layer 2 baseline: HEXACO-H profile, not attached to the agents (Pillar 3)
+│   ├── layer3_sortition.jl   # Layer 3 baseline: odd-parity sortition, Art. 4.5 thresholds, Art. 4.3.5 petition intake (Pillar 2)
 │   ├── layer3_reciprocity_ladder.jl # Layer 3: Art. 5.2.2 reciprocity ladder as a state machine
 │   ├── reciprocity_abm.jl    # Challenge 1 model: shifts, fatigue, ladder, Tier 1 reserve (see CHALLENGE1_MODEL_CARD.md)
 │   └── rea_adapter.jl        # P2P event-stream deserializer for Elohim REA events
@@ -181,7 +186,7 @@ julia --project=simone simone/examples/run_autarkic_closure_audit.jl
 
 > [!IMPORTANT]
 > ### 🔬 **Call for Lead Technical Co-Steward & Multi-Layer Modelers (`Simone.jl`)**
-> `Simone.jl` is the empirical backbone of Open Networked Earth. **Foundation ONE will only be chartered under Swiss Civil Law (ZGB Art. 80 ff.) AFTER the Living Constitution is simulated at the highest possible fidelity** across all 4 layers specified in [`simone-specs.md`](simone-specs.md):
+> `Simone.jl` is the empirical backbone of Open Networked Earth. **Foundation ONE will only be chartered under Swiss Civil Law (ZGB Art. 80 ff.) AFTER the Living Constitution is simulated at the highest possible fidelity** across all 4 layers specified in [`simone-specs.md`](simone-specs.md). Today each layer is a partial baseline and they are not connected; the list below is the goal:
 > 1. **Layer 0 (Biophysical/Abiotic):** Groundwater hydrology (Darcy flow), soil N-P-K depletion, thermodynamic solar/wind flux.
 > 2. **Layer 1 (Technical-Productive / Leontief):** Inter-industry mass/energy input-output matrices, Weibull MTBF component wear, and non-monetary lexicographic allocation ($L_{\min}$). *(Anchored directly to **Pillar 1: Biophysical Economics**)*.
 > 3. **Layer 2 (Psychometrics & Heterogeneous Agents):** HEXACO-H personality variance, Dunbar scale limits, informal reciprocity, and labor burnout.

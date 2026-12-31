@@ -174,7 +174,7 @@ function reciprocity_model_step!(model)
         a.stage = ladder_stage(a.missed_days, lp)
     end
 
-    # Tier 1 for everyone, whatever their ladder stage; pro rata if short (Art. 3.6.2).
+    # Tier 1 for everyone, whatever their ladder stage; if short, everyone gets the same share of an equal need (Art. 1.3.5, simplified).
     available = st.reserve + output
     delivered = lexicographic_allocate(available, n, 0.0, 0.0).tier1
     new_reserve = min(full_reserve, available - delivered)

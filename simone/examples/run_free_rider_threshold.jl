@@ -10,7 +10,7 @@ definitions: `CHALLENGE1_MODEL_CARD.md`; sources for the reference band: `data/c
 
 Two collapse signals are recorded for every run:
   * floor breach: the reserve falls below the 30-day floor of Art. 6.1.2 (the cautious signal);
-  * ration cut:   Tier 1 is served pro rata below 100% (Art. 3.6.2), i.e. the reserve is empty (the hard signal).
+  * ration cut:   Tier 1 is served below 100%, equal needs assumed (Art. 1.3.5), i.e. the reserve is empty (the hard signal).
 The critical share for a signal is the smallest share on the grid at which at least half of the seeds show it
 within the horizon.
 

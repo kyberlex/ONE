@@ -1,7 +1,7 @@
 # **SIMONE: Formal Specification & Multi-Layer Co-Simulation Architecture**
 
 **Document Identifier:** simone-specs.md  
-**Version:** 1.0.0-PROPOSED  
+**Version:** 1.1.0-PROPOSED (constitutional rules realigned with the master text, 2026-12-31)  
 **Classification:** Scientific Specification / Systems Engineering & Agent-Based Modeling  
 **Target Architecture:** Multi-Layer Discrete-Event, System Dynamics & Agent-Based Co-Simulation
 
@@ -13,7 +13,9 @@ Most socio-economic and macroeconomic models fail because they rely on homogeneo
 > 1. **Biophysical System Dynamics:** Real geospatial, hydrological, and thermodynamic resource balance sheets.  
 > 2. **Technological Discrete-Event Simulation (DES):** Component-level Bill of Materials (BOM), stochastic Mean Time Between Failures (MTBF), and convex optimization of non-monetary physical allocation.  
 > 3. **Agent-Based Modeling (ABM):** Micro-founded human agents parameterized with empirically verified psychometrics, cognitive bounds, and antisocial/deviant dispositions.  
-> 4. **Institutional Finite State Machines (FSM):** Code execution of sortition demarchy, staggered jury rotation, restorative justice tribunals, and graduated metabolic decoupling protocols.
+> 4. **Institutional Finite State Machines (FSM):** Sortition bodies with individually drawn mandates, the reciprocity measures of Art. 5.2.2, and the restorative justice ladder of Art. 8.4. The state machines describe what drawn bodies decide; no code decides about a person (Art. 7.1.2).
+
+**Design principle: enough detail.** Large simulations often fail to mirror reality because they are too coarse. SIMONE must not have this defect: where a detail can change the result, it is modelled, not averaged away.
 
 The goal of ONE-SIM is to expose systemic fragilities, holdout vulnerabilities, free-rider cascades, and deliberative deadlock thresholds prior to any physical implementation.
 
@@ -22,10 +24,10 @@ The goal of ONE-SIM is to expose systemic fragilities, holdout vulnerabilities, 
  ┌────────────────────────────────────────────────────────────────────────┐  
  │ LAYER 3: Institutional State Machine & Demarchic Governance            │  
  │  \- Odd-parity stratified sortition engine (3, 15, 101, 301, 1001\)       │  
- │  \- 91-day quarterly rotation pipeline, 30-day pedagogical mentorship    │  
- │  \- 4-Stage non-carceral sanction ladder & Metabolic Clamping           │  
+ │  \- Mandate length drawn per seat (max 18 months), hiatus twice as long  │  
+ │  \- Three reciprocity measures (Art. 5.2.2); Tier 1 never touched       │  
  └───────────────────────────────────▲────────────────────────────────────┘  
-                                     │ mandates, verdicts, clamping  
+                                     │ mandates, rulings, Tier 3 access  
  ┌───────────────────────────────────▼────────────────────────────────────┐  
  │ LAYER 2: Social Dynamics, Agent-Based Modeling & Psychometrics         │  
  │  \- Heterogeneous agents (HEXACO-H, Camerer k-depth, Dark Triad)       │  
@@ -83,7 +85,9 @@ Every physical asset (inverter, multi-stage centrifugal pump, RO membrane, 5-axi
   $$h(t) \= \\frac{\\beta}{\\eta} \\left( \\frac{t}{\\eta} \\right)^{\\beta \- 1}$$  
 * Maintenance requires specific physical spares (e.g., EPDM gaskets, silicon-carbide MOSFETs, filter cartridges) from the Strategic Physical Reserves (Art. 3.5). Missing spares result in operational failure and cascading load-shedding.
 
-#### **The Convex Allocation Engine (Art. 3.1.5)**
+#### **The Convex Allocation Engine**
+
+Art. 3.1.5 prescribes dynamic input-output (Leontief-Kantorovich) matrices. The quadratic objective below is a modelling choice of this specification, not a constitutional rule. The solver computes a proposal; the decision to ration belongs to drawn bodies (Art. 7.1.2).
 
 At each daily cycle, an optimization solver allocates exergy (kWh), dry mass (kg), and water (L):
 
@@ -95,13 +99,13 @@ Where:
 
 * $\\mathbf{W} \= \\operatorname{diag}(w\_{\\text{survival}}, w\_{\\text{sanitation}}, w\_{\\text{grid}}, w\_{\\text{upkeep}}, w\_{\\text{discretionary}})$ weights allocations according to abiotic criticality and half-life decay.  
 * **Thermodynamic Lexicographic Viability Operator ($\\mathcal{L}\_{\\min}$):** Under simultaneous multi-vector deficits (water, phosphorus, rare catalysts), $\\mathcal{L}\_{\\min}$ enforces somatic survival over infrastructural upkeep across all dimensions, collapsing non-metabolic allocations along their durability gradient before quadratic solvers execute.  
-* **Dynamic Pro-Rata Scaling Protocol (Art. 3.6.2):** If real biophysical capacity drops below aggregate Tier 1 baseline requirements ($C\_{\\text{real}} \< \\sum B\_{\\text{Tier1}}$), the engine deterministically scales somatic allocations identically across 100% of the population:  
-  $$\\alpha \= \\frac{C\_{\\text{real}}}{\\sum B\_{\\text{Tier1}}} \< 1.0$$  
-  eliminating caste triage by algorithmic invariant.
+* **Certified Shortage (Art. 1.3.5):** If local capacity drops below aggregate Tier 1 needs ($C\_{\\text{real}} \< \\sum\_i B\_i$), the order is: transfers from other watersheds; then a bounded, temporary draw on resources that recover; then a shortage certified by a panel drawn from outside the watershed and shared by all present in proportion to need. Only the third step scales Tier 1. Each person $i$ receives the same fraction of their own need $B\_i$:  
+  $$x\_i \= \\alpha B\_i, \\quad \\alpha \= \\frac{C\_{\\text{real}}}{\\sum\_i B\_i} \< 1.0$$  
+  Equal rations follow only when needs are equal, which is a simplification of the current code. Care of the ill, the aged and the disabled is never cut to raise output elsewhere (Art. 1.3.6).
 
 #### **Analog Physical Safeguards (Black-Sky Architecture)**
 
-* Localized machinery operates deterministic, non-programmable analog interlocks (governor valves, dark-lamp synchronizers, thermal breaker coils) operating below 1 second to prevent physical asset destruction without deliberative intervention (Art. 6.1.3, 6.5.2, 7.1.4).
+* Localized machinery operates deterministic, non-programmable analog interlocks (governor valves, dark-lamp synchronizers, thermal breaker coils) operating below 1 second to prevent physical asset destruction without deliberative intervention. The Constitution requires manual, analog and islanded fallbacks (Art. 6.5.2, 6.5.3, 6.5.4); the sub-second response is an engineering target of this specification.
 
 ### **Layer 2: Social Dynamics, Agent-Based Modeling (ABM) & Psychometrics**
 
@@ -135,7 +139,7 @@ Each citizen $i$ is parameterized by:
 At every operational shift, agent $i$ chooses between working essential shifts (Art. 5.1), tactical absenteeism (falsifying sickness), working personal craft, or subversive extraction. The agent maximizes an empirical utility function:
 
 $$U\_i \= u(B\_{\\text{Tier1}}) \+ \\gamma\_i \\cdot u(T\_{\\text{Tier3}}) \- \\beta\_i \\cdot \\text{Fatigue}(L) \- \\mathbb{P}(\\text{Audit}) \\cdot \\text{Cost}(\\text{SanctionStage})$$  
-balanced against perceived community legitimacy, social alienation, and metabolic clamping risk (Art. 5.2.2).
+balanced against perceived community legitimacy, social alienation, and the possible loss of Tier 3 access or of floor area above the Tier 1 baseline (Art. 5.2.2). $u(B\_{\\text{Tier1}})$ never depends on the choice made (Art. 1.3.3, 5.2.1). Caregivers are exempt (Art. 5.6.1).
 
 ### **Layer 3: Institutional State Machine & Demarchic Governance**
 
@@ -143,44 +147,49 @@ Layer 3 codifies the legal-institutional transitions specified in the Constituti
 
 #### **Demarchic Sortition Engine (Art. 4.2, 4.3)**
 
-* Assemblies are populated via cryptographically stratified pseudorandom selection over universal civic registries.  
-* **Mandatory Odd-Parity Chambers:**  
-  * Local Mediation Panels: 3 citizens (3-month mandate).  
-  * Neighborhood Sortition Councils: 15 citizens (6-month mandate).  
-  * Bioregional Citizen Assemblies: 101 delegates (1-year mandate).  
-  * Continental Governance Chambers: 301 citizens (18-month mandate).  
-  * Global Commons Assembly: 1,001 citizens (2-year mandate).  
-* **Quarterly Staggered Renewal Pipeline:** 25% of each seated chamber rotates out every 91 days. Outgoing delegates spend their final 30 days in a non-voting mentorship role (Art. 4.3.3). Consecutive terms in the same tier incur a mandatory hiatus of twice the duration served.  
-* **Voting Thresholds:**  
-  * Simple Majority ($50\\%+1$): Procedural motions and 30-day emergency responses.  
-  * Qualified Majority ($60\\%$): Bioregional resource budgets, infrastructure treaties, and Custodia Civilis decrees.  
-  * Constitutional Supermajority ($75\\%$): Constitutional amendments, biological baseline alterations, and fundamental right revocations.
+* Bodies are drawn from the universal civic register by open, publicly verifiable draws, stratified by age, gender and geography; alternates of the same stratum fill vacated seats (Art. 4.3.1).  
+* **Odd-Parity Chambers (Art. 4.2):**  
+  * Local Mediation Panels: 3 citizens, drawn for each dispute and dissolved when they rule; no mandate.  
+  * Neighborhood Sortition Councils: 15 citizens. A Council exists only from a threshold that Organic Law fixes between 100 and 200 adults (provisionally 150, dissolved below 120: Annex OL-10). Below it, the assembly of all adult residents decides internal matters.  
+  * Bioregional Citizen Assemblies: 101 citizens.  
+  * Continental Governance Chambers: 301 citizens.  
+  * Global Commons Assembly: 1,001 citizens.  
+* **Mandate Length:** For the bodies of 15 to 1,001 seats the draw also draws the length of each mandate, within ranges fixed by Organic Law and never longer than 18 months. The length is sealed at the draw and disclosed at least one month before the mandate ends, three months where service is at least half a working week. The Annex states no ranges yet, so every range used in a run is an assumption and is labelled as one.  
+* **Rotation (Art. 4.3.3):** Seats therefore renew one at a time, not in fixed tranches. No one serves consecutive mandates in the same tier; the hiatus is twice the length served. Panel members observe it too.  
+* **Service (Art. 4.3.2):** Orientation at a first mandate, then free withdrawal; one deferral without a reason; at most half a working week, with release from routine labor in proportion.  
+* **Voting Thresholds (Art. 4.5), counted on all seated members:**  
+  * Simple Majority (more than half): routine scheduling, procedural motions, immediate emergency responses. An emergency decree lapses after 30 days unless ratified at 60%.  
+  * Qualified Majority ($60\\%$): the default for every decision without an assigned threshold, including development plans, resource allocations, treaties and general statutes.  
+  * Supermajority ($75\\%$): constitutional amendments (two votes, newly drawn members, a cooling period: Art. 4.5.5), expansions of fundamental rights, de-commodification, changes to the survival baseline, restorative measures under Art. 1.8.6. The rights of Chapter I can be expanded, never diminished (Art. 1.7).  
+* **Reserves (Art. 3.6):** The Bioregional Assembly (101) oversees the Strategic Physical Reserves. Their immediate mobilization in a certified emergency needs a simple majority and is reviewed after 30 days.
 
-#### **Graduated Sanctions & Metabolic Decoupling (Art. 5.2)**
+#### **Reciprocity Measures (Art. 5.2)**
 
-When an agent persistently refuses civic maintenance shifts without certified medical etiology, Layer 3 triggers an automated 4-stage state machine:
+When an able-bodied adult systematically refuses assigned shifts without medical cause, the response has three steps. Each is a decision or a rule applied by people; the state machine only records it.
 
-  \[Compliant State\]  
-         │ (Unexcused labor shift refusal)  
+  \[Contributing\]  
+         │ (Systematic refusal without medical cause)  
          ▼  
-  \[Stage 1: Mediation Audit\] ──(Resolved)──► \[Compliant State\]  
+  \[Measure 1: Accompaniment before a Panel of 3\] ── looks for burnout or hidden disability  
          │ (Persistent refusal)  
          ▼  
-  \[Stage 2: Tier 3 Access Suspension\] ──(Resumes labor)──► \[Compliant State\]  
-         │ (Persistent refusal)  
+  \[Measure 2: Exclusion from Tier 3 fabrication, advanced computing, inter-basin transit\]  
+         │ (Persistent refusal, and only where the condition below holds)  
          ▼  
-  \[Stage 3: Demarchic Franchise Revocation\] ──(Resumes labor)──► \[Compliant State\]  
-         │ (Persistent refusal)  
-         ▼  
-  \[Stage 4: Metabolic Decoupling & Tier 1 Clamping\]
+  \[Measure 3: Reassignment of floor area above the Tier 1 shelter baseline\]
 
-* **Execution of Stage 4:** Kinetic eviction and incarceration are unconstitutional (Art. 2.3, 8.5). Layer 3 instructs Layer 1 to physically reroute secondary utility loops (3-phase industrial power, high-volume data conduits, pressurized workshop air) away from the asset perimeter to incoming stewards, while clamping the dwelling footprint to an autonomous Tier 1 Survival Capsule (potable water, basic thermal conditioning, survival calories).  
-* **Restitution:** Reintegration to full civic standing and Tier 3 claims is immediate *ipso jure* upon resumption of scheduled reciprocity shifts (Art. 5.2.3).
+  From every state: first resumed shift, or agreed equivalent ──► \[Contributing\]
+
+* **Condition for Measure 3:** only where the extra floor area causes communal maintenance loads that the person refuses to reciprocate, decided by a Local Mediation Panel. Tier 1 shelter, preferably in place, is never conditioned.  
+* **What no measure touches:** Tier 1 (water, food, shelter, medical care), political rights, and eligibility for sortition (Art. 5.2.1, 5.2.3). No utility is cut or rerouted to put pressure on a person (Art. 1.3.3).  
+* **Return:** Tier 3 access is restored automatically at the first resumed shift or mutually agreed equivalent (Art. 5.2.3).  
+* **Assumed, not constitutional:** the delays between measures and the way people respond to them.
 
 #### **Restorative Justice & Detention Protocols (Art. 8.4, 8.5)**
 
-* Harms are adjudicated via Fact-Centric Inquiry (*Inquisitio Facti*) by 15-citizen sortition tribunals.  
-* Severe predatory violence triggers *Custodia Civilis Territorialis*: non-carceral confinement in comfortable, self-contained residential suites with open gardens and medical care, requiring biannual sortition review under a 60% qualified majority (Art. 8.5.2, 8.6.2).
+* Harms pass through three stages in order: direct sitting before a mediator, community restorative circle, and binding ruling by a tribunal of 15 drawn citizens through Fact-Centric Inquiry (Art. 8.4).  
+* Predatory violence that resists stabilization, or continued stalking or threats after a ruling and a relocation, leads to civil custody: daylight residential suites with open gardens, meals and psychiatric care, never incarceration (Art. 8.5.1, 8.5.2).  
+* Emergency detention is validated by 15 drawn citizens within 72 hours or the person is released. Custody is re-examined every 180 days by a newly drawn jury of 15 and needs a 60% majority each time (Art. 8.5.3, 8.6.2).
 
 ## **3\. Multi-Scale Chronological Loop (Segmented Execution Engine)**
 
@@ -188,22 +197,22 @@ To resolve the tension between sub-second physics and multi-year social evolutio
 
   \============================================================================  
   CHRONO-SCALE 4: Macro-Tick (Weeks, Quarters, Years)  
-  \- 91-Day sortition tranche rotation & cohort mentoring  
-  \- Strategic Physical Reserve audit (12-24 mo grain, 36 mo hardware)  
+  \- Seat-by-seat renewal at the drawn mandate lengths (Art. 4.2)  
+  \- Strategic Physical Reserve audit (12-24 mo of Tier 1 output, Art. 3.5.2)  
   \- Annual Bioregional Ecological Carrying Capacity (ECC) & Status updates  
   \----------------------------------------------------------------------------  
     CHRONO-SCALE 3: Daily Metabolic Tick (24 Hours)  
     \- Reconcile hydrologic evaporation & soil infiltration  
-    \- Execute Convex Allocation Optimizer (Art. 3.1.5) & pro-rata scaling  
-    \- Layer 3 sanction state machine transitions & informal barter updates  
+    \- Execute allocation optimizer & certified-shortage scaling (Art. 1.3.5)  
+    \- Reciprocity measure transitions (Art. 5.2.2) & informal barter updates  
     \--------------------------------------------------------------------------  
       CHRONO-SCALE 2: Sub-Tick (4 to 8-Hour Operational Shifts)  
-      \- Dynamic task matching (Dutch matching intervals, Art. 5.1.3)  
+      \- Dynamic task matching (effort multipliers 3x-5x, Art. 5.1.3)  
       \- Agent work vs. absenteeism decisions & skill-to-task compatibility  
       \- Machine wear accumulation & stochastic Weibull breakdown events  
       \------------------------------------------------------------------------  
         CHRONO-SCALE 1: Micro-Step (10^-1 to 10^1 Seconds)  
-        \- Sub-second analog governor trips & droop control (Art. 6.1.3)  
+        \- Sub-second analog governor trips & droop control  
         \- Hydraulic surge valve response damping Joukowsky pressure spikes  
         \- Synchronous grid stability & instantaneous load shedding  
   \============================================================================
@@ -261,7 +270,7 @@ Agent attributes are initialized directly from replicated behavioral economics, 
 ### **Recommended Scientific Stack**
 
 * **Simulation Core:** **Julia 1.10+** (utilizing Agents.jl for high-throughput multi-agent execution) or **Python 3.11+** (utilizing Mesa and NumPy).  
-* **Convex Optimization:** **CVXPY** with OSQP or Clarabel interior-point solvers for daily convex thermodynamic allocation (Art. 3.1.5)\[cite: 1\].  
+* **Convex Optimization:** **CVXPY** with OSQP or Clarabel interior-point solvers for daily convex thermodynamic allocation.  
 * **Network Graph Analytics:** **NetworkX** / Graphs.jl for physical microgrid topologies, fluid conduit networks, and evolving social trust networks.  
 * **Geospatial Processing:** **GeoPandas**, **Rasterio**, and **Xarray** for NetCDF ERA5-Land ingestion, HydroSHEDS clipping, and SoilGrids tensor extraction.  
 * **Analytical Storage:** **DuckDB** and **Apache Parquet** for persisting high-frequency columnar time-series data without database overhead.
@@ -271,7 +280,7 @@ Agent attributes are initialized directly from replicated behavioral economics, 
 Plaintext  
 one-simulator/  
 ├── README.md                          \<-- Project vision & RFC call for contributors  
-├── LICENSE                            \<-- Copyfarleft / Open Access Covenant (Art. 1.4.3)\[cite: 1\]  
+├── LICENSE                            \<-- AGPL-3.0-or-later; open works, Art. 1.5.2  
 ├── docs/  
 │   ├── ONE\_CONSTITUTION.md            \<-- Full constitutional reference text\[cite: 1\]  
 │   ├── SIM\_SPECIFICATION.md           \<-- This document (formal mathematical mapping)  
@@ -287,15 +296,15 @@ one-simulator/
 │   ├── layer1\_technosphere/  
 │   │   ├── microgrid.jl               \<-- DC/AC network state, droop response & interlocks\[cite: 1\]  
 │   │   ├── asset\_lifecycle.jl         \<-- Weibull MTBF hazard rate & BOM inventories\[cite: 1\]  
-│   │   └── convex\_allocator.jl        \<-- Art. 3.1.5 solver & lexicographic operator\[cite: 1\]  
+│   │   └── convex\_allocator.jl        \<-- Allocation solver & lexicographic operator  
 │   ├── layer2\_agents/  
 │   │   ├── citizen.jl                 \<-- Agent struct (HEXACO, Camerer, SkillMatrix)  
 │   │   ├── utility.jl                 \<-- Daily work/shirk/exploit decision calculus\[cite: 1\]  
 │   │   └── informal\_markets.jl        \<-- Shadow barter dynamics & kinship bias\[cite: 1\]  
 │   ├── layer3\_governance/  
 │   │   ├── sortition.jl               \<-- Cryptographic demarchic sampling (3 to 1001)\[cite: 1\]  
-│   │   ├── sanction\_fsm.jl            \<-- 4-Stage decoupling & Tier 1 clamping logic\[cite: 1\]  
-│   │   └── restorative\_justice.jl     \<-- Custodia Civilis & 15-juror arbitration tribunals\[cite: 1\]  
+│   │   ├── sanction\_fsm.jl            \<-- Three reciprocity measures of Art. 5.2.2  
+│   │   └── restorative\_justice.jl     \<-- Three-stage ladder & civil custody, Art. 8.4-8.5  
 │   └── engine/  
 │       ├── scheduler.jl               \<-- 4-Scale nested temporal execution loop  
 │       └── metrics.jl                 \<-- Tipping point, ECC breach & collapse telemetry\[cite: 1\]  
@@ -313,8 +322,8 @@ one-simulator/
 To engage academic institutions, complex systems researchers, and open-source contributors, ONE-SIM poses three explicit **Systemic Stress-Test Challenges**:
 
 > 1. **The Free-Rider Delinquency Threshold ($C\_{\\text{crit}}$):**  
->    What is the critical proportion of persistent free-riders ($H \< 2.0$) required to collapse Tier 1 life support before the 4-Stage Sanction Ladder (Art. 5.2) can restore metabolic reciprocity\[cite: 1\]?  
+>    What is the critical proportion of persistent free-riders ($H \< 2.0$) required to collapse Tier 1 life support before the three measures of Art. 5.2.2 can restore reciprocity?  
 > 2. **The Demarchic Capture Vector:**  
->    Given a 15-member sortition council (Art. 4.2.2), can an organized faction of $k \\ge 3$ strategic agents successfully capture 60% qualified majorities over three consecutive 91-day rotation tranches (Art. 4.3.3) under conditions of information asymmetry\[cite: 1\]?  
+>    Given a 15-member sortition council (Art. 4.2.2), can an organized faction of $k \\ge 3$ strategic agents hold 60% majorities while seats renew one by one at individually drawn mandate lengths (Art. 4.2, 4.3.3), under conditions of information asymmetry and with a second reading available on petition (Art. 4.3.6)?  
 > 3. **The Non-Monetary Inter-Basin Reciprocity Equilibrium:**  
->    Can direct physical exergy-for-resource compacts between asymmetric bioregions (e.g., Solar Sahara exporting exergy to Sub-Arctic Alaska for timber/rare metals, Art. 10.3) remain stable against terms-of-trade arbitrage without re-introducing fiat pricing or debt structures\[cite: 1\]?
+>    Can direct physical exergy-for-resource compacts between asymmetric bioregions (e.g., Solar Sahara exporting exergy to Sub-Arctic Alaska for timber/rare metals, Art. 10.3) remain stable against terms-of-trade arbitrage without re-introducing fiat pricing or debt structures, when disputes go first to a forum drawn by lot (Art. 10.3.3) and basins with a surplus give Tier 1 solidarity without return (Art. 10.3.4)?

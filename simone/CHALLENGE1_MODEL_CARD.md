@@ -13,7 +13,7 @@ At what share of persistent free riders among the able adults does Tier 1 fail, 
 - **Free rider:** an able adult who does not work shifts unless a ladder measure brings them back. The share is set directly and swept from 0 to 1. It is not derived from HEXACO-H: the rule `H < 2.0` of `simone-specs.md` gives about 3% under the spec's own distribution, far below the 10% to 35% seen in experiments (`data/calibration_sources.md` §6).
 - **Collapse:** two signals are recorded, and the choice between them is left open.
   - *Floor breach:* the reserve falls below 30 days of rations (Art. 6.1.2).
-  - *Ration cut:* Tier 1 is served below 100%, pro rata for everyone (Art. 3.6.2).
+  - *Ration cut:* Tier 1 is served below 100%, the same fraction for everyone. Art. 1.3.5 shares a certified shortage in proportion to need, after transfers and a bounded draw on recoverable resources; here needs are equal and those two steps are left out (model simplification).
 - **Critical share:** smallest share at which at least half of the seeds show the signal within the horizon.
 
 ## Model in short

@@ -127,10 +127,13 @@ Foundation ONE will **only** be legally chartered under Swiss Civil Law (ZGB Art
 
 ## **IX. PHASE 7: HIGH-FIDELITY 4-LAYER INTEGRATION (`simone-specs.md`)**
 
-- [x] **Task 7.1: Layer 0 — Abiotic & Hydrological Substrate** *(Baseline in `src/layer0_abiotic.jl`)*
-- [x] **Task 7.2: Layer 1 — Technical-Productive Logistics & Leontief Invariants** *(Baseline in `src/layer1_leontief.jl` & `data/leontief_12sector_matrix.json`)*
-- [x] **Task 7.3: Layer 2 — Heterogeneous Agent Psychometrics** *(Baseline in `src/layer2_psychometrics.jl`)*
-- [x] **Task 7.4: Layer 3 — Institutional State Machines & Demarchy** *(Baseline in `src/layer3_sortition.jl` & `examples/run_sybil_sortition_attack.jl`)*
+Open. Each layer has a baseline: standalone functions with tests. No layer feeds another in any run ([`STATUS.md`](STATUS.md), sections 2 and 7).
+
+- [ ] **Task 7.1: Layer 0 — Abiotic & Hydrological Substrate** *(Baseline only, in `src/layer0_abiotic.jl`)*
+- [ ] **Task 7.2: Layer 1 — Technical-Productive Logistics & Leontief Invariants** *(Baseline only, in `src/layer1_leontief.jl` & `data/leontief_12sector_matrix.json`)*
+- [ ] **Task 7.3: Layer 2 — Heterogeneous Agent Psychometrics** *(Baseline only, in `src/layer2_psychometrics.jl`)*
+- [ ] **Task 7.4: Layer 3 — Institutional State Machines & Demarchy** *(Baseline only, in `src/layer3_sortition.jl` & `src/layer3_reciprocity_ladder.jl`)*
+- [ ] **Task 7.5: Connect the four layers in one run** *(nothing yet; `examples/run_full_4layer_year.jl` calls the functions side by side)*
 
 ---
 
