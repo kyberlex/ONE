@@ -312,7 +312,7 @@
     "map_vol0": "Svalbard (78° K) • Tohumun Doğuşu",
     "map_vol1": "Detroit ve Windsor • Endüstriyel Direniş",
     "map_vol2": "İsviçre Alpleri • Hidroelektrik Kuşatması",
-    "map_vol3": "Amazon Havzası • Su ve Orman Egemenliği",
+    "map_vol3": "CİLT 3: ATACAMA",
     "map_vol4": "Malakka Boğazı • Serbest Deniz Koridoru",
     "map_vol5": "Cenevre • Nihai Kurucu Duruşma",
     "btn_coming_soon": "Yakında",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "Ateş Nehri",
-      "subtitle": "Cilt 3: Amazon Havzası ve And Dağları",
-      "theater": "Amazon ve Andlar",
+      "subtitle": "Cilt 3: Atacama ve And Altiplano'su",
+      "theater": "Atacama Çölü, Şili",
       "core_theme": "Nehir havzası savunması, zehirli ilaçlama dronlarının engellenmesi ve yerli intifa sözleşmeleri.",
       "hook": "Bu nehir özel mülk değildir: koskoca bir kıtanın dolaşım sistemidir."
     },
     "vol4": {
-      "title": "Deniz Boğazı Kalkanı",
+      "title": "Deniz Müşterekleri",
       "subtitle": "Cilt 4: Malakka Boğazı ve Avrasya",
       "theater": "Güneydoğu Asya ve Hint-Pasifik",
       "core_theme": "Limanların algoritmik boykotu, konteyner barikatları ve denizaltı fiber optik kablolarının onarımı.",

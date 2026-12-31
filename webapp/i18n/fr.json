@@ -312,7 +312,7 @@
     "map_vol0": "VOL 0 : SVALBARD",
     "map_vol1": "VOL 1 : DÉTROIT",
     "map_vol2": "VOL 2 : ALPES",
-    "map_vol3": "VOL 3 : AMAZONIE",
+    "map_vol3": "VOL 3 : ATACAMA",
     "map_vol4": "VOL 4 : MALACCA",
     "map_vol5": "VOL 5 : GENÈVE",
     "btn_coming_soon": "Bientôt disponible",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "Fleuve de Feu",
-      "subtitle": "Volume 3 : Bassin Amazonien & Andes",
-      "theater": "Amazonie & Andes",
+      "subtitle": "Volume 3 : Atacama & Altiplano andin",
+      "theater": "Désert d'Atacama, Chili",
       "core_theme": "Défense des bassins hydrologiques, neutralisation de drones épandeurs et usufruit partagé avec les peuples autochtones.",
       "hook": "Le fleuve n'est pas une propriété privée : c'est l'appareil circulatoire de tout le continent."
     },
     "vol4": {
-      "title": "La Fosse Maritime",
+      "title": "Les Communs maritimes",
       "subtitle": "Volume 4 : Détroit de Malacca & Eurasie",
       "theater": "Asie du Sud-Est & Indo-Pacifique",
       "core_theme": "Blocage algorithmique des terminaux, barricades de conteneurs et rétablissement des dorsales sous-marines.",

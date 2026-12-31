@@ -312,7 +312,7 @@
     "map_vol0": "BAND 0: SVALBARD",
     "map_vol1": "BAND 1: DETROIT",
     "map_vol2": "BAND 2: ALPEN",
-    "map_vol3": "BAND 3: AMAZONAS",
+    "map_vol3": "BAND 3: ATACAMA",
     "map_vol4": "BAND 4: MALAKKA",
     "map_vol5": "BAND 5: GENF",
     "btn_coming_soon": "Demnächst",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "Fluss aus Feuer",
-      "subtitle": "Band 3: Amazonasbecken & Anden",
-      "theater": "Amazonien & Anden",
+      "subtitle": "Band 3: Atacama & Anden-Altiplano",
+      "theater": "Atacama-Wüste, Chile",
       "core_theme": "Wassereinzugsgebiets-Verteidigung, Abfangen von Pestizid-Drohnen und indigene Nießbrauch-Bündnisse.",
       "hook": "Der Fluss ist kein Privatbesitz: Er ist das Kreislaufsystem des gesamten Kontinents."
     },
     "vol4": {
-      "title": "Der Maritime Graben",
+      "title": "Die maritime Allmende",
       "subtitle": "Band 4: Straße von Malakka & Eurasien",
       "theater": "Südostasien & Indo-Pazifik",
       "core_theme": "Algorithmische Hafenblockaden, Container-Barrikaden und Wiederherstellung von Unterseekabeln.",

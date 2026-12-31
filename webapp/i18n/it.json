@@ -312,7 +312,7 @@
     "map_vol0": "VOL 0: SVALBARD",
     "map_vol1": "VOL 1: DETROIT",
     "map_vol2": "VOL 2: ALPI",
-    "map_vol3": "VOL 3: AMAZZONIA",
+    "map_vol3": "VOL 3: ATACAMA",
     "map_vol4": "VOL 4: MALACCA",
     "map_vol5": "VOL 5: GINEVRA",
     "btn_coming_soon": "Prossimamente",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "Fiume di Fuoco",
-      "subtitle": "Volume 3: Bacino Amazzonico e Ande",
-      "theater": "Amazzonia e Ande",
+      "subtitle": "Volume 3: Atacama & Altiplano Andino",
+      "theater": "Deserto di Atacama, Cile",
       "core_theme": "Difesa del bacino idrografico, droni anti-diserbante e patti di usufrutto con le comunità indigene.",
       "hook": "Il fiume non è proprietà privata: è l'apparato circolatorio dell'intero continente."
     },
     "vol4": {
-      "title": "La Fossa Marittima",
+      "title": "I Beni Comuni Marittimi",
       "subtitle": "Volume 4: Stretto di Malacca ed Eurasia",
       "theater": "Sud-Est Asiatico e Indo-Pacifico",
       "core_theme": "Blocco algoritmico dei porti, barricate coi container marittimi e ripristino delle fibre ottiche sottomarine.",

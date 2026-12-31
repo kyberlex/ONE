@@ -312,7 +312,7 @@
     "map_vol0": "VOL. 0: SVALBARD",
     "map_vol1": "VOL. 1: DETROIT",
     "map_vol2": "VOL 2: ALPES",
-    "map_vol3": "VOL 3: AMAZONAS",
+    "map_vol3": "VOL. 3: ATACAMA",
     "map_vol4": "VOL 4: MALACA",
     "map_vol5": "VOL 5: GINEBRA",
     "btn_coming_soon": "Próximamente",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "Río de Fuego",
-      "subtitle": "Volumen 3: Cuenca Amazónica y Andes",
-      "theater": "Amazonía y Andes",
+      "subtitle": "Volumen 3: Atacama y el Altiplano Andino",
+      "theater": "Desierto de Atacama, Chile",
       "core_theme": "Defensa de la cuenca hídrica, interceptación de drones con glifosato y pactos de usufructo indígena.",
       "hook": "El río no es propiedad privada: es el sistema circulatorio del continente entero."
     },
     "vol4": {
-      "title": "La Fosa Marítima",
+      "title": "Los bienes comunes marítimos",
       "subtitle": "Volumen 4: Estrecho de Malaca y Eurasia",
       "theater": "Sudeste Asiático e Indo-Pacífico",
       "core_theme": "Bloqueo algorítmico de puertos, barricadas con contenedores y restauración de cables submarinos.",

@@ -312,7 +312,7 @@
     "map_vol0": "Svalbard (78° N) • Asal Usul Benih",
     "map_vol1": "Detroit & Windsor • Pembangkangan Industri",
     "map_vol2": "Pegunungan Alpen • Pengepungan Hidroelektrik",
-    "map_vol3": "Sungai Amazon • Kedaulatan Air & Tanah",
+    "map_vol3": "VOL 3: ATACAMA",
     "map_vol4": "Selat Malaka • Penjaga Jalur Laut Bebas",
     "map_vol5": "Jenewa • Sidang Akhir Konvergensi",
     "btn_coming_soon": "Segera Hadir",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "Sungai Api Kedaulatan",
-      "subtitle": "Volume 3: Cekungan Amazon dan Pegunungan Andes",
-      "theater": "Amazon dan Andes",
+      "subtitle": "Volume 3: Atacama & Altiplano Andes",
+      "theater": "Gurun Atacama, Chili",
       "core_theme": "Pertahanan daerah aliran sungai, pencegatan drone racun kimia, dan pakta hak pakai masyarakat adat.",
       "hook": "Sungai ini bukan aset korporasi: sungai ini adalah pembuluh darah seluruh benua."
     },
     "vol4": {
-      "title": "Palung Jalur Laut Bebas",
+      "title": "Ranah Bersama Maritim",
       "subtitle": "Volume 4: Selat Malaka dan Eurasia",
       "theater": "Asia Tenggara dan Indo-Pasifik",
       "core_theme": "Pemogokan logistik pelabuhan, barikade kontainer kargo, dan perbaikan kabel serat optik bawah laut.",
