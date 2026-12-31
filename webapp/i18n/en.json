@@ -312,7 +312,7 @@
     "map_vol0": "VOL 0: SVALBARD",
     "map_vol1": "VOL 1: DETROIT",
     "map_vol2": "VOL 2: ALPS",
-    "map_vol3": "VOL 3: AMAZON",
+    "map_vol3": "VOL 3: ATACAMA",
     "map_vol4": "VOL 4: MALACCA",
     "map_vol5": "VOL 5: GENEVA",
     "btn_coming_soon": "Coming Soon",
@@ -346,13 +346,13 @@
     },
     "vol3": {
       "title": "River of Fire",
-      "subtitle": "Volume 3: Amazon Basin & Andes",
-      "theater": "Amazonia & Andes",
+      "subtitle": "Volume 3: Atacama & Andean Altiplano",
+      "theater": "Atacama Desert, Chile",
       "core_theme": "Hydrological commons defense, anti-glyphosate drone intercepts, and indigenous usufruct pacts.",
       "hook": "The river is not private property: it is the circulatory system of the continent."
     },
     "vol4": {
-      "title": "The Maritime Trench",
+      "title": "The Maritime Commons",
       "subtitle": "Volume 4: Strait of Malacca & Eurasia",
       "theater": "Southeast Asia & Indo-Pacific",
       "core_theme": "Algorithmic port seizures, container stack barricades, and subsea fiber-optic restoration.",
@@ -373,7 +373,7 @@
   },
   "footer": {
     "line1": "OPEN NETWORKED EARTH (O.N.E.) • Copyfarleft Open Usufruct Covenants • Zero Allodial Copyright",
-    "line2": "Deterministic Multi-Agent Engine Synchronized with Origin Main • Canonical Constitution v2.0-RATIFIED"
+    "line2": "Deterministic Multi-Agent Engine Synchronized with Origin Main • Constitution: draft, open to objections"
   },
   "roadmap_phases": [
     {

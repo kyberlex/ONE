@@ -22,7 +22,7 @@
     },
     {
       "id": "vol1",
-      "title": "Volume 1: Day Zero",
+      "title": "Volume 1: Ground Zero",
       "subtitle": "The Ignition — Detroit & The Great Lakes",
       "status": "Complete & Available",
       "theater": "Detroit, MI / Windsor, ON (Detroit River Border)",
@@ -42,7 +42,7 @@
     },
     {
       "id": "vol2",
-      "title": "Volume 2: The Transalpine Corridor",
+      "title": "Volume 2: The Alpine Redoubt",
       "subtitle": "The Hydro-Electric Penstock & The Mountain Catenary",
       "status": "Complete & Available",
       "theater": "The Alps / Valais / Aosta / Ticino Water Basins",
@@ -62,10 +62,10 @@
     },
     {
       "id": "vol3",
-      "title": "Volume 3: The Forest of Shadows",
+      "title": "Volume 3: River of Fire",
       "subtitle": "The Agroforestry Shield & The Sluice Barricade",
       "status": "Complete & Available",
-      "theater": "The Amazon Basin & Andean Headwaters",
+      "theater": "Atacama Desert / Calama / Andean Altiplano, Chile",
       "cover_image": "assets/cover_vol3.jpg",
       "core_theme": "Hydrological equilibrium, non-carceral alloparenting, defense against agrochemical corporate incursions",
       "hook": "THEY CARRY NO WEAPONS. THEY ANSWER TO NO CARTEL. THEY HAVE AN ABANDONED DEEP-SHAFT MINE IN THE ATACAMA, A PRIVATIZED AQUIFER HELD AT GUNPOINT, AND 168 HOURS TO QUENCH A CONTINENT'S THIRST WITHOUT FIRING A SINGLE SHOT.",
@@ -82,7 +82,7 @@
     },
     {
       "id": "vol4",
-      "title": "Volume 4: The Maritime Trench",
+      "title": "Volume 4: The Maritime Commons",
       "subtitle": "The Container Grid & The Fiber-Optic Strait",
       "status": "Complete & Available",
       "theater": "Strait of Malacca / Singapore / Batam Archipelago",
@@ -102,7 +102,7 @@
     },
     {
       "id": "vol5",
-      "title": "Volume 5: The Convergence",
+      "title": "Volume 5: The Convergence Summit",
       "subtitle": "The Lake Léman Assembly & The Universal Jubilee",
       "status": "Complete & Available",
       "theater": "Geneva / Palais des Nations / Lake Léman",
@@ -123,7 +123,7 @@
   ],
   "constitution_edition": {
     "title": "The Living Constitution of O.N.E.",
-    "version": "Canonical v2.0-RATIFIED",
+    "version": "Draft, open to objections",
     "downloads": [
       {
         "label": "Full Constitution (EPUB)",
