@@ -1,5 +1,7 @@
 # **SIM-QA-10 — Hawkins-Simon Viability Under Resource Embargo: Results**
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 3.1 `f62c9661`, 3.3 `ef95e53b`, 3.5 `dd817a1f`. The run of 2026-10-30 recorded no version; these hashes were added on 2027-01-01.
+
 **Author:** Kyberlex (`kyberlex@proton.me`)
 **Docket:** `SIM-QA-10` in [`oasis/external_critics_round2/CRITIC_ADVERSARIAL_DOCKETS_STAGE2.md`](../../../oasis/external_critics_round2/CRITIC_ADVERSARIAL_DOCKETS_STAGE2.md)
 **Script:** [`simone/benchmarks/sim_qa_10_embargo.jl`](../sim_qa_10_embargo.jl)

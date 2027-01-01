@@ -1,5 +1,7 @@
 # SIM-QA-19 (revision) — H5 Second Reading and H6 Drawn Mandate Length: Results
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.2 `c4313c4b`, 4.3 `5e237951`. The run of 2026-11-12 recorded no version; these hashes were added on 2027-01-01.
+
 > [!IMPORTANT]
 > **Labels outdated (2026-12-31).** "Fixed 6 months (current)" is the text of November 2026. The rules tested here as H5 (second reading) and H6 (drawn mandate length) are now Art. 4.3.6 and Art. 4.2; the row K = 12 is the one in Annex OL-9. The numbers for the adopted rules still apply, so nothing was run again.
 

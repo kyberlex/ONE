@@ -1,5 +1,7 @@
 # SIM-QA-21 X-8: council fill under Set B + H6 (synthetic, uncalibrated)
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.2 `c4313c4b`, 4.3 `5e237951`. The run of 2026-11-13 recorded no version; these hashes were added on 2027-01-01.
+
 reps = 1000, seed = 20261113, 120 counted months after 24 warm-up
 
 ## Months fully seated (share) and mean empty seats

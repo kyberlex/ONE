@@ -1,5 +1,7 @@
 # SIM-QA-18 (addendum) — H7 Part-Time Service: Results
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.2 `c4313c4b`, 4.3 `5e237951`. The run of 2026-11-12 recorded no version; these hashes were added on 2027-01-01.
+
 > [!IMPORTANT]
 > **Partly superseded on 2026-12-31.** The rows "B0" and "current service" (40 hours a week, fixed mandates up to 24 months) describe the text of November 2026; the constitution now allows at most half a working week and 18 months (Art. 4.2, 4.3.2). Part 3 was run again under the current text: [`sim_qa_18_current_text_results.md`](sim_qa_18_current_text_results.md). Sets A, B and C in Parts 1 and 2 remain what they were, options compared on assumptions; Set A keeps full-time service at 1,001 seats, which the text now rules out.
 

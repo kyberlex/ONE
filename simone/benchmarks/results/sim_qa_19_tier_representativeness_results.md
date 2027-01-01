@@ -1,5 +1,7 @@
 # SIM-QA-19 — Statistical Representativeness of the Sortition Tiers: Results
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.2 `c4313c4b`, 4.3 `5e237951`, 4.5 `bd6a301e`. The run of 2026-11-12 recorded no version; these hashes were added on 2027-01-01.
+
 **Docket:** `SIM-QA-19` ([`oasis/sim_resolutions_qa.md`](../../../oasis/sim_resolutions_qa.md))
 **Script:** [`simone/benchmarks/sim_qa_19_tier_representativeness.py`](../sim_qa_19_tier_representativeness.py) (Python 3 standard library only)
 **Author persona:** Kyberlex (`kyberlex@proton.me`) | **License:** AGPL-3.0-or-later

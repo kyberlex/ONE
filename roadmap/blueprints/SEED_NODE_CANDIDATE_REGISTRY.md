@@ -70,6 +70,14 @@ Galicia / PT   Andes (Ecuador)   Southeast Asia    Rift Valley     Ozarks (USA)
 
 ---
 
+### Sixth test place: a true desert (`NODE-06`)
+
+The five nodes above include a semi-arid highland but no true desert. `NODE-06` adds one: **hot desert (*BWh*)**, with very little rain, deep or salty water that takes energy to lift and clean, strong sun, and dust that wears out panels and bearings. No field site has been chosen and nothing has been tested yet. SIMONE models it on the Fezzan Basin (Central Sahara).
+
+With `NODE-06` this is the one list of test places, shared with [`simone/simone-specs.md`](../../simone/simone-specs.md). SIMONE also keeps two extreme tests that are not candidate sites: a sub-arctic basin and an atoll. The sizing matrix, the calculator and the habitat checks still cover the first five only.
+
+---
+
 ## 3. Global Candidate Nodes: Detailed Field Profiles
 
 ### NODE-01: Inland Rural Europe (Galicia, Spain / Central Portugal)

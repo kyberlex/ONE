@@ -28,6 +28,8 @@ Every Round 2 Adversarial Critic Docket tracked in [`oasis/external_critics_roun
 
 ## **2. Results Archive (`simone/benchmarks/results/`)**
 
+After each run, write the constitution version into the result file with `python3 simone/benchmarks/check_results.py --stamp FILE 4.2 4.3` (the articles the result depends on). Without `--stamp` the script lists the results whose articles have changed since.
+
 * [`results/sim_qa_10_embargo_results.md`](results/sim_qa_10_embargo_results.md)
 * [`results/sim_qa_11_petition_dos_results.md`](results/sim_qa_11_petition_dos_results.md)
 * [`results/sim_qa_12_13_14_consolidated_results.md`](results/sim_qa_12_13_14_consolidated_results.md)

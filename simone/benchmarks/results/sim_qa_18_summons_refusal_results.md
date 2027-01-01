@@ -1,5 +1,7 @@
 # SIM-QA-18 — Refusal of a Sortition Summons: Results
 
+**Constitution:** superseded; run on 2026-11-12 against an older text whose version was not recorded.
+
 > [!IMPORTANT]
 > **Superseded on 2026-12-31 by [`sim_qa_18_current_text_results.md`](sim_qa_18_current_text_results.md).** This run used rules the constitution no longer has: a council drawn at once for six months, a standing panel with a three-month mandate, councils in nodes of 50. "Current text" below means the text of November 2026. Kept as a record; the analytic faction table does not depend on those rules and still stands.
 

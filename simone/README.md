@@ -31,6 +31,8 @@ The example runs both models for 30 days and prints the final stocks of each, th
 
 It always implements the current text. When the constitution changes, SIMONE is adapted and every simulation the change affects is run again. The old result is kept and marked superseded.
 
+Every result file states the constitution version (date and hash) it was run against, and a check lists the results whose articles have changed since: `python3 simone/benchmarks/check_results.py`. For runs made before 2026-12-31 the version was not recorded: their hashes start from the text of 2026-12-28, and what had changed before that is in [`STATUS.md`](STATUS.md), section 6.
+
 ## Where help is useful
 
 Small, self-contained issues are tagged [`simone`](https://github.com/kyberlex/ONE/issues?q=is%3Aissue+label%3Asimone). Questions about solver choice, ABM performance or how to compare the two trajectories statistically are all welcome.

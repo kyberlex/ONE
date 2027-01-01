@@ -1,5 +1,7 @@
 # SIM-QA-30: Seed Node at Capacity (synthetic, uncalibrated)
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 6.1 `eee1e15c`, 9.1 `66689a59`, 10.4 `f4965f09`. The run of 2026-11-16 recorded no version; these hashes were added on 2027-01-01.
+
 `python3 sim_qa_30_seed_node_capacity.py`
 
 Node of 60, 80% contributing; capacity K = 1.2 x N0 = 72 rations a day; reserve 180 days; floor 30 days of current population; entry period 4 weeks; core hospitality 7 nights; transfer acceptance 50%.

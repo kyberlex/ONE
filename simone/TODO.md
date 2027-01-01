@@ -134,6 +134,9 @@ Open. Each layer has a baseline: standalone functions with tests. No layer feeds
 - [ ] **Task 7.3: Layer 2 — Heterogeneous Agent Psychometrics** *(Baseline only, in `src/layer2_psychometrics.jl`)*
 - [ ] **Task 7.4: Layer 3 — Institutional State Machines & Demarchy** *(Baseline only, in `src/layer3_sortition.jl` & `src/layer3_reciprocity_ladder.jl`)*
 - [ ] **Task 7.5: Connect the four layers in one run** *(nothing yet; `examples/run_full_4layer_year.jl` calls the functions side by side)*
+- [ ] **Task 7.6: Data for the true desert (`NODE-06`) and the two extreme tests** *(sub-arctic, atoll; `simone-specs.md`, "Test Places")*
+  - Archetype files in `data/archetypes/` with a source for each value, or "assumed". `arid_solar_basin.json` is semi-arid (320 mm of rain a year), not a desert.
+- [ ] **Task 7.7: Reproduce one real community whose data are known** *(a goal, not a condition for testing O.N.E.)*
 
 ---
 

@@ -23,7 +23,7 @@ roadmap/
 ├── calculate_seed_node_metabolism.py                # Parametric CLI calculator for PV, LFP, water, land & sortition
 └── blueprints/                                      # Actionable field manuals for physical Seed Nodes
     ├── INTER_NODE_NETWORK_REQUIREMENTS.md           # Working note: federation network requirements & candidate tools
-    ├── SEED_NODE_CANDIDATE_REGISTRY.md              # The 5 Orthogonal Climatic Testbeds (NODE-01 to NODE-05)
+    ├── SEED_NODE_CANDIDATE_REGISTRY.md              # 5 Orthogonal Climatic Testbeds (NODE-01 to NODE-05) + a true desert (NODE-06)
     ├── SEED_NODE_QUICKSTART_HANDBOOK.md             # 10-step founder startup checklist & anti-fragile rules
     ├── STAGE_0_LEGAL_INCEPTION_BLUEPRINT.md         # Two-Tier CLT/Co-op legal shield & zoning due diligence
     ├── STAGE_1_SURVIVAL_CORE_BLUEPRINT.md           # 40,000L cisterns, 48V LFP battery vaults & 180-day food cache
@@ -37,7 +37,7 @@ roadmap/
 
 | Stage | Blueprint File | Core Engineering & Legal Deliverables | Coupled Repository Modules |
 | :--- | :--- | :--- | :--- |
-| **Siting** | [`SEED_NODE_CANDIDATE_REGISTRY.md`](blueprints/SEED_NODE_CANDIDATE_REGISTRY.md) | 5 orthogonal planetary biomes (`Cfb`, `Cwb`, `Am`, `Aw`, `Dfa`) + MHU living vs. auxiliary masonry shell separation. | [`simone/data/archetypes/`](../simone/data/archetypes/) |
+| **Siting** | [`SEED_NODE_CANDIDATE_REGISTRY.md`](blueprints/SEED_NODE_CANDIDATE_REGISTRY.md) | 5 orthogonal planetary biomes (`Cfb`, `Cwb`, `Am`, `Aw`, `Dfa`), a true desert (`BWh`, no site yet) + MHU living vs. auxiliary masonry shell separation. | [`simone/data/archetypes/`](../simone/data/archetypes/) |
 | **Quickstart** | [`SEED_NODE_QUICKSTART_HANDBOOK.md`](blueprints/SEED_NODE_QUICKSTART_HANDBOOK.md) | 10-step field launch protocol, CapEx discipline, and prevention of intentional-community failure modes. | [`stewards/CALL_FOR_CO_STEWARDS.md`](../stewards/CALL_FOR_CO_STEWARDS.md) |
 | **Stage 0** | [`STAGE_0_LEGAL_INCEPTION_BLUEPRINT.md`](blueprints/STAGE_0_LEGAL_INCEPTION_BLUEPRINT.md) | Swiss Foundation / Verein asset lock + local cooperative usufruct lease; *Bestandsschutz* & unzoned rural compliance. | [`foundation/`](../foundation/) |
 | **Stage 1** | [`STAGE_1_SURVIVAL_CORE_BLUEPRINT.md`](blueprints/STAGE_1_SURVIVAL_CORE_BLUEPRINT.md) | Unconditional Tier 1 biological baseline: gravity water filtration, 380V/48V DC solar storage, MHU Passivhaus deployment. | [`habitat/`](../habitat/) |

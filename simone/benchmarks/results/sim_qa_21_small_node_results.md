@@ -1,5 +1,7 @@
 # SIM-QA-21 — Governance of Nodes Below the Council Threshold: Results
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.2 `c4313c4b`, 4.3 `5e237951`. The run of 2026-11-12 recorded no version; these hashes were added on 2027-01-01.
+
 > [!IMPORTANT]
 > **Baseline outdated (2026-12-31).** "B0, current text" is the text of November 2026: a council from 50 adults, six-month mandates, a standing panel below that. The constitution adopted the alternative tested here as H2, with a council from 150 adults (Art. 4.2.1, Annex OL-10). The seat-filling part was run again in [`sim_qa_21_x8_set_b_fill_results.md`](sim_qa_21_x8_set_b_fill_results.md). Kept as the record of why the rule changed.
 

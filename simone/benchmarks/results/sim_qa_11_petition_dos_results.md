@@ -1,5 +1,7 @@
 # SIM-QA-11 — Demarchic Sortition Jury DoS / Petition Flooding: Results
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.2 `c4313c4b`, 4.3 `5e237951`, 7.4 `601dfdfe`. The run of 2026-10-30 recorded no version; these hashes were added on 2027-01-01.
+
 > [!IMPORTANT]
 > **One section outdated (2026-12-31).** The "Tier-0 plebiscite-forcing" figures rest on a rule that is no longer in Art. 4.2.1: panels of three now rule on one dispute and are dissolved, and cannot force a plebiscite. "Current text" (S0) means the text before the petition rules of Art. 4.3.5. The rest is unaffected.
 

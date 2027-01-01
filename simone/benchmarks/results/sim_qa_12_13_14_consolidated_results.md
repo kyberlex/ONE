@@ -1,5 +1,7 @@
 # **CONSOLIDATED BENCHMARK RESULTS: `SIM-QA-12`, `SIM-QA-13`, `SIM-QA-14`**
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; rests on no article. The run of 2026-11-02 recorded no version; these hashes were added on 2027-01-01.
+
 **Document Path:** `simone/benchmarks/results/sim_qa_12_13_14_consolidated_results.md`  
 **Author:** Kyberlex (`kyberlex@proton.me`)  
 **Parent Board:** [`oasis/external_critics_round2/CRITIC_ADVERSARIAL_DOCKETS_STAGE2.md`](../../../oasis/external_critics_round2/CRITIC_ADVERSARIAL_DOCKETS_STAGE2.md)  

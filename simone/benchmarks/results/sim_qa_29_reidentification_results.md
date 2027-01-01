@@ -1,5 +1,7 @@
 # SIM-QA-29 RED-10: Re-Identification in Small Nodes (synthetic, uncalibrated)
 
+**Constitution:** text of 2026-12-28, sha256 `1bc9296b5b31`; articles 4.3 `5e237951`, 7.4 `601dfdfe`. The run of 2026-11-16 recorded no version; these hashes were added on 2027-01-01.
+
 `python3 sim_qa_29_reidentification.py --reps 400 --seed 20261116`
 
 Share of a node's adults alone in their (age field, gender) cell, and in cells smaller than 5 and 10.

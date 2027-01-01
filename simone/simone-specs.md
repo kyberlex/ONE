@@ -15,7 +15,7 @@ Most socio-economic and macroeconomic models fail because they rely on homogeneo
 > 3. **Agent-Based Modeling (ABM):** Micro-founded human agents parameterized with empirically verified psychometrics, cognitive bounds, and antisocial/deviant dispositions.  
 > 4. **Institutional Finite State Machines (FSM):** Sortition bodies with individually drawn mandates, the reciprocity measures of Art. 5.2.2, and the restorative justice ladder of Art. 8.4. The state machines describe what drawn bodies decide; no code decides about a person (Art. 7.1.2).
 
-**Design principle: enough detail.** Large simulations often fail to mirror reality because they are too coarse. SIMONE must not have this defect: where a detail can change the result, it is modelled, not averaged away.
+**Design principle: enough detail.** Large simulations often fail to mirror reality because they are too coarse. SIMONE must not have this defect: where a detail can change the result, it is modelled, not averaged away. But a detail with no source adds error: each detail has a source or is marked "assumed", and results come with a sensitivity check. As a goal, not as a condition for testing O.N.E., the model should be able to reproduce at least one real community whose data are known.
 
 The goal of ONE-SIM is to expose systemic fragilities, holdout vulnerabilities, free-rider cascades, and deliberative deadlock thresholds prior to any physical implementation.
 
@@ -232,17 +232,26 @@ To eliminate arbitrary parameters, Layer 0 ingests open-access global Earth obse
 | **Pedology** | **SoilGrids (ISRIC)** | 250-meter raster (6 depth layers) | Soil Organic Carbon (SOC), pH, clay/sand/silt %, AWC. |
 | **Land Cover** | **ESA WorldCover** | 10-meter raster | Biomass baseline, arable footprint, surface roughness. |
 
-### **Archetypal Bioregional Nodes**
+### **Test Places**
 
-The planet's physical heterogeneity is tested by deploying five archetypal nodes representing distinct thermodynamic and logistical extremes:
+One list, shared with [`SEED_NODE_CANDIDATE_REGISTRY.md`](../roadmap/blueprints/SEED_NODE_CANDIDATE_REGISTRY.md): the five places of the roadmap plus a true desert. The first communities start in different climates.
+
+| Node | Place | Köppen Biome |
+| :---- | :---- | :---- |
+| `NODE-01` | Galicia / Central Portugal | Cfb (Humid Oceanic) |
+| `NODE-02` | Andes, Southern Ecuador | Cwb (High-Altitude Montane) |
+| `NODE-03` | Northern Thailand / Laos Highlands | Am (Tropical Monsoon) |
+| `NODE-04` | East African Rift Valley | Cwb / Aw (Equatorial Highland, Semi-Arid) |
+| `NODE-05` | Ozarks, North America | Dfa / Cfa (Severe Continental) |
+| `NODE-06` | True desert; modelled on the Fezzan Basin (Central Sahara), no field site chosen | BWh (Hot Desert) |
+
+The desert in detail, and two extreme tests that exist only in SIMONE and are not candidate sites:
 
 | Node Archetype | Exemplar Watershed | Köppen Biome | Primary Exergy Vector | Critical Metabolic Vulnerability |
 | :---- | :---- | :---- | :---- | :---- |
-| **Hyper-Arid** | Fezzan Basin (Central Sahara) | BWh (Hot Desert) | Solar irradiance (\>2,500 kWh/m²/yr) | **Extreme Water Scarcity:** Deep fossil extraction and RO desalination require high energy. Dust abrasion degrades PV/bearings. |
-| **Sub-Arctic** | Yukon River Basin (Alaska) | Dfc / ET (Boreal/Tundra) | Summer micro-hydro, wood biomass | **Severe Thermal Deficit:** Space heating demands 40–60 kWh/person/day for 8 months. Valve freezing; permafrost pipeline shifts. |
-| **Equatorial Humid** | Johor / Singapore Basin | Af (Tropical Rainforest) | Diffuse solar, continuous rainfall | **Wet-Bulb Heat Stress ($T\_{\\text{wb}} \> 31^\\circ\\text{C}$):** Dehumidification is an invariant biological survival need\[cite: 1\]. Fungal rot and galvanic corrosion on electronics. |
-| **Temperate Fluvial** | High Rhine / Lake Constance | Cfb (Temperate Oceanic) | Run-of-river hydro, balanced rain | **Seasonal Volatility:** Spring snowmelt flood risks vs. winter low-flow conditions\[cite: 1\]. Highly dense historical population pressure. |
-| **Vulnerable Island** | Tarawa Atoll (Kiribati) | Af (Oceanic Low Atoll) | Marine wave energy, offshore PV | **Zero Mineral Base & Extreme Exposure:** Total lack of metallurgy, vulnerable to storm surge, hyper-fragile lens aquifer\[cite: 1\]. |
+| **True Desert** (`NODE-06`) | Fezzan Basin (Central Sahara) | BWh (Hot Desert) | Solar irradiance (\>2,500 kWh/m²/yr) | **Extreme Water Scarcity:** Deep fossil extraction and RO desalination require high energy. Dust abrasion degrades PV/bearings. |
+| **Sub-Arctic** (extreme test) | Yukon River Basin (Alaska) | Dfc / ET (Boreal/Tundra) | Summer micro-hydro, wood biomass | **Severe Thermal Deficit:** Space heating demands 40–60 kWh/person/day for 8 months. Valve freezing; permafrost pipeline shifts. |
+| **Atoll** (extreme test) | Tarawa Atoll (Kiribati) | Af (Oceanic Low Atoll) | Marine wave energy, offshore PV | **Zero Mineral Base & Extreme Exposure:** Total lack of metallurgy, vulnerable to storm surge, hyper-fragile lens aquifer\[cite: 1\]. |
 
 ### **Empirical Agent Distributions (Layer 2\)**
 
